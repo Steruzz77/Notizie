@@ -1,0 +1,627 @@
+{
+ "data": "2026-11-28",
+ "edizione": "sera",
+ "prima": {
+  "apertura": {
+   "occhiello": "Italia · Giustizia · Politica",
+   "titolo": "Stipendi dei magistrati, Meloni non vuole firmare ma Nordio apre: «Le sentenze vanno eseguite, paghiamo a rate»",
+   "sommario": "Il governo deve quasi un miliardo a 11 mila magistrati per due sentenze del Consiglio di Stato. Al congresso dell'Anm a Napoli il ministro della Giustizia propone di pagare in più anni; Gratteri attacca l'assenza della premier.",
+   "testo": [
+    "[[@Giorgia Meloni|Presidente del Consiglio dal 2022 e leader di Fratelli d'Italia, il principale partito della destra italiana.]] continua a dire che non firmerà il provvedimento per pagare aumenti e arretrati ai magistrati: secondo lei, in un momento economico difficile, non è giusto dare soldi a una categoria che guadagna già molto più della media. Il governo però è obbligato da due sentenze del 2025 del [[Consiglio di Stato|Il più alto tribunale amministrativo italiano: giudica le cause contro lo Stato e la pubblica amministrazione.||È l'ultimo grado della giustizia amministrativa, quella che decide quando un cittadino o una categoria contesta un atto dello Stato. Le sue sentenze definitive vanno rispettate anche dal governo. Qui ha dato ragione ai magistrati, stabilendo che i loro stipendi erano stati calcolati male.]], che hanno giudicato sbagliati i calcoli delle retribuzioni. Su ricorso dell'[[Anm|Associazione nazionale magistrati: l'associazione che rappresenta la grande maggioranza dei giudici e dei pubblici ministeri italiani.]], il Consiglio di Stato ha fissato al 31 gennaio il termine entro cui la premier deve firmare: dovrebbe essere un [[dpcm|Decreto del presidente del Consiglio dei ministri: un atto firmato dal capo del governo, senza voto del Parlamento.]]. In tutto si tratta di quasi un miliardo di euro per circa 11 mila magistrati in servizio.",
+    "Secondo Il Post, il decreto del governo di [[@Mario Draghi|Economista, ex presidente della Banca centrale europea e presidente del Consiglio dal 2021 al 2022.]] dell'agosto 2021 aveva previsto per il 2018-2020 un aumento del 4,85%. Per il Consiglio di Stato era illegittimo: l'aumento dovuto sale al 6,22% per il 2018-2020 e dal 6,69% al 12,32% per il 2021-2023. I soldi sono già messi da parte nella [[legge di bilancio|La legge con cui ogni anno governo e Parlamento decidono entrate e spese dello Stato per l'anno dopo.]] in discussione, e la maggioranza ha aggiunto una norma con calcoli meno favorevoli ai magistrati, ma solo dal 2027. Diviso per tutti fa circa 100mila euro a testa, ma l'Anm dice che la stima è troppo alta perché comprende tasse e contributi.",
+    "Al congresso dell'Anm a Castel Capuano, a Napoli, a cui Meloni non è andata, il ministro della Giustizia [[@Carlo Nordio|Ministro della Giustizia del governo Meloni dal 2022, ex magistrato.]] ha detto che una sentenza definitiva «va attuata» e ha chiesto ai magistrati di accettare un pagamento «differito o rateizzato». Il procuratore di Napoli [[@Nicola Gratteri|Procuratore della Repubblica di Napoli, noto per le inchieste contro la 'ndrangheta.]] ha detto che al posto di Meloni sarebbe venuto, e ha ricordato che ad aprile i funzionari di [[Palazzo Chigi|La sede del governo a Roma: si usa per indicare la presidenza del Consiglio.]] hanno avuto un aumento di 540 euro con gli arretrati in un'unica volta. Il vicepremier [[@Antonio Tajani|Ministro degli Esteri, vicepresidente del Consiglio e leader di Forza Italia.]] aveva detto venerdì che le sentenze vanno rispettate, ma che la situazione economica «non è semplice». Per il Post la posizione della premier è soprattutto politica: fonti del ministero ricordano che non ha mai detto che il governo non rispetterà la sentenza."
+   ],
+   "fonte": {
+    "nome": "Il Post",
+    "url": "https://www.ilpost.it/2026/11/28/governo-aumento-stipendio-magistrati-meloni-non-firma-decreto-nordio-rate"
+   },
+   "foto": {
+    "url": "https://static-prod.cdnilpost.com/wp-content/uploads/2026/11/28/1795882367-ilpost_20261128171230546_719e9dfcb6522cb8f73a83931cb300b3.jpg"
+   }
+  },
+  "spalle": [
+   {
+    "occhiello": "Mondo · Iran · Stretto di Hormuz",
+    "titolo": "Due petroliere esplodono su mine nello Stretto di Hormuz, lo annuncia l'Iran",
+    "testo": [
+     "Due petroliere sono esplose e hanno preso fuoco dopo aver urtato delle mine nello [[Stretto di Hormuz|Il braccio di mare tra Iran e Oman da cui passa una parte enorme del petrolio mondiale.||È largo poche decine di chilometri e collega il Golfo Persico all'oceano Indiano: da lì escono le petroliere di Arabia Saudita, Iraq, Emirati, Kuwait e Iran. Ogni volta che è a rischio, il prezzo del petrolio e del gas sale anche in Europa.]]. Lo ha detto la marina dei [[#Pasdaran|Le Guardie della Rivoluzione: il corpo militare più potente dell'Iran, che risponde direttamente alla Guida suprema.]], secondo cui una nave era vicino all'ingresso del porto di Khasab, in Oman, e l'altra seguiva una «rotta non autorizzata» a est dello Stretto.",
+     "Secondo l'agenzia di stato iraniana [[#Irna|L'agenzia di stampa ufficiale del governo iraniano.]], i Pasdaran hanno detto che tutta la rotta è piena di mine e che nessuna petroliera si salverà nemmeno con l'aiuto aereo di quello che chiamano «esercito terroristico statunitense». È la versione iraniana: l'articolo non riporta conferme da altre fonti."
+    ],
+    "fonte": {
+     "nome": "ANSA",
+     "url": "https://ansa.it/sito/notizie/mondo/mediooriente/2026/11/28/iran-due-petroliere-sono-esplose-nello-stretto-di-hormuz-dopo-aver_27680638-6ba2-4c20-9cb0-310509ad6fe8.html"
+    },
+    "foto": {
+     "url": "https://www.ansa.it/webimages/img_1280x720/2026/6/28/2c214f4489d2e9bae602e67f92c4395c.jpg"
+    }
+   }
+  ],
+  "parola": {
+   "termine": "Golden power",
+   "testo": "Sono i «poteri speciali» con cui il governo italiano può bloccare o mettere condizioni all'acquisto di aziende considerate strategiche, come banche, energia, telecomunicazioni e difesa. Servono a proteggere interessi nazionali, ma chi li critica dice che a volte vengono usati per motivi politici. Oggi lo trovi nella notizia su UniCredit: il governo lo usò contro la scalata a Banco Bpm, e ora la banca di Orcel ha preso il controllo della tedesca Commerzbank."
+  },
+  "accadde": {
+   "data": "28 novembre 1520",
+   "testo": "Le navi di Ferdinando Magellano escono dallo stretto che oggi porta il suo nome, all'estremità del Sud America, ed entrano nell'oceano che Magellano chiamerà Pacifico. È un passaggio decisivo della prima circumnavigazione del mondo, che si concluderà nel 1522 senza di lui, morto nelle Filippine."
+  }
+ },
+ "sezioni": [
+  {
+   "nome": "Lumezzane e Brescia",
+   "notizie": [
+    {
+     "occhiello": "Valtrompia · Autostrada · Storia aperta",
+     "titolo": "Raccordo della Valtrompia, scavi avanti a Sarezzo: a San Vigilio in arrivo rotonda e nuova galleria",
+     "testo": [
+      "Dopo la prima esplosione in galleria a Sarezzo del 18 novembre, di cui avevamo scritto, i lavori dell'autostrada della Valtrompia vanno avanti con la tecnica del [[drill & blast|«Fora e fai esplodere»: si fanno buchi nella roccia, si riempiono di piccole cariche esplosive e si fanno brillare in modo controllato.||Si usa per scavare gallerie nella roccia dura, dove le grandi frese non funzionano bene. Ogni esplosione si chiama «volata»: dopo ogni volata si porta via il materiale, si mette in sicurezza la parete e si ricomincia. Permette di andare più veloci nei tratti più difficili.]]. [[@Giacomo Zobbio|Presidente del Consiglio comunale di Lumezzane, segue il dossier dell'autostrada.]] lo considera un segnale positivo.",
+      "La novità riguarda la zona di San Vigilio: il [[Mit|Ministero delle Infrastrutture e dei Trasporti.]] sta chiudendo le pratiche per progettare le modifiche chieste dal territorio, cioè una nuova rotonda e un altro tratto di [[galleria artificiale|Una galleria costruita in superficie, coprendo la strada con una struttura di cemento, invece di scavarla nella montagna.]]. Il senatore bresciano della [[#Lega|Partito di centrodestra guidato da Matteo Salvini, nato come Lega Nord.]] [[@Stefano Borghesi|Senatore bresciano della Lega.]] dice che le pratiche sono quasi concluse: il via libera entrerà nell'aggiornamento del [[contratto di programma|L'accordo pluriennale tra ministero e Anas che stabilisce quali strade fare e con quali soldi.]] tra ministero e [[#Anas|La società pubblica che costruisce e gestisce le strade statali e alcune autostrade italiane.]]."
+     ],
+     "fonte": {
+      "nome": "QuiBrescia",
+      "url": "https://www.quibrescia.it/infrastrutture/2026/11/28/autostrada-valtrompia-prime-volate-anche-a-sarezzo-avanzano-gli-scavi/853036/"
+     },
+     "foto": {
+      "url": "https://www.quibrescia.it/photogallery_new/images/2026/11/autostrada-valtrompia-lavori-638251.660x368.jpg"
+     }
+    },
+    {
+     "occhiello": "Brescia · Cronaca · Stazione",
+     "titolo": "Accoltellato per rapina nel parcheggio della stazione: arrestato un 18enne per tentato omicidio",
+     "testo": [
+      "La polizia ha arrestato un ragazzo egiziano di 18 anni accusato di [[tentato omicidio|Il reato di chi cerca di uccidere qualcuno senza riuscirci.]] e [[rapina aggravata|Una rapina con circostanze che la rendono più grave, per esempio l'uso di un'arma: la pena è più alta.]] per l'aggressione della sera del 20 novembre nel parcheggio sotterraneo vicino alla stazione di Brescia. Il [[gip|Giudice per le indagini preliminari: decide su arresti e misure durante le indagini.]] ha disposto il carcere su richiesta della [[Procura|L'ufficio dei magistrati che fanno le indagini e sostengono l'accusa.]].",
+      "Secondo la ricostruzione, il 18enne avrebbe avvicinato un coetaneo italiano, in stazione per accompagnare un amico, offrendogli droga e chiedendogli di seguirlo. Nel parcheggio lo avrebbe colpito con un coltello al costato, perforandogli un polmone, poi preso a pugni; la vittima ha schivato un secondo colpo diretto allo sterno. L'aggressore avrebbe preso i soldi nascosti nella custodia del telefono e lanciato via il cellulare, ma il ragazzo ferito è riuscito a recuperarlo e a chiamare un'amica, che ha dato l'allarme. La [[Squadra mobile|Il reparto della polizia che indaga sui reati più gravi in una provincia.]] lo ha identificato con le telecamere e la vittima, in ospedale, lo ha poi riconosciuto."
+     ],
+     "fonte": {
+      "nome": "Il Giorno",
+      "url": "https://www.ilgiorno.it/brescia/cronaca/accoltellato-rapina-tentato-omicidio-ez0v2rl5"
+     },
+     "foto": {
+      "url": "https://www.ilgiorno.it/image-service/view/acePublic/alias/contentid/MzYwNjgxNzctNjEzZi00/0/il-giovane-e-stato-arrestato-dalla-polizia.jpg?f=16:9&w=1200&h=675"
+     }
+    },
+    {
+     "occhiello": "Brescia · San Zeno · Cronaca",
+     "titolo": "Trovato un uomo morto in un canale a San Zeno: si cercava Eqerem Ahmetaj, 75 anni",
+     "testo": [
+      "Nel primo pomeriggio i vigili del fuoco, che cercavano anche con l'elicottero [[Drago|Il nome dato agli elicotteri dei vigili del fuoco usati per soccorsi e ricerche.]], hanno trovato il corpo di un uomo in un canale nelle campagne di San Zeno. Le ricerche riguardavano Eqerem Ahmetaj, 75 anni, di origini albanesi, che vive a Brescia ed era sparito sabato 21 novembre dal quartiere di San Polo; secondo la figlia soffre di [[Alzheimer|Una malattia del cervello che fa perdere progressivamente la memoria e l'orientamento.]].",
+      "L'identità non è ancora confermata. Sul corpo non sarebbero stati trovati segni di violenza; polizia locale e carabinieri, con la [[Sis|Sezione investigazioni scientifiche dei carabinieri: fa i rilievi sul luogo dei fatti.]], dovranno dare un nome all'uomo e capire come è morto."
+     ],
+     "fonte": {
+      "nome": "Il Giorno",
+      "url": "https://www.ilgiorno.it/brescia/cronaca/cadavere-di-un-uomo-in-un-canale-a-san-zeno-o6kgob01"
+     },
+     "foto": {
+      "url": "https://www.ilgiorno.it/image-service/view/acePublic/alias/contentid/Y2RhMGZjOTAtZGY0NC00/0/image.jpg?f=16:9&w=1200&h=675"
+     }
+    },
+    {
+     "occhiello": "Brescia · A4 · Strade",
+     "titolo": "Oltre 20 chilometri contromano sull'A4: fermato a Calcinato un 72enne confuso",
+     "testo": [
+      "Stanotte un automobilista di 72 anni ha sbagliato un'inversione al casello di Sirmione ed è rientrato in A4 nel senso sbagliato, percorrendo oltre 20 chilometri contromano verso Milano sulla carreggiata per Venezia. La [[Polstrada|La Polizia stradale: il reparto della polizia che controlla strade e autostrade.]], avvisata verso le 3.15, ha rallentato il traffico con la [[safety car|Un'auto della polizia che si mette davanti alle altre e le fa andare piano per evitare incidenti.]] e lo ha fermato all'altezza di Calcinato.",
+      "Era ancora in stato confusionale ed è stato portato in ospedale a Verona per accertamenti. Gli hanno fatto una multa e l'auto ha avuto un [[fermo amministrativo|Il divieto di usare il veicolo per un certo periodo, deciso come sanzione.]] di tre mesi."
+     ],
+     "fonte": {
+      "nome": "Il Giorno",
+      "url": "https://www.ilgiorno.it/brescia/cronaca/paura-a4-72enne-percorre-20-chilometri-contromano-oqcj5a9o"
+     }
+    },
+    {
+     "occhiello": "Brescia · Garda · Ambiente",
+     "titolo": "Desenzano, 2.000 firme contro il capannone vicino al sito Unesco del Lavagnone",
+     "testo": [
+      "La petizione online contro un nuovo capannone per l'incubazione delle uova nell'area del [[Lavagnone|Una zona tra le colline di Desenzano dove ci sono i resti di villaggi su palafitte di migliaia di anni fa, patrimonio Unesco dal 2011.]] ha raggiunto circa 2.000 firme, più alcune centinaia raccolte nei gazebo. Secondo la promotrice Anna Campigotto, nella zona vivono oltre 120 specie di uccelli e il passaggio dei camion rovinerebbe la ciclabile dell'Anello Rosso. L'udienza al [[Tar|Tribunale amministrativo regionale: giudica i ricorsi contro le decisioni di Comuni e Regioni.]] è stata rinviata ai primi di dicembre."
+     ],
+     "fonte": {
+      "nome": "QuiBrescia",
+      "url": "https://www.quibrescia.it/provincia/garda/2026/11/28/2-000-firme-contro-il-capannone-di-lavagnone-ora-si-aspetta-il-tar/853073/"
+     },
+     "foto": {
+      "url": "https://www.quibrescia.it/photogallery_new/images/2026/11/generico-novembre-2026-638262.660x368.jpg"
+     }
+    }
+   ]
+  },
+  {
+   "nome": "Italia",
+   "notizie": [
+    {
+     "occhiello": "Italia · Economia · Banche",
+     "titolo": "UniCredit chiude l'acquisto della tedesca Commerzbank, Orcel si candida a presidente",
+     "testo": [
+      "Questa settimana sono arrivate le ultime autorizzazioni di [[Bce|Banca centrale europea: controlla le grandi banche dell'eurozona.]] e Commissione europea, e UniCredit ha completato l'acquisizione di [[#Commerzbank|Una delle principali banche tedesche, con sede a Francoforte.]]. Con un'offerta conclusa a luglio la banca italiana ha poco meno del 50% delle azioni; il governo tedesco, che aveva cercato di frenare l'operazione, resta con il 13% e diventa secondo azionista. In cambio UniCredit ha accettato di lasciare la sede e la quotazione a Francoforte.",
+      "Il capo di UniCredit [[@Andrea Orcel|Amministratore delegato della banca UniCredit.]] si è candidato a presidente di Commerzbank e vuole cambiare l'attuale amministratrice delegata Bettina Orlopp, che si era opposta. In Italia il governo aveva fermato la sua offerta su Banco Bpm usando il [[golden power|I poteri speciali del governo per bloccare o condizionare l'acquisto di aziende strategiche.||Esistono dal 2012 e riguardano settori come difesa, energia, telecomunicazioni e banche. Su Banco Bpm la Commissione europea contestò l'uso fatto dal governo, e UniCredit alla fine ritirò l'offerta.]], sostenuto dalla Lega di [[@Matteo Salvini|Vicepresidente del Consiglio, ministro delle Infrastrutture e leader della Lega.]]. Ora il ministro dell'Economia [[@Giancarlo Giorgetti|Ministro dell'Economia del governo Meloni, della Lega.]] si è complimentato per l'operazione."
+     ],
+     "fonte": {
+      "nome": "Il Post",
+      "url": "https://www.ilpost.it/2026/11/28/unicredit-commerzbank-andrea-orcel-presidente"
+     },
+     "foto": {
+      "url": "https://static-prod.cdnilpost.com/wp-content/uploads/2026/11/28/1795871542-ilpost_20261128141148925_1b68777c337a621980f66206c3233644.jpg"
+     }
+    },
+    {
+     "occhiello": "Italia · Sanità · Regioni",
+     "titolo": "De Pascale contro il governo sui fondi alla sanità: «L'Emilia-Romagna andrà alla Consulta»",
+     "testo": [
+      "Il presidente dell'Emilia-Romagna [[@Michele De Pascale|Presidente della Regione Emilia-Romagna, del Partito democratico.]] ha annunciato un ricorso alla [[Consulta|La Corte costituzionale: decide se le leggi rispettano la Costituzione.]] sui soldi per la sanità pubblica. Secondo lui i 2,4 miliardi previsti nella manovra non bastano e i 500 milioni in più annunciati servono per gli stipendi del personale, non per coprire i conti.",
+      "De Pascale accusa il governo di fissare i [[livelli essenziali|Le cure e i servizi sanitari che lo Stato garantisce a tutti, ovunque in Italia.||Sono visite, esami, ricoveri e cure che devono essere garantiti in tutta Italia. Li fissano governo e Parlamento, ma a organizzare la sanità sono le Regioni con i soldi che arrivano dallo Stato. Per questo, se i fondi non bastano, le Regioni dicono di non riuscire a garantirli.]] senza dare alle Regioni i soldi per garantirli e di spostare risorse verso la sanità privata. Dice che anche le Regioni di centrodestra avevano chiesto cifre simili a quelle indicate dal ministro della Salute [[@Orazio Schillaci|Ministro della Salute del governo Meloni.]]. Sono sue affermazioni: l'articolo non riporta la risposta del governo."
+     ],
+     "fonte": {
+      "nome": "ANSA",
+      "url": "https://www.ansa.it/emiliaromagna/notizie/2026/11/28/de-pascale-meloni-definanzia-sanita-pubblica-andremo-davanti-consulta_a335f1d6-5152-44e6-a46e-2ce304ab0bcf.html"
+     },
+     "foto": {
+      "url": "https://www.ansa.it/webimages/img_1280x720/2026/8/31/4c028d367c6d36266b1d11fe21811896.jpg"
+     }
+    },
+    {
+     "occhiello": "Italia · Cronaca · Roma",
+     "titolo": "Il corpo di una giovane donna trovato nudo lungo una strada sterrata a nord di Roma",
+     "testo": [
+      "Nel pomeriggio un passante ha trovato il corpo senza vestiti di una ragazza in una zona di campagna lungo via Tiberina, a nord di Roma. Non è ancora stata identificata: dimostra tra i 20 e i 30 anni.",
+      "Secondo l'ANSA il corpo ha segni che «potrebbero» far pensare a una morte violenta. Indagano i carabinieri, con il [[pm|Pubblico ministero: il magistrato che guida le indagini e sostiene l'accusa.]] di turno della Procura di Roma; si attende il [[medico legale|Il medico che esamina i corpi per capire come e quando è avvenuta la morte.]]."
+     ],
+     "fonte": {
+      "nome": "ANSA",
+      "url": "https://www.ansa.it/sito/notizie/flash/2026/11/28/-trovato-cadavere-di-una-giovane-in-strada-a-roma-_adf35fa3-f6c3-4ab9-8b8b-2a612f3222ee.html"
+     }
+    },
+    {
+     "occhiello": "Italia · Cronaca · Torino",
+     "titolo": "Centinaia ai funerali di Franco Zangari, il titolare del pub Manhattan ucciso a Torino",
+     "testo": [
+      "Centinaia di persone hanno salutato Franco Zangari, titolare dello storico pub Manhattan di via Giachino, aperto nel 1989, ucciso venerdì scorso. Il corteo funebre si è fermato davanti al locale, dove da una settimana si accumulano biglietti, foto, birre e lumini; uno striscione citava la canzone di [[@Pino Daniele|Cantautore napoletano, tra i più importanti della musica italiana, morto nel 2015.]] «Je sto vicino a te».",
+      "Per l'omicidio è in carcere Daniele Leo, cameriere del pub, che a dicembre compirà 44 anni, accusato di [[omicidio volontario|Uccidere qualcuno con l'intenzione di farlo.]]."
+     ],
+     "fonte": {
+      "nome": "ANSA",
+      "url": "https://www.ansa.it/sito/notizie/cronaca/2026/11/28/in-centinaia-ai-funerali-del-titolare-ucciso-nel-suo-pub-a-torino_11b99483-37bc-4839-948b-cfe8f731d220.html"
+     },
+     "foto": {
+      "url": "https://www.ansa.it/webimages/img_1280x720/2026/11/28/c8b000b28e3359e34c8f99336df5477f.jpg"
+     }
+    },
+    {
+     "occhiello": "Italia · Esteri · Storia aperta",
+     "titolo": "Francesca Albanese esce dall'aeroporto in Costa Rica dopo due giorni, ma deve lasciare il paese",
+     "testo": [
+      "Giovedì avevamo raccontato che il Costa Rica aveva respinto all'aeroporto [[@Francesca Albanese|Giurista italiana, relatrice speciale dell'Onu per i territori palestinesi occupati.]]. Dopo due giorni bloccata a San José, senza bagagli né passaporto, è riuscita ad andare in albergo, ma dovrà comunque andarsene. Il governo della presidente [[@Laura Fernández Delgado|Presidente del Costa Rica, descritta dal Post come alleata di Donald Trump.]] le ha vietato l'ingresso citando una «segnalazione internazionale per legami con attività terroristiche»; finora le era stato impedito di entrare solo negli Stati Uniti e in Israele.",
+      "Gli Usa la sanzionano dall'estate 2025 perché ha sostenuto le cause della [[Corte penale internazionale|Il tribunale dell'Aia che giudica le persone accusate di genocidio, crimini di guerra e contro l'umanità.||Giudica singole persone, non Stati, e lo fanno solo i paesi che hanno aderito: Stati Uniti e Israele non ne fanno parte. Qui conta perché gli Usa hanno sanzionato Albanese proprio per aver sostenuto le cause della Corte contro membri del governo israeliano.]] contro membri del governo israeliano, ma non è nella lista per terrorismo. Una deputata del [[#Frente Amplio|Partito di sinistra del Costa Rica, all'opposizione.]] ha fatto ricorso: i giudici hanno detto che non può essere espulsa prima del loro parere. Ad assisterla è andato un funzionario dell'ambasciata italiana."
+     ],
+     "fonte": {
+      "nome": "Il Post",
+      "url": "https://www.ilpost.it/2026/11/28/francesca-albanese-costa-rica/"
+     },
+     "foto": {
+      "url": "https://static-prod.cdnilpost.com/wp-content/uploads/2026/11/28/1795851801-HYJ9Q5bXIAAMqIi.jpeg"
+     }
+    },
+    {
+     "occhiello": "Italia · Cronaca · Campania",
+     "titolo": "Incidente sull'A1 ad Afragola: due morti e un ferito",
+     "testo": [
+      "La notte scorsa due auto si sono scontrate sull'A1 Milano-Napoli, al chilometro 750, allo svincolo di Afragola in direzione Roma: due persone sono morte e una è ferita. Sono intervenuti vigili del fuoco, [[Polstrada|La Polizia stradale, che controlla strade e autostrade.]] e [[#Autostrade per l'Italia|La società che gestisce gran parte delle autostrade italiane.]]; le code si sono poi sciolte. L'ANSA non dà ancora nomi né cause."
+     ],
+     "fonte": {
+      "nome": "ANSA",
+      "url": "https://www.ansa.it/campania/notizie/2026/11/28/incidente-sullautostrada-a1-due-morti-ed-un-ferito_43aa810f-feff-43f9-b46d-012c7a6ccfa8.html"
+     }
+    }
+   ]
+  },
+  {
+   "nome": "Dal mondo",
+   "notizie": [
+    {
+     "occhiello": "Mondo · Israele · Politica",
+     "titolo": "Netanyahu apre al governo di unità: Eisenkot premier per primo, lui a rotazione",
+     "testo": [
+      "Per la prima volta il premier uscente [[@Benjamin Netanyahu|Primo ministro di Israele e leader del Likud, il principale partito della destra israeliana.||È il premier rimasto più a lungo in carica nella storia di Israele. Ha guidato il paese durante la guerra a Gaza dopo il 7 ottobre 2023 ed è sotto processo per corruzione, accuse che respinge.]] si dice pronto a un [[governo di unità nazionale|Un governo formato da partiti rivali che decidono di governare insieme in un momento difficile.||Si fa quando nessuno ha i numeri per governare da solo o quando il paese affronta una crisi grave, come una guerra. Spesso si accompagna a una rotazione: i due leader rivali si dividono il mandato, così nessuno dei due deve rinunciare del tutto a guidare il paese.]] guidato all'inizio da [[@Gadi Eisenkot|Ex capo di stato maggiore dell'esercito israeliano, oggi leader di un partito rivale di Netanyahu.]], con lui come premier [[a rotazione|Un accordo in cui due leader si dividono il mandato: uno governa per la prima metà, l'altro per la seconda.]] fin dall'inizio.",
+      "Netanyahu dice che il [[#Likud|Il principale partito della destra israeliana, guidato da Benjamin Netanyahu.]] è il partito più grande, con 250mila voti in più di quello di Eisenkot, e che quindi dovrebbe guidare lui. Ma, data la gravità delle sfide e il rischio di un governo incapace di affrontarle, accetta che Eisenkot sia il primo."
+     ],
+     "fonte": {
+      "nome": "ANSA",
+      "url": "https://www.ansa.it/sito/notizie/topnews/2026/11/28/netanyahu-accetto-che-eisenkot-sia-primo-premier-in-governo-di-unita-a-rotazione_9b5a1919-3143-48eb-a8f6-bfcbd3480ae1.html"
+     },
+     "foto": {
+      "url": "https://www.ansa.it/webimages/img_1280x720/2026/11/25/709f03413cbc28d0ce6a9b6d29b32e2d.jpg"
+     }
+    },
+    {
+     "occhiello": "Mondo · Asia · Myanmar",
+     "titolo": "Myanmar, l'aviazione della giunta bombarda un matrimonio: 21 morti, cinque erano bambini",
+     "testo": [
+      "Un attacco aereo della [[giunta militare|Un governo guidato da militari che hanno preso il potere con la forza.||In Myanmar l'esercito ha preso il potere con il colpo di stato del 2021 e da allora combatte contro gruppi armati e contro il governo di opposizione. Gli attacchi aerei, come quello sul matrimonio, sono una delle sue armi principali.]] che governa il Myanmar ha ucciso almeno 21 persone riunite per un matrimonio a Moe Bye, nel centro-est del paese; tra loro cinque bambini. Giovedì, secondo il [[#Nug|Il National Unity Government: il governo di opposizione formato da chi è stato cacciato dal colpo di stato.]], un altro attacco contro una scuola e un monastero nella regione di Magway aveva ucciso 20 persone e nove membri di un gruppo armato.",
+      "La [[guerra civile|Una guerra combattuta tra gruppi dello stesso paese.]] dura dal colpo di stato del 2021 e secondo Il Post ha fatto circa 100mila morti e oltre 3,5 milioni di sfollati. A novembre la [[Corte internazionale di giustizia|Il tribunale dell'Onu che giudica le cause tra Stati.]] ha stabilito che il Myanmar è responsabile di [[genocidio|Il tentativo di distruggere, in tutto o in parte, un popolo o un gruppo etnico o religioso.]] contro i [[rohingya|Una minoranza musulmana del Myanmar, perseguitata e in gran parte cacciata nel vicino Bangladesh.]]."
+     ],
+     "fonte": {
+      "nome": "Il Post",
+      "url": "https://www.ilpost.it/2026/11/28/attacco-birmania-persone-uccise/"
+     },
+     "foto": {
+      "url": "https://static-prod.cdnilpost.com/wp-content/uploads/2026/11/28/1795878732-Screenshot-2026-11-28-alle-16.11.36.png"
+     }
+    },
+    {
+     "occhiello": "Mondo · Asia · Afghanistan",
+     "titolo": "Esplosione vicino a una scuola in Afghanistan: almeno 7 morti e 97 feriti",
+     "testo": [
+      "Stamattina, verso le 10 locali, c'è stata un'esplosione vicino a una scuola media alla periferia di Asadabad, nella provincia orientale di [[Kunar|Una provincia montuosa dell'Afghanistan orientale, al confine con il Pakistan.]]: almeno 7 morti e 97 feriti, e il numero potrebbe salire. Non si sa quanti fossero studenti.",
+      "Il direttore provinciale dell'Informazione e della Cultura di Kunar, [[@Mawlawi Sami-ul-Haq|Direttore provinciale dell'Informazione e della Cultura di Kunar.]], ha detto che l'esplosione sarebbe partita da una casa vicina alla scuola usata come deposito di esplosivi. È stata aperta un'indagine."
+     ],
+     "fonte": {
+      "nome": "Il Post",
+      "url": "https://www.ilpost.it/2026/11/28/esplosione-scuola-afghanistan-esplosivo"
+     },
+     "foto": {
+      "url": "https://static-prod.cdnilpost.com/wp-content/uploads/2026/11/28/1795861358-Omfw6-afghanistan-copy-1.png"
+     }
+    },
+    {
+     "occhiello": "Mondo · Spagna · Migranti · Storia aperta",
+     "titolo": "Barcone alle Canarie, sale a 14 il numero dei migranti morti",
+     "testo": [
+      "Stamattina avevamo scritto di un barcone con circa cento persone e tra 8 e 10 morti a bordo. Il bilancio è salito: dalla barca, soccorsa alla deriva nell'Atlantico e trainata nel porto di La Restinga, a [[El Hierro|La più piccola e occidentale delle isole Canarie, una delle mete principali delle barche di migranti dall'Africa.]], sono stati recuperati 14 corpi.",
+      "Secondo l'ANSA i superstiti sono 84: sei, in condizioni molto gravi, sono stati portati via in elicottero, e otto sono in ospedale per shock, disidratazione e grave [[ipotermia|Quando la temperatura del corpo scende troppo, per il freddo o l'acqua gelata: può essere mortale.]]."
+     ],
+     "fonte": {
+      "nome": "ANSA",
+      "url": "https://www.ansa.it/sito/notizie/mondo/europa/2026/11/28/almeno-14-migranti-morti-e-sei-feriti-gravi-sbarcati-da-un-caicco-a-el-hierro_1b7cc11e-787a-4c19-846f-632f1877d99f.html"
+     },
+     "foto": {
+      "url": "https://www.ansa.it/webimages/img_1280x720/2026/11/27/34e8776e773629ad97241b13761dbe65.jpg"
+     }
+    },
+    {
+     "occhiello": "Mondo · Europa · Albania",
+     "titolo": "Tirana, sassi e molotov contro la polizia: i manifestanti chiedono le dimissioni di Rama",
+     "testo": [
+      "Nel giorno dell'anniversario dell'indipendenza dell'Albania c'è stata una protesta violenta sul viale principale di Tirana. I manifestanti hanno lanciato pezzi di pavimentazione contro la polizia vicino al palazzo del governo; la polizia ha risposto con idranti e lacrimogeni, e la folla si è spostata qualche centinaio di metri più avanti continuando con sassi e [[molotov|Bottiglie piene di benzina con uno straccio acceso, lanciate come bombe incendiarie.]]. Chiedono le dimissioni del premier socialista [[@Edi Rama|Primo ministro dell'Albania, leader del Partito socialista.]]. L'ANSA non dà notizie di feriti o arresti."
+     ],
+     "fonte": {
+      "nome": "ANSA",
+      "url": "https://www.ansa.it/sito/notizie/mondo/europa/2026/11/28/violenta-protesta-a-tirana-sassi-e-molotov-contro-la-polizia_8f11c110-3199-4517-98f0-28dd9053a5ad.html"
+     },
+     "foto": {
+      "url": "https://www.ansa.it/webimages/img_1280x720/2026/10/16/732c2f51944b62395c2944a59f77c868.jpg"
+     }
+    },
+    {
+     "occhiello": "Mondo · America Latina · Falkland",
+     "titolo": "Petrolio alle Falkland, un tribunale dell'Onu respinge il ricorso dell'Argentina",
+     "testo": [
+      "Il [[Tribunale internazionale del diritto del mare|Un tribunale dell'Onu con sede ad Amburgo che giudica le dispute tra Stati sui mari.]] ha respinto il ricorso del governo argentino di [[@Javier Milei|Presidente dell'Argentina dal 2023, economista di destra liberista.]] contro il progetto di ricerca di petrolio della britannica Rockhopper Exploration nel giacimento «Sea Lion», circa 200 chilometri a nord delle [[Falkland|Isole dell'Atlantico del Sud governate dal Regno Unito e rivendicate dall'Argentina, che le chiama Malvinas.]]. I giudici non sono entrati nel merito: hanno detto di non poter decidere perché la lite è sulla sovranità delle isole, non sul mare. Milei ha detto che la decisione «non è l'ultima parola». Nel 1982 i due paesi si fecero una guerra di 74 giorni per le isole."
+     ],
+     "fonte": {
+      "nome": "Il Post",
+      "url": "https://www.ilpost.it/2026/11/28/tribunale-del-mare-argentina-sea-lion/"
+     },
+     "foto": {
+      "url": "https://static-prod.cdnilpost.com/wp-content/uploads/2026/11/28/1795876786-AP24093497182131.jpg"
+     }
+    }
+   ]
+  },
+  {
+   "nome": "Tecnologia",
+   "notizie": [
+    {
+     "occhiello": "Tecnologia · IA · Tribunali",
+     "titolo": "OpenAI fa causa ad Apple: «Ci ha rubato segreti e minaccia i fornitori»",
+     "testo": [
+      "OpenAI ha presentato il 27 novembre una [[controdenuncia|Una causa presentata da chi è già stato denunciato, contro chi lo ha denunciato.]] contro Apple: la accusa di aver rubato segreti commerciali tramite un ex dipendente, di imporre clausole che ostacolano il passaggio dei dipendenti alla concorrenza e di fare pressioni sui fornitori che lavorano con entrambe. A luglio era stata Apple a denunciare OpenAI per la stessa ragione.",
+      "La lite nasce dall'acquisto da parte di OpenAI di io Products, la società di dispositivi fondata da [[@Jony Ive|Designer britannico, per anni capo del design di Apple: ha disegnato iPhone e iMac.]] con altri ex dirigenti Apple. Apple sostiene che uno di loro, Tang Tan, oggi capo dell'hardware di OpenAI, abbia portato informazioni riservate, e dice che la controdenuncia serve solo a distogliere l'attenzione."
+     ],
+     "fonte": {
+      "nome": "Punto Informatico",
+      "url": "https://punto-informatico.it/openai-denuncia-apple-furto-segreti-commerciali"
+     },
+     "foto": {
+      "url": "https://www.punto-informatico.it/app/uploads/2026/11/OpenAI-vs-Apple.jpg"
+     }
+    },
+    {
+     "occhiello": "Tecnologia · Sicurezza informatica",
+     "titolo": "SAP conferma un attacco informatico: rubato codice dei suoi programmi",
+     "testo": [
+      "Il colosso tedesco del software [[#SAP|L'azienda tedesca che fa i programmi gestionali usati da moltissime grandi imprese.]] ha confermato che dei criminali informatici sono entrati nel suo ambiente di sviluppo. Secondo il settimanale tedesco Der Spiegel avrebbero rubato i [[token di autenticazione|Codici digitali che dimostrano chi sei e ti fanno entrare in un sistema senza rimettere la password.]] di alcuni dipendenti e poi copiato e modificato il codice di alcuni progetti su GitHub, forse aiutandosi con strumenti di IA.",
+      "SAP dice che per ora non ci sono prove di accessi ai dati dei clienti. La notizia arriva mentre, secondo Bloomberg, l'azienda pensa di sostituire circa 10mila dipendenti con l'IA."
+     ],
+     "fonte": {
+      "nome": "Punto Informatico",
+      "url": "https://punto-informatico.it/sap-conferma-cyberattacco-furto-codice-sorgente"
+     },
+     "foto": {
+      "url": "https://www.punto-informatico.it/app/uploads/2026/11/SAP.jpg"
+     }
+    },
+    {
+     "occhiello": "Tecnologia · IA · Borsa",
+     "titolo": "Anthropic torna sopra il prezzo del debutto in borsa",
+     "testo": [
+      "Dopo due giorni sotto gli 83 dollari della [[quotazione|L'ingresso di un'azienda in borsa, dove chiunque può comprarne le azioni.]] del 19 novembre al [[Nasdaq|La borsa di New York dove sono quotate le grandi aziende tecnologiche.]], venerdì il titolo di Anthropic, l'azienda che fa il chatbot Claude, ha chiuso a 91,88 dollari: l'11% in più di mercoledì, perché giovedì le borse americane erano chiuse per il Ringraziamento. Il calo dei giorni scorsi era legato al ribasso di tutto il settore tecnologico dopo lo scandalo che ha colpito Nvidia."
+     ],
+     "fonte": {
+      "nome": "Il Post",
+      "url": "https://www.ilpost.it/2026/11/27/azioni-anthropic-chiusura-27-novembre/"
+     },
+     "foto": {
+      "url": "https://static-prod.cdnilpost.com/wp-content/uploads/2026/11/27/1795818112-AP26323517703173.jpg"
+     }
+    },
+    {
+     "occhiello": "Tecnologia · Sicurezza informatica",
+     "titolo": "Un gruppo di hacker dice di aver rubato 37,5 GB di dati a GoDaddy",
+     "testo": [
+      "Il gruppo di [[ransomware|Programmi con cui i criminali bloccano o rubano i dati di un'azienda per chiedere un riscatto.||Di solito i dati vengono prima copiati e poi cifrati: se l'azienda non paga, i criminali minacciano di pubblicarli. Per questo i gruppi annunciano i furti su siti nel dark web, anche per farsi pubblicità. Non sempre quello che dicono è vero, ed è per questo che si aspettano le conferme dell'azienda.]] Inception dice di aver rubato a GoDaddy, una delle più grandi società che vendono domini e hosting per siti, circa 10.800 file: video di riunioni, foto, documenti e codice. GoDaddy non ha confermato e secondo il sito Cybernews le date dei file vanno dal 2020 al 2024, quindi potrebbe essere un vecchio backup. Per ora non c'è nessuna richiesta di riscatto pubblica."
+     ],
+     "fonte": {
+      "nome": "Punto Informatico",
+      "url": "https://punto-informatico.it/godaddy-sotto-attacco-inception-pubblica-37-5-gb-dati-rubati"
+     },
+     "foto": {
+      "url": "https://www.punto-informatico.it/app/uploads/2026/11/fuga-dati-godaddy.jpg"
+     }
+    }
+   ]
+  },
+  {
+   "nome": "Musica",
+   "notizie": [
+    {
+     "occhiello": "Musica · Rap italiano · Tour",
+     "titolo": "MadMan, il tour che ripercorre la saga «MM» è già esaurito a Padova e Roma",
+     "testo": [
+      "Il «MM Anthology Live Tour» di [[@MadMan|Rapper pugliese, noto per la serie di mixtape «MM».]] ripercorre la saga di dischi «MM», iniziata nel 2013, fino a «MM Vol. 5», che ha 15 tracce con ospiti come Nitro, Gemitaiz, Joshua e Fabri Fibra. Sono cinque date nei club a gennaio 2027: 18 al Fabrique di Milano, 21 al Viper Theatre di Firenze, 22 all'Hall di Padova, 27 all'Atlantico di Roma e 28 al Duel Club di Napoli. Secondo l'organizzatore [[#Magellano Concerti|Agenzia italiana che organizza concerti e tour.]], Padova e Roma sono sold out."
+     ],
+     "fonte": {
+      "nome": "All Music Italia",
+      "url": "https://www.allmusicitalia.it/tour/madman-tour-2027-date-biglietti.html"
+     },
+     "foto": {
+      "url": "https://www.allmusicitalia.it/wp-content/uploads/2026/06/madman-tour-2027-mm-anthology-live-tour.jpg"
+     }
+    },
+    {
+     "occhiello": "Musica · Rap italiano · Tour",
+     "titolo": "Glocky porta «Freestyle» nei club a gennaio: chiusura al Fabrique di Milano",
+     "testo": [
+      "[[@Glocky|Rapper della nuova generazione, autore dell'album «Freestyle».]] porterà dal vivo l'album «Freestyle», uscito il 24 luglio, con cinque date nei club: 12 gennaio all'Hall di Padova, 14 al Teatro della Concordia di Venaria Reale (Torino), 20 al Teatro Cartiere Carrara di Firenze, 22 all'Atlantico di Roma e 24 gennaio al Fabrique di Milano. All Music Italia ha aggiornato la pagina del tour il 24 novembre; i biglietti sono su TicketSms."
+     ],
+     "fonte": {
+      "nome": "All Music Italia",
+      "url": "https://www.allmusicitalia.it/tour/glocky-freestyle-tour-2027.html"
+     },
+     "foto": {
+      "url": "https://www.allmusicitalia.it/wp-content/uploads/2026/07/glocky-freestyle-nuovo-album-24-luglio.jpg"
+     }
+    },
+    {
+     "occhiello": "Musica · Rap italiano · Tour",
+     "titolo": "Tedua dopo San Siro torna nei palazzetti: cinque date a gennaio, chiusura ad Assago",
+     "testo": [
+      "Dopo il concerto allo stadio di San Siro del 24 giugno e il mixtape «Ryan Ted», [[@Tedua|Mario Molinari, rapper genovese tra i più ascoltati in Italia.]] fa cinque date nei palazzetti a gennaio 2027: 21 a Jesolo, 23 all'Unipol Arena di Casalecchio di Reno (Bologna), 26 all'Inalpi Arena di Torino, 28 al Palazzo dello Sport di Roma e 31 all'Unipol Forum di Assago (Milano). Secondo All Music Italia ha 79 dischi di platino, e «La Divina Commedia» è [[certificato|Riconosciuto ufficialmente dalla FIMI per aver superato una soglia di vendite e ascolti.]] sette volte platino."
+     ],
+     "fonte": {
+      "nome": "All Music Italia",
+      "url": "https://www.allmusicitalia.it/tour/tedua-tour-2027-date-biglietti.html"
+     },
+     "foto": {
+      "url": "https://www.allmusicitalia.it/wp-content/uploads/2026/06/tedua-tour-2027-date-biglietti.jpg"
+     }
+    }
+   ],
+   "uscite_titolo": "Rap italiano · venerdì 27 novembre",
+   "uscite": [
+    {
+     "tipo": "Album",
+     "artista": "MACE",
+     "titolo": "SANGHA",
+     "copertina": "https://i.scdn.co/image/ab67616d0000b273b92de1fbcf8395ddbc2af787"
+    },
+    {
+     "tipo": "Album",
+     "artista": "Prhome",
+     "titolo": "Tarantola",
+     "foto_riserva": "https://www.rapologia.it/wp-content/uploads/2026/11/Phrome.jpg"
+    },
+    {
+     "tipo": "Singolo",
+     "artista": "Inoki",
+     "titolo": "État de Guerre",
+     "foto_riserva": "https://www.rapologia.it/wp-content/uploads/2021/11/INOKINESS2.jpg"
+    }
+   ],
+   "classifica": {
+    "titolo": "I più venduti · 20–26 novembre",
+    "fonte": "Fonte: FIMI/NIQ, settimana 48",
+    "righe": [
+     {
+      "titolo": "Purosangue",
+      "artista": "Sfera Ebbasta",
+      "nota": "nuovo",
+      "copertina": "https://media.fimi.it/folder_1/17919f592a944ef58e1157e25b6ff032-small.jpg"
+     },
+     {
+      "titolo": "Grand Theft Auto VI: The Album (O.S.T.)",
+      "artista": "Artisti vari",
+      "nota": "nuovo",
+      "copertina": "https://media.fimi.it/folder_16/6a3dc196cf8506a5fdfc77733025255f.jpg"
+     },
+     {
+      "titolo": "Tutto è possibile – Atto II",
+      "artista": "Geolier",
+      "nota": "=",
+      "copertina": "https://media.fimi.it/folder_12/155c67895b5a6ea66ce8a99de83ed469-small.jpg"
+     },
+     {
+      "titolo": "Anche gli eroi muoiono Post Mortem",
+      "artista": "Kid Yugi",
+      "nota": "=",
+      "copertina": "https://media.fimi.it/folder_5/33da4af86488943ea8429adca2f7db02-small.jpg"
+     },
+     {
+      "titolo": "Tutta vita (sempre)",
+      "artista": "Olly",
+      "nota": "=",
+      "copertina": "https://media.fimi.it/folder_16/571a2a89399cb3c29cea61502f4cc6e5.jpg"
+     }
+    ]
+   },
+   "classifica_singoli": {
+    "titolo": "I più venduti · 20–26 novembre",
+    "fonte": "Fonte: FIMI/NIQ, settimana 48",
+    "righe": [
+     {
+      "titolo": "Victory Lap",
+      "artista": "Sfera Ebbasta, Shiva & Geolier",
+      "nota": "nuovo",
+      "copertina": "https://media.fimi.it/folder_1/17919f592a944ef58e1157e25b6ff032-small.jpg"
+     },
+     {
+      "titolo": "800 CV",
+      "artista": "Sfera Ebbasta",
+      "nota": "nuovo",
+      "copertina": "https://media.fimi.it/folder_1/17919f592a944ef58e1157e25b6ff032-small.jpg"
+     },
+     {
+      "titolo": "Purosangue",
+      "artista": "Sfera Ebbasta",
+      "nota": "nuovo",
+      "copertina": "https://media.fimi.it/folder_1/17919f592a944ef58e1157e25b6ff032-small.jpg"
+     },
+     {
+      "titolo": "Non guardarmi così",
+      "artista": "Sfera Ebbasta",
+      "nota": "nuovo",
+      "copertina": "https://media.fimi.it/folder_1/17919f592a944ef58e1157e25b6ff032-small.jpg"
+     },
+     {
+      "titolo": "Moonlight",
+      "artista": "Sfera Ebbasta & Tony Boy",
+      "nota": "nuovo",
+      "copertina": "https://media.fimi.it/folder_1/17919f592a944ef58e1157e25b6ff032-small.jpg"
+     }
+    ]
+   }
+  }
+ ],
+ "meteo": {
+  "situazione": {
+   "titolo": "Notte fredda, domenica di sole al Nord",
+   "testo": [
+    "Continua ad arrivare aria fredda dai Balcani. Al Nord domani, domenica, tempo soleggiato o al massimo velato, con qualche nube sulla Romagna e foschie o nebbie al mattino in Piemonte; massime tra 8 e 12 gradi. A Lumezzane si parte da 0 gradi. Al Centro nuvole sulle regioni adriatiche ma senza pioggia, più sole sul Tirreno; al Sud ancora qualche pioggia su Puglia, Calabria e nord della Sicilia, con temperature in calo."
+   ]
+  },
+  "oggi_etichetta": "Oggi · sabato 28",
+  "oggi": [
+   {
+    "luogo": "Lumezzane",
+    "icona": "sole",
+    "cond": "Sereno o poco nuvoloso, vento debole",
+    "temp": "1°–6°"
+   },
+   {
+    "luogo": "Brescia",
+    "icona": "sole",
+    "cond": "Qualche nube al mattino, poi sereno",
+    "temp": "3°–8°"
+   },
+   {
+    "luogo": "Milano",
+    "icona": "sole",
+    "cond": "Soleggiato, poi sereno",
+    "temp": "4°–9°"
+   },
+   {
+    "luogo": "Roma",
+    "icona": "parz",
+    "cond": "Poco nuvoloso, vento da nord",
+    "temp": "7°–15°"
+   },
+   {
+    "luogo": "Napoli",
+    "icona": "parz",
+    "cond": "Poco nuvoloso, senza pioggia",
+    "temp": "9°–15°"
+   },
+   {
+    "luogo": "Palermo",
+    "icona": "pioggia",
+    "cond": "Rovesci a tratti con schiarite",
+    "temp": "13°–17°"
+   }
+  ],
+  "domani_etichetta": "Domani · domenica 29",
+  "domani": [
+   {
+    "luogo": "Lumezzane",
+    "icona": "sole",
+    "cond": "Sereno, niente pioggia",
+    "temp": "0°–6°"
+   },
+   {
+    "luogo": "Brescia",
+    "icona": "sole",
+    "cond": "Soleggiato, mattina fredda",
+    "temp": "1°–8°"
+   },
+   {
+    "luogo": "Milano",
+    "icona": "parz",
+    "cond": "Poco o parzialmente nuvoloso, niente pioggia",
+    "temp": "2°–8°"
+   },
+   {
+    "luogo": "Roma",
+    "icona": "sole",
+    "cond": "Soleggiato",
+    "temp": "6°–14°"
+   },
+   {
+    "luogo": "Napoli",
+    "icona": "parz",
+    "cond": "Sole e qualche nube",
+    "temp": "8°–14°"
+   },
+   {
+    "luogo": "Palermo",
+    "icona": "nuvole",
+    "cond": "Nubi sparse, qualche pioggia sul nord dell'isola",
+    "temp": "14°–16°"
+   }
+  ],
+  "avvisi": {
+   "domani": [
+    {
+     "icona": "gelo",
+     "testo": "Mattina fredda, con minime vicine a 0 gradi a Lumezzane e al Nord"
+    },
+    {
+     "icona": "nebbia",
+     "testo": "Foschie o nebbie al mattino in Piemonte"
+    },
+    {
+     "icona": "pioggia",
+     "testo": "Qualche pioggia su Puglia, Calabria e nord della Sicilia"
+    }
+   ]
+  },
+  "nota": "Le righe di Lumezzane, Brescia, Roma, Napoli e Palermo vengono dalle previsioni lette stamattina; quella di Milano per domenica dall'aggiornamento di 3BMeteo del pomeriggio.",
+  "fonti": [
+   {
+    "nome": "3BMeteo · Italia",
+    "url": "https://www.3bmeteo.com/giornale-meteo/prosegue-l-afflusso-freddo-dai-balcani-con-locale-instabilit--762823"
+   },
+   {
+    "nome": "3BMeteo · Milano",
+    "url": "https://www.3bmeteo.com/meteo/milano/1"
+   },
+   {
+    "nome": "iLMeteo · Lumezzane",
+    "url": "https://www.ilmeteo.it/meteo/lumezzane"
+   }
+  ]
+ }
+}
