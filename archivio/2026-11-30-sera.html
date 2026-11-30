@@ -1,0 +1,983 @@
+<!doctype html>
+<html lang="it">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+<title><span class="gc">I</span>l <span class="gc">C</span>orriere dello <span class="gc">S</span>teruz</title>
+<meta name="robots" content="noindex, nofollow, noimageindex">
+<meta name="apple-mobile-web-app-capable" content="yes">
+<meta name="apple-mobile-web-app-title" content="Corriere Steruz">
+<meta name="theme-color" content="#cfc6b2">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=UnifrakturMaguntia&family=Manufacturing+Consent&family=Playfair+Display:ital,wght@0,700;0,900;1,700&family=Libre+Franklin:wght@500;700;800&family=Source+Serif+4:opsz,wght@8..60,400;8..60,600&display=swap">
+<link rel="apple-touch-icon" href="../icona.png">
+<link rel="manifest" href="../manifest.webmanifest">
+<style>/* Stile misto: il foglio di carta di oggi sulla scrivania, linguette delle sezioni come segnalibri, notizie in schede di carta più chiara con il colore della sezione */
+:root{
+  --desk:#cfc6b2; --paper:#ede6d7; --card:#f6f1e5; --ink:#1c1a16; --muted:#5a5446; --soft:#b9b09c; --rule:#1c1a16;
+  --red:#8e1f17; --term:#1d3f73; --term-bg:#d9d3c2;
+  --loc:#3d6b46; --ita:#8e1f17; --mon:#1d3f73; --tec:#5b3d7a; --mus:#a3521c; --met:#2d6a73;
+  --gothic:"UnifrakturMaguntia","Old English Text MT",Georgia,serif;
+  --head:"Playfair Display",Georgia,"Times New Roman",serif;
+  --body:"Source Serif 4",Georgia,"Times New Roman",serif;
+  --label:"Libre Franklin","Helvetica Neue",Arial,sans-serif;
+  --tab:#e2dac8; --edge:#a89e88; --cardline:#d3cab6; --shadow:rgba(40,30,10,.3); --shadow2:rgba(40,30,10,.09);
+  --dot:rgba(60,50,30,.18); --ph1:#d6ccb6; --ph2:#bdb197; --crumple:multiply;
+  color-scheme:light;
+}
+@media (prefers-color-scheme:dark){:root:not([data-theme="light"]){
+  --desk:#141210; --paper:#211d18; --card:#2a261f; --ink:#ece4d3; --muted:#aaa08c; --soft:#4d463a; --rule:#d9cfbc;
+  --red:#e27a68; --term:#9dc1ff; --term-bg:#3b3a46;
+  --loc:#82c28d; --ita:#e27a68; --mon:#8fb6f0; --tec:#bb9de2; --mus:#e9a46e; --met:#6fc5ce;
+  --tab:#262219; --edge:#3e382d; --cardline:#3a342a; --shadow:rgba(0,0,0,.55); --shadow2:rgba(0,0,0,.3);
+  --dot:rgba(255,240,210,.08); --ph1:#3a342a; --ph2:#2c2821; --crumple:multiply; color-scheme:dark}}
+:root[data-theme="dark"]{
+  --desk:#141210; --paper:#211d18; --card:#2a261f; --ink:#ece4d3; --muted:#aaa08c; --soft:#4d463a; --rule:#d9cfbc;
+  --red:#e27a68; --term:#9dc1ff; --term-bg:#3b3a46;
+  --loc:#82c28d; --ita:#e27a68; --mon:#8fb6f0; --tec:#bb9de2; --mus:#e9a46e; --met:#6fc5ce;
+  --tab:#262219; --edge:#3e382d; --cardline:#3a342a; --shadow:rgba(0,0,0,.55); --shadow2:rgba(0,0,0,.3);
+  --dot:rgba(255,240,210,.08); --ph1:#3a342a; --ph2:#2c2821; --crumple:multiply; color-scheme:dark}
+*{box-sizing:border-box}
+[hidden]{display:none!important}
+html,body{background:var(--desk)}
+html{transition:background-color .2s}
+body{margin:0;color:var(--ink);font-family:var(--body);font-size:17px;line-height:1.55}
+/* Grandezza del testo: ingrandisce tutto il contenuto della pagina (titoli, sommari, testo), non solo il testo */
+:root[data-testo="-1"]{--z:.9}:root[data-testo="1"]{--z:1.12}:root[data-testo="2"]{--z:1.25}
+.in,.pop .box,.sample{zoom:var(--z,1)}
+.loc{--c:var(--loc)}.ita{--c:var(--ita)}.mon{--c:var(--mon)}.tec{--c:var(--tec)}.mus{--c:var(--mus)}.met{--c:var(--met)}.pri{--c:var(--ink)}
+
+/* Il giornale: una pila di fogli sulla scrivania; ogni foglio scorre per conto suo */
+html,body{height:100%;overflow:hidden;overscroll-behavior:none}
+.book{position:fixed;z-index:1;top:calc(env(safe-area-inset-top,0px) + 8px);bottom:calc(64px + env(safe-area-inset-bottom,0px));
+  left:max(6px,env(safe-area-inset-left,0px));right:max(6px,env(safe-area-inset-right,0px));max-width:1400px;margin:0 auto}
+.book::before,.book::after{content:"";position:absolute;inset:0;border:1px solid var(--edge);border-radius:4px;background:var(--paper);box-shadow:0 2px 10px var(--shadow)}
+.book::before{transform:translate(3px,4px)}.book::after{transform:translate(1.5px,2px)}
+.page{position:absolute;inset:0;z-index:2;overflow-x:hidden;overflow-y:auto;overscroll-behavior:contain;-webkit-overflow-scrolling:touch;touch-action:pan-y;
+  border:1px solid var(--edge);border-radius:4px;background-color:var(--paper);background-image:var(--grain),var(--crump),var(--spine);
+  background-size:220px 220px,700px 900px,auto;background-blend-mode:normal,var(--crumple),normal}
+:root{--grain:url("data:image/svg+xml;utf8,<svg xmlns='http://www.w3.org/2000/svg' width='220' height='220'><filter id='n'><feTurbulence type='fractalNoise' baseFrequency='.85' numOctaves='3' stitchTiles='stitch'/><feColorMatrix values='0 0 0 0 .35  0 0 0 0 .3  0 0 0 0 .22  0 0 0 .16 0'/></filter><rect width='100%' height='100%' filter='url(%23n)'/></svg>");
+  --crump:url("data:image/svg+xml;utf8,<svg xmlns='http://www.w3.org/2000/svg' width='700' height='900'><filter id='c' x='0' y='0' width='100%' height='100%'><feTurbulence type='turbulence' baseFrequency='.0065' numOctaves='4' seed='11' stitchTiles='stitch'/><feDiffuseLighting lighting-color='white' surfaceScale='3.2' diffuseConstant='1.2'><feDistantLight azimuth='225' elevation='38'/></feDiffuseLighting><feComponentTransfer><feFuncR type='linear' slope='.6' intercept='.4'/><feFuncG type='linear' slope='.6' intercept='.4'/><feFuncB type='linear' slope='.6' intercept='.4'/></feComponentTransfer></filter><rect width='100%' height='100%' filter='url(%23c)'/></svg>");
+  --spine:linear-gradient(90deg,rgba(80,60,20,.12),transparent 4%,transparent 96%,rgba(80,60,20,.08))}
+.page::-webkit-scrollbar{width:0}
+.in{padding:16px 14px 12px;display:flex;flex-direction:column;gap:14px;min-height:100%}
+/* la carta scorre insieme al testo; sotto resta la stessa carta, così il rimbalzo non mostra mai un blocco vuoto */
+.in{background-color:var(--paper);background-image:var(--grain),var(--crump),var(--spine);background-size:220px 220px,700px 900px,auto;background-blend-mode:normal,var(--crumple),normal}
+.page{background-position:0 0,0 -300px,0 0}
+/* Pagina che si gira: il foglio sopra viene ritagliato lungo la piega, il lembo piegato mostra il retro della carta */
+.page.top{z-index:4}.page.under{z-index:2}
+.ush,.flapw{position:absolute;inset:0;pointer-events:none}
+.ush{z-index:3}.flapw{z-index:5}
+.flap{position:absolute;inset:0;overflow:hidden;border-radius:4px;background-color:var(--paper);background-image:var(--grain),var(--crump);background-blend-mode:normal,var(--crumple);background-size:220px 220px,700px 900px}
+/* la stampa dell'altra faccia che traspare al contrario, poi la luce della curva sopra */
+.ghost{position:absolute;left:0;top:0;transform-origin:0 0;opacity:.2;filter:blur(.5px) grayscale(1);pointer-events:none}
+.ghost img{opacity:.6}
+.flap::after{content:"";position:absolute;inset:0;background-image:var(--curva)}
+:root[data-retro="forte"] .ghost{opacity:.3;filter:blur(.35px) grayscale(1)}
+:root[data-retro="forte"] .flap{background-color:#e3d5b8}
+.book.turning{-webkit-user-select:none;user-select:none}
+.book.turning .page{overflow:hidden}
+/* Testata (come oggi) */
+.mast{text-align:center}
+.mast h1{font-family:var(--gothic);font-weight:400;font-size:clamp(38px,11.5vw,78px);line-height:1;margin:4px 0 8px;text-wrap:balance}
+.line,.line2{display:flex;justify-content:space-between;gap:8px;flex-wrap:wrap;font:700 11px var(--label);letter-spacing:.08em;text-transform:uppercase;padding:5px 0}
+.line{border-top:1px solid var(--rule);border-bottom:1px solid var(--rule)}
+.line2{font-weight:500;color:var(--muted);border-bottom:4px double var(--rule);text-transform:none;letter-spacing:.02em;font-size:12px}
+.arch{color:var(--red);font-weight:700}
+.pghead{display:flex;justify-content:space-between;align-items:baseline;gap:8px;border-bottom:4px double var(--rule);padding-bottom:6px}
+.pghead h2{font-family:var(--head);font-weight:900;font-size:30px;margin:0;color:var(--c)}
+.pghead span{font-family:var(--gothic);font-size:17px;color:var(--muted)}
+
+/* Schede */
+.card{background:var(--card);border:1px solid var(--cardline);border-top:3px solid var(--c,var(--ink));border-radius:10px;padding:12px 14px 10px;box-shadow:0 1px 0 var(--shadow2),0 6px 16px var(--shadow2);min-width:0}
+.card p{margin:0 0 .55em}
+.kick{font:800 11px var(--label);letter-spacing:.12em;text-transform:uppercase;color:var(--c,var(--red));margin-top:2px}
+h2,h3{font-family:var(--head);text-wrap:balance;margin:4px 0 8px}
+.hero h2{font-weight:900;font-size:clamp(28px,7.5vw,42px);line-height:1.05}
+h3{font-weight:700;font-size:22px;line-height:1.15}
+.spalla h3,.lead h3{font-weight:900;font-size:25px}
+.deck{font-family:var(--head);font-style:italic;font-weight:700;font-size:18px;line-height:1.35;color:var(--muted)}
+.drop::first-letter{font-family:var(--head);font-weight:900;float:left;font-size:58px;line-height:.82;padding:6px 8px 0 0}
+.src{font-style:italic;font-size:13px;color:var(--muted);margin:2px 0 0!important}
+.ph{aspect-ratio:16/9;max-width:100%;border-radius:6px;margin:0 0 10px;border:1px solid var(--cardline);display:flex;align-items:flex-end;padding:8px 10px;
+  background:radial-gradient(circle at 1px 1px,var(--dot) 1px,transparent 1.4px) 0 0/5px 5px,linear-gradient(135deg,var(--ph1),var(--ph2))}
+.ph span{font:700 10px var(--label);letter-spacing:.12em;text-transform:uppercase;color:var(--muted);background:var(--card);padding:2px 6px;border-radius:3px}
+.grid .card:not(.lead) .ph{aspect-ratio:2.3/1}
+img.ph{display:block;width:100%;object-fit:cover;padding:0;filter:grayscale(.3) sepia(.15) contrast(1.05)}
+.ph.sq{aspect-ratio:16/9}
+.rest{display:grid;gap:14px}
+.term{color:var(--term);font-weight:600;cursor:pointer;text-decoration:underline dashed;text-decoration-thickness:1.5px;text-underline-offset:4px}
+.term[aria-expanded="true"]{background:var(--term-bg)}
+
+/* Prima pagina */
+.prima{display:grid;gap:14px}
+.boxes{display:block;min-width:0}
+.mini{--c:var(--red);padding:10px 12px}
+.mini h5{font:800 10.5px var(--label);letter-spacing:.12em;text-transform:uppercase;color:var(--red);margin:0 0 4px}
+.mini .t{font-family:var(--head);font-weight:900;font-size:19px;line-height:1.1;margin:0 0 4px}
+.mini p{font-size:15px;line-height:1.45}
+.inside h4{font:800 11px var(--label);letter-spacing:.12em;text-transform:uppercase;color:var(--red);margin:0 0 8px;padding-top:8px;border-top:3px double var(--rule)}
+.tzs{display:grid;gap:8px}
+.tz{display:grid;grid-template-columns:auto 1fr;gap:2px 10px;text-align:left;background:var(--card);border:1px solid var(--cardline);border-left:4px solid var(--c);border-radius:8px;padding:10px 12px;cursor:pointer;color:var(--ink);font:inherit;width:100%}
+.tz b{grid-row:span 2;align-self:start;font:700 11px var(--label);border:1px solid var(--rule);padding:0 5px;margin-top:3px}
+.tz span{font:700 17px/1.25 var(--head)}
+.tz span i{display:block;font:800 10.5px var(--label);font-style:normal;letter-spacing:.12em;text-transform:uppercase;color:var(--c);margin-bottom:2px}
+.tz em{font:500 12px var(--label);font-style:normal;color:var(--muted)}
+.tz em::after{content:" →"}
+
+/* Sezioni */
+.grid{display:grid;gap:14px}
+.folio{margin-top:auto;display:flex;flex-direction:column;align-items:center;gap:3px;text-align:center;border-top:4px double var(--rule);padding:10px 0 6px}
+.folio .fn{font-family:var(--gothic);font-size:20px;line-height:1.1}
+.folio .fm{font:500 11px var(--label);letter-spacing:.02em;line-height:1.5;color:var(--muted)}
+.fine{display:flex;flex-direction:column;align-items:center;gap:10px;text-align:center;padding-top:6px}
+.fine .h{font-family:var(--gothic);font-size:24px;margin:0}
+.fine .prec{display:flex;flex-direction:column;gap:2px;border:1px solid var(--cardline);border-top:3px solid var(--red);background:var(--card);border-radius:10px;padding:10px 18px;width:100%;max-width:340px;text-decoration:none;color:var(--ink)}
+.fine .prec span{font:800 11px var(--label);letter-spacing:.1em;text-transform:uppercase;color:var(--red)}
+.fine .prec b{font-family:var(--head);font-size:18px}
+.fine .tutte{font:700 12px var(--label);color:var(--red);text-decoration:none}
+/* Caroselli con i pallini */
+.car{min-width:0}
+.track{display:flex;gap:12px;overflow-x:auto;scroll-snap-type:x mandatory;scrollbar-width:none;overscroll-behavior-x:contain;align-items:stretch;padding-bottom:2px}
+.track::-webkit-scrollbar{display:none}
+.track>*{flex:0 0 100%;scroll-snap-align:start;min-width:0}
+.dots{display:flex;justify-content:center;gap:7px;padding-top:9px}
+.dots span{width:7px;height:7px;border-radius:50%;background:var(--soft);transition:background .2s,transform .2s}
+.dots span.on{background:var(--ink);transform:scale(1.2)}
+/* Indice in basso: pagine del giornale e impostazioni di lettura */
+.menu,.guide{position:fixed;inset:0;z-index:20;background:rgba(20,14,4,.38);display:flex;align-items:flex-end;justify-content:center;
+  padding:calc(env(safe-area-inset-top,0px) + 30px) max(8px,env(safe-area-inset-right,0px)) calc(64px + env(safe-area-inset-bottom,0px)) max(8px,env(safe-area-inset-left,0px))}
+.guide{align-items:center;padding-bottom:calc(20px + env(safe-area-inset-bottom,0px))}
+.menu .box,.guide .box{position:relative;width:100%;max-width:520px;max-height:100%;overflow-y:auto;overscroll-behavior:contain;background:var(--card);border:1px solid var(--rule);border-top:4px double var(--rule);
+  border-radius:14px;padding:14px 16px 16px;box-shadow:0 -8px 30px var(--shadow)}
+@media (prefers-reduced-motion:no-preference){.menu:not([hidden]) .box{animation:su .22s ease-out}@keyframes su{from{transform:translateY(24px);opacity:0}to{transform:none;opacity:1}}}
+.menu .row{display:flex;flex-direction:column;gap:7px;margin-bottom:12px}
+.menu .lab{font:700 13px var(--label)}
+.seg{display:flex;border:1px solid var(--rule);border-radius:9px;overflow:hidden}
+.seg button{flex:1;display:flex;align-items:center;justify-content:center;gap:5px;min-height:40px;background:none;border:0;border-left:1px solid var(--rule);color:var(--ink);font:600 13px var(--label);cursor:pointer;padding:6px 4px}
+.seg button:first-child{border-left:0}
+.seg button svg{width:16px;height:16px}
+.seg button[aria-pressed="true"]{background:var(--ink);color:var(--paper)}
+.seg.sz button{font-family:var(--head);font-weight:900}
+.sample{border:1px solid var(--cardline);border-top:3px solid var(--ita);border-radius:10px;background:var(--paper);padding:9px 12px 8px;--c:var(--ita)}
+.sample h3{font-size:20px;margin:2px 0 4px}
+.sample p{margin:0;font-size:15px;line-height:1.45}
+.lnk{display:flex;align-items:center;gap:12px;width:100%;text-align:left;background:none;border:0;border-top:1px dotted var(--soft);padding:9px 2px;color:var(--ink);text-decoration:none;cursor:pointer;font:inherit}
+h4+.lnk{border-top:0}
+.lnk img{border-radius:9px;flex:none;box-shadow:0 1px 4px var(--shadow2)}
+.lnk .ar{flex:none;width:36px;height:36px;display:grid;place-items:center;border:1px solid var(--cardline);border-radius:9px;font:700 17px var(--head)}
+.lnk span{flex:1;min-width:0}
+.lnk b{display:block;font:700 14px var(--label)}
+.lnk small{font-size:13px;color:var(--muted)}
+.lnk::after{content:"›";font:400 24px var(--head);color:var(--muted)}
+/* Istruzioni per la schermata Home */
+.gh{display:flex;align-items:center;gap:12px;padding:2px 34px 12px 0}
+.gh img{border-radius:14px;box-shadow:0 2px 8px var(--shadow2);flex:none}
+.gh b{display:block;font:900 20px/1.15 var(--head)}
+.gh small{display:block;font-size:14px;line-height:1.35;color:var(--muted);margin-top:3px}
+.steps{list-style:none;margin:12px 0 0;padding:0;counter-reset:s}
+.steps li{display:grid;grid-template-columns:30px 1fr;gap:10px;align-items:start;padding:10px 0;border-top:1px dotted var(--soft);font-size:16px;line-height:1.4}
+.steps li:first-child{border-top:0}
+.steps li::before{counter-increment:s;content:counter(s);width:28px;height:28px;border-radius:50%;background:var(--ink);color:var(--paper);display:grid;place-items:center;font:700 13px var(--label)}
+.steps .k{display:inline-flex;align-items:center;gap:4px;vertical-align:middle;border:1px solid var(--rule);border-radius:7px;padding:1px 7px;font:700 13px var(--label);white-space:nowrap;background:var(--paper)}
+.steps .k svg{width:16px;height:16px}
+.gok{margin:12px 0 0;padding:10px 12px;border-radius:10px;background:var(--paper);border:1px solid var(--loc);color:var(--loc);font:700 14px var(--label)}
+.inst{margin-top:12px;width:100%;min-height:44px;border-radius:10px;border:0;background:var(--ink);color:var(--paper);font:700 15px var(--label);cursor:pointer}
+/* Avviso */
+.toast{position:fixed;left:12px;right:12px;margin:0 auto;width:fit-content;bottom:calc(72px + env(safe-area-inset-bottom,0px));z-index:15;display:flex;align-items:center;gap:10px;max-width:calc(100% - 24px);background:var(--ink);color:var(--paper);border-radius:10px;padding:9px 10px 9px 14px;font:600 13px var(--label);box-shadow:0 8px 24px var(--shadow)}
+.toast button{background:var(--paper);color:var(--ink);border:0;border-radius:7px;font:700 12px var(--label);padding:6px 10px;white-space:nowrap;cursor:pointer}
+
+/* Meteo */
+.wxl{list-style:none;margin:6px 0 0;padding:0}
+.wxl li{display:grid;grid-template-columns:30px minmax(0,1fr) auto;gap:10px;align-items:center;padding:8px 0;border-top:1px dotted var(--soft)}
+.wxl li:first-child{border-top:0}
+.wx svg{width:26px;height:26px;color:var(--ink);display:block}
+.wx .wxl svg{--paper:var(--card)}
+.lu{font:700 16px/1.2 var(--head)}
+.lu small{display:block;font:400 14px/1.35 var(--body);color:var(--muted)}
+.wxl b{font:700 14px var(--label);font-variant-numeric:tabular-nums;white-space:nowrap}
+.note{font-size:15px;color:var(--muted);margin:0}
+
+/* Barra in basso: frecce per sfogliare, al centro l'indice (tocca per tutte le pagine e le impostazioni) */
+.bar{position:fixed;left:0;right:0;bottom:0;z-index:21;display:flex;align-items:center;justify-content:space-between;gap:8px;background:var(--desk);border-top:1px solid var(--edge);
+  height:calc(56px + env(safe-area-inset-bottom,0px));padding:0 max(10px,env(safe-area-inset-right,0px)) env(safe-area-inset-bottom,0px) max(10px,env(safe-area-inset-left,0px))}
+.bar .nav{flex:none;width:46px;height:40px;font:700 18px var(--label);background:var(--paper);border:1px solid var(--rule);color:var(--ink);cursor:pointer;border-radius:8px;padding:0}
+.bar .nav:disabled{opacity:.3;cursor:default}
+.where{flex:1;min-width:0;max-width:340px;height:44px;display:flex;flex-direction:column;align-items:center;justify-content:center;gap:1px;background:var(--paper);border:1px solid var(--edge);border-top:3px solid var(--c,var(--ink));border-radius:8px;color:var(--ink);cursor:pointer;padding:0 8px}
+.where .name{font:800 12px var(--label);letter-spacing:.1em;text-transform:uppercase;white-space:nowrap;overflow:hidden;text-overflow:ellipsis;max-width:100%;color:var(--c,var(--ink))}
+.where .name::after{content:" ▾";color:var(--muted)}
+.where[aria-expanded="true"] .name::after{content:" ▴"}
+.where .num{font:500 11px var(--label);color:var(--muted)}
+/* Spiegazione delle parole (come oggi) */
+.pop{position:fixed;left:0;right:0;bottom:calc(60px + env(safe-area-inset-bottom,0px));z-index:9;display:flex;justify-content:center;padding:0 max(12px,env(safe-area-inset-right,0px)) 10px max(12px,env(safe-area-inset-left,0px))}
+.pop .box{max-width:620px;width:100%;background:var(--card);border:1px solid var(--rule);border-top:4px double var(--rule);border-radius:10px;padding:12px 44px 12px 14px;box-shadow:0 8px 24px var(--shadow);position:relative;max-height:60vh;overflow-y:auto}
+.pop .w{font-family:var(--head);font-weight:900;font-size:20px;color:var(--term);margin:0 0 4px}
+.pop .d{margin:0;font-size:16px;line-height:1.45}
+.pop .long{margin-top:6px;font-size:15px}
+.pop .x{position:absolute;top:8px;right:8px;width:30px;height:30px;border-radius:50%;border:1px solid var(--rule);background:none;color:var(--ink);font:700 16px var(--label);cursor:pointer}
+.pop .more{margin-top:8px;background:none;border:0;border-top:1px dotted var(--soft);width:100%;text-align:left;padding:8px 0 0;font:700 12px var(--label);letter-spacing:.08em;text-transform:uppercase;color:var(--term);cursor:pointer}
+
+/* Tablet */
+@media (min-width:700px){
+  body{font-size:18px}
+  .book{top:calc(env(safe-area-inset-top,0px) + 14px);left:max(16px,env(safe-area-inset-left,0px));right:max(16px,env(safe-area-inset-right,0px))}
+  .in{padding:22px 26px 16px;gap:18px}
+  .menu .box{max-width:460px}
+  .prima{grid-template-columns:1.6fr 1fr;align-items:start;gap:18px}
+  .hero{grid-row:span 2}
+  .boxes .track{display:grid;grid-template-columns:1fr;gap:14px;overflow:visible}
+  .car .dots{display:none}
+  .wxcar{grid-column:1/-1}
+  .wxcar .track{display:grid;grid-template-columns:1fr 1fr;gap:18px;overflow:visible}
+  .inside{grid-column:1/-1}
+  .tzs{grid-template-columns:repeat(3,1fr);gap:12px}
+  .grid{gap:18px}
+  .grid .lead .lp .ph{aspect-ratio:2.4/1;margin:0 0 12px}
+  .grid .lead .lt{column-count:2;column-gap:24px}
+  .grid .lead .lt .kick,.grid .lead .lt h3{column-span:all}
+  .grid .lead h3{font-size:30px}
+  .rest{display:block;column-count:2;column-gap:18px}
+  .rest .card{break-inside:avoid;display:block;margin-bottom:18px}
+  .wx{grid-template-columns:1fr 1fr;align-items:start}
+  .wx .lead{grid-column:1/-1}
+}
+
+/* Tablet in orizzontale e schermi larghi */
+@media (min-width:1080px){
+  .in{padding:24px 32px 18px}
+  .prima{grid-template-columns:1.5fr 1fr 1fr}
+  .hero{grid-row:span 2}
+  .spalla{grid-column:2}
+  .boxes{grid-column:3;grid-row:1/span 2}
+  .tzs{grid-template-columns:repeat(3,1fr)}
+  .rest{column-count:3}
+  .grid .lead .lp .ph{aspect-ratio:3.6/1}
+}
+
+/* Telefono: più spazio al testo, titoli su una riga, schede compatte */
+@media (max-width:699px){
+  .in{padding:14px 10px 10px;gap:12px}
+  .card{padding:11px 12px 8px}
+  .pghead{flex-direction:column-reverse;align-items:flex-start;gap:2px}
+  .pghead span{font-size:15px;line-height:1}
+  .pghead h2{font-size:27px;line-height:1.15;white-space:nowrap;overflow:hidden;text-overflow:ellipsis;max-width:100%}
+  .mini p{font-size:15.5px}
+
+  .mini h5{margin-bottom:6px}
+  .tzs{gap:0;background:var(--card);border:1px solid var(--cardline);border-radius:10px;padding:2px 12px;box-shadow:0 1px 0 var(--shadow2),0 6px 16px var(--shadow2)}
+  .tz{background:none;border:0;border-top:1px dotted var(--soft);border-radius:0;padding:9px 0;grid-template-columns:auto 1fr;align-items:baseline}
+  .tz:first-child{border-top:0}
+  .tz b{grid-row:auto;margin-top:0;border-color:var(--c);color:var(--c)}
+  .tz span{font-size:16px}
+  .tz em{display:none}
+}
+
+/* Pannelli come ritagli di carta: Sommario e Impostazioni sono le due facce della stessa scheda */
+.menu .box,.guide .box{border:0;border-radius:2px;padding:0 16px 14px;background-color:var(--paper);background-image:var(--grain);box-shadow:0 1px 0 var(--edge),0 14px 34px rgba(20,12,0,.38);overflow-x:hidden}
+.menu .box{padding:0;max-width:440px}
+.menu .x,.guide .x{position:absolute;width:34px;height:34px;border-radius:50%;border:0;background:none;color:var(--ink);font:700 20px var(--label);cursor:pointer;top:6px;right:6px;z-index:2}
+.views{display:flex;width:300%;transition:transform .3s ease}
+@media (prefers-reduced-motion:reduce){.views{transition:none}}
+.view{width:33.3333%;padding:0 16px 14px;display:flex;flex-direction:column}
+.mh{text-align:center;padding:12px 30px 8px;border-bottom:4px double var(--rule);margin:0 0 4px}
+.mh .g{display:block;font:400 30px/1.05 var(--gothic)}
+.mh small{font:700 10.5px var(--label);letter-spacing:.08em;text-transform:uppercase;color:var(--muted)}
+.idx{list-style:none;margin:0;padding:0}
+.idx button{display:grid;grid-template-columns:auto 1fr auto;align-items:baseline;gap:8px;width:100%;background:none;border:0;border-bottom:1px dotted var(--soft);padding:10px 2px 9px;color:var(--ink);font:inherit;text-align:left;cursor:pointer}
+.idx .t{font:700 18px var(--head)}
+.idx .dl{border-bottom:2px dotted var(--soft);align-self:end;margin-bottom:6px}
+.idx b{font:700 11px var(--label);border:1px solid var(--c);color:var(--c);padding:1px 6px;font-variant-numeric:tabular-nums}
+.idx button[aria-current="page"]{background:linear-gradient(90deg,transparent,var(--card) 8%,var(--card) 92%,transparent)}
+.idx button[aria-current="page"] b{background:var(--c);color:var(--paper)}
+.mfoot{display:flex;gap:10px;margin-top:auto;padding-top:14px}
+.mbtn{flex:1;display:flex;align-items:center;justify-content:center;gap:7px;min-height:44px;border:1px solid var(--rule);background:var(--card);color:var(--ink);font:700 13px var(--label);border-radius:4px;text-decoration:none;cursor:pointer}
+.mbtn svg{width:18px;height:18px}
+.back{background:none;border:0;padding:6px 0;font:700 13px var(--label);color:var(--red);cursor:pointer}
+.menu .row{margin:10px 0 0}
+.sample{margin-top:8px;padding:7px 12px 6px}
+.sample h3{font-size:18px}
+.view .lnk{margin-top:12px;border-top:1px dotted var(--soft)}
+/* Nota sulla parola: ferma in basso sopra la barra, cresce verso l'alto e non salta mai */
+.pop{left:max(10px,env(safe-area-inset-left,0px));right:max(10px,env(safe-area-inset-right,0px));top:auto;bottom:calc(64px + env(safe-area-inset-bottom,0px));padding:0;display:flex;justify-content:center}
+.pop .box{width:100%;max-width:560px;max-height:55vh;overflow-y:auto;border:0;border-top:3px solid var(--term);border-radius:2px;padding:10px 40px 12px 14px}
+.pop .w{font-size:22px;font-style:italic;color:var(--ink);margin:0 0 6px}
+.pop .w::after{content:"";display:block;width:36px;height:3px;background:var(--term);margin-top:5px}
+.pop .x{border:0;top:4px;right:4px;font-size:19px;background:none}
+.pop .more{border-top:1px solid var(--rule);text-align:right;color:var(--red)}
+.pop .long{border-left:3px solid var(--soft);padding-left:10px}
+/* Pannelli di carta stropicciata, come il foglio, con il giornale dietro un po' sfocato */
+.menu .box,.guide .box,.pop .box{background-color:var(--paper);background-image:var(--grain),var(--crump);background-size:220px 220px,700px 900px;background-blend-mode:normal,var(--crumple);
+  box-shadow:0 1px 0 var(--edge),0 3px 6px rgba(20,12,0,.18),0 18px 40px rgba(20,12,0,.38)}
+/* Archivio */
+.arcl{list-style:none;margin:0;padding:0}
+.arcl a{display:grid;grid-template-columns:1fr auto;align-items:baseline;gap:8px;padding:9px 2px;border-bottom:1px dotted var(--soft);color:var(--ink);text-decoration:none}
+.arcl b{font:700 17px var(--head)}
+.arcl small{font:600 11px var(--label);letter-spacing:.08em;text-transform:uppercase;color:var(--muted)}
+.arcl a.on small{color:var(--loc)}
+.arcl .day{font:800 10.5px var(--label);letter-spacing:.12em;text-transform:uppercase;color:var(--red);padding:12px 0 2px}
+.mfoot .tutte{margin-left:auto;text-decoration:none}
+/* Numeri quadrati a destra anche in "Nelle altre pagine" */
+.tz{grid-template-columns:minmax(0,1fr) auto}
+.tz b{grid-column:2;grid-row:1;border-radius:0}
+.tz span{grid-column:1;grid-row:1}
+.tz em{grid-column:1}
+@media (min-width:700px){.tz b{grid-row:1/span 2}}
+/* Testata un po' più giù, fuori dalla sfumatura di Safari sotto l'ora */
+.book{top:calc(env(safe-area-inset-top,0px) + 16px)}
+
+/* Prova: carta stropicciata anche nelle schede, più leggera del foglio */
+:root{--velo:rgba(246,241,229,.55)}
+@media (prefers-color-scheme:dark){:root:not([data-theme="light"]){--velo:rgba(42,38,31,.55)}}
+:root[data-theme="dark"]{--velo:rgba(42,38,31,.55)}
+[data-schede="carta"] .card,[data-schede="carta"] .tzs{background-image:linear-gradient(var(--velo),var(--velo)),var(--crump);background-size:auto,700px 900px;background-blend-mode:normal,var(--crumple)}
+/* carta: sta sul testo e scorre con lui; sopra e sotto (rimbalzo) la continua il foglio, con la stessa trama allineata */
+:root{--velo2:linear-gradient(transparent,transparent)}
+@media (prefers-color-scheme:dark){:root:not([data-theme="light"]){--crumple:soft-light;--velo2:linear-gradient(rgba(36,32,26,.5),rgba(36,32,26,.5))}}
+:root[data-theme="dark"]{--crumple:soft-light;--velo2:linear-gradient(rgba(36,32,26,.5),rgba(36,32,26,.5))}
+.page{background-image:var(--grain),var(--velo2),var(--crump),var(--crump),var(--spine);background-size:220px 220px,auto,700px 900px,700px 900px,auto;background-blend-mode:normal,normal,var(--crumple),var(--crumple),normal;background-position:0 0,0 0,0 0,350px 450px,0 0}
+.in{position:relative;z-index:0;background-image:var(--grain),var(--velo2),var(--crump),var(--crump),var(--spine);background-size:220px 220px,auto,700px 900px,700px 900px,auto;background-blend-mode:normal,normal,var(--crumple),var(--crumple),normal;background-position:0 0,0 0,0 0,350px 450px,0 0}
+.in::before{content:"";position:absolute;left:0;right:0;bottom:100%;height:100vh;pointer-events:none;background-color:var(--paper);background-image:var(--grain),var(--velo2),var(--crump),var(--crump),var(--spine);background-size:220px 220px,auto,700px 900px,700px 900px,auto;background-blend-mode:normal,normal,var(--crumple),var(--crumple),normal;background-position:0 100%,0 0,0 100%,350px calc(100% + 450px),0 0}
+/* schede: stessa carta del foglio, che traspare */
+.card,.tzs{background-color:color-mix(in srgb,var(--card) 50%,transparent)}
+[data-schede="liscia"] .card,[data-schede="liscia"] .tzs{background-color:var(--card)}
+[data-schede="carta"] .card,[data-schede="carta"] .tzs{background-image:none}
+/* retro: carta vera che gira insieme al foglio, stampa più leggibile */
+.ghost{opacity:1;filter:none}
+.gpaper{position:absolute;inset:0;background-color:var(--paper);background-image:var(--grain),var(--velo2),var(--crump),var(--crump),var(--spine);background-size:220px 220px,auto,700px 900px,700px 900px,auto;background-blend-mode:normal,normal,var(--crumple),var(--crumple),normal;background-position:0 0,0 0,0 0,350px 450px,0 0}
+.ghost{will-change:transform}.gink{position:relative;opacity:.34}.gink img{filter:grayscale(1)}
+:root[data-retro="forte"] .ghost{opacity:1;filter:none}
+:root[data-retro="forte"] .gink{opacity:.42}
+/* === carta in immagine (leggera da disegnare) e girata fatta solo di spostamenti === */
+:root{--carta:url(../carta-chiara.jpg)}
+@media (prefers-color-scheme:dark){:root:not([data-theme="light"]){--carta:url(../carta-scura.jpg)}}
+:root[data-theme="dark"]{--carta:url(../carta-scura.jpg)}
+.page,.in,.t-keep{background-color:var(--paper);background-image:var(--carta),var(--spine);background-size:700px 900px,auto;background-position:0 0,0 0;background-blend-mode:normal}
+.in::before{background-image:var(--carta),var(--spine);background-size:700px 900px,auto;background-position:0 100%,0 0;background-blend-mode:normal}
+.gpaper,.menu .box,.guide .box,.pop .box{background-image:var(--carta);background-size:700px 900px;background-blend-mode:normal}
+.gpaper{background-position:0 0}
+.book.turning .page{overflow-y:auto}
+.flapw{overflow:hidden;border-radius:4px}
+.t-clip,.t-wrl,.t-flap,.t-curva,.t-ush{position:absolute;left:0;top:0;transform-origin:0 0;will-change:transform;pointer-events:none}
+.t-clip{overflow:hidden}
+.t-keep{position:absolute;inset:0;overflow:hidden;border-radius:4px}
+.t-keep>.in{min-height:100%}
+.t-flap{width:100%;height:100%;overflow:hidden;border-radius:4px;background:var(--paper);box-shadow:0 0 12px rgba(20,12,0,.25)}
+.t-flap .gpaper{position:absolute;inset:0}
+.t-flap .gink{position:absolute;left:0;top:0;right:0;opacity:.34}
+.t-curva{width:100px;background:linear-gradient(90deg,rgba(30,20,5,.22),rgba(30,20,5,.10) 6%,rgba(30,20,5,.04) 22%,rgba(30,20,5,0) 55%,rgba(30,20,5,.10))}
+.t-ush{width:100px;background:linear-gradient(90deg,rgba(20,12,0,.55),rgba(20,12,0,.2) 25%,rgba(20,12,0,0))}
+.gink .in{background:none}.gink .in::before{display:none}
+.t-copia{position:absolute;left:0;top:0}.t-keep .t-copia>.in{min-height:0}
+/* freccetta disegnata: gira su se stessa senza cambiare misura, la scritta resta ferma */
+.where .name::after{content:"";display:inline-block;vertical-align:middle;margin:-2px 0 0 .5em;width:0;height:0;border-left:4px solid transparent;border-right:4px solid transparent;border-top:5px solid var(--muted);transition:transform .2s}
+.where[aria-expanded="true"] .name::after{content:"";transform:rotate(180deg)}
+/* retro: le foto della pagina girata si intravedono appena, come l'inchiostro */
+.gink img{opacity:.3;filter:grayscale(1)}
+.gink .ph,.gink figure{background:none!important}
+:root[data-theme="dark"] .gink{opacity:.26}
+@media (prefers-color-scheme:dark){:root:not([data-theme="light"]) .gink{opacity:.26}}
+/* === effetto carta regolabile: la trama è al doppio, un velo del colore medio la attenua (--ca: 0 = piena, 1 = liscia) === */
+:root{--ca:.5;--cm:200 193 180;--carta:url(../carta-chiara.jpg)}
+@media (prefers-color-scheme:dark){:root:not([data-theme="light"]){--cm:33 29 24;--carta:url(../carta-scura.jpg)}}
+:root[data-theme="dark"]{--cm:33 29 24;--carta:url(../carta-scura.jpg)}
+.in,.t-keep{background-color:rgb(var(--cm));background-image:linear-gradient(rgb(var(--cm) / var(--ca)),rgb(var(--cm) / var(--ca))),var(--carta),var(--spine);background-size:auto,700px 900px,auto;background-position:0 0,0 0,0 0}
+/* in fondo la trama sfuma nel colore del foglio: nel rimbalzo non si vede lo stacco */
+.in{background-image:linear-gradient(rgb(var(--cm) / 0) calc(100% - 110px),rgb(var(--cm))),linear-gradient(rgb(var(--cm) / var(--ca)),rgb(var(--cm) / var(--ca))),var(--carta),var(--spine);background-size:auto,auto,700px 900px,auto;background-position:0 0,0 0,0 0,0 0}
+.in::before{background-color:rgb(var(--cm));background-image:linear-gradient(rgb(var(--cm) / var(--ca)),rgb(var(--cm) / var(--ca))),var(--carta),var(--spine);background-size:auto,700px 900px,auto;background-position:0 0,0 100%,0 0}
+.page{background-color:rgb(var(--cm));background-image:var(--spine);background-size:auto;background-position:0 0}
+.gpaper,.menu .box,.guide .box,.pop .box{background-color:rgb(var(--cm));background-image:linear-gradient(rgb(var(--cm) / var(--ca)),rgb(var(--cm) / var(--ca))),var(--carta);background-size:auto,700px 900px}
+.fine .prec{background-color:color-mix(in srgb,var(--card) 50%,transparent)}
+.cartar{display:flex;align-items:center;gap:10px}
+.cartar small{font:600 11px var(--label);color:var(--muted);text-transform:uppercase;letter-spacing:.06em}
+.cartar input{flex:1;accent-color:var(--ink);height:28px}
+/* ombra della curva: copre tutto il lembo, anche oltre la parte sfumata (prima restava una fascia più chiara) */
+.t-curva{background:linear-gradient(90deg,rgba(30,20,5,.22),rgba(30,20,5,.10) 3%,rgba(30,20,5,.04) 11%,rgba(30,20,5,0) 27.5%,rgba(30,20,5,.10) 50%,rgba(30,20,5,.10))}
+/* filetti e puntini: un solo colore, più deciso quanto più la carta è stropicciata */
+:root{--filo:color-mix(in srgb,var(--muted) calc(45% + (1 - var(--ca)) * 45%),transparent)}
+.lnk,.view .lnk,.steps li,.wxl li,.tz{border-top-color:var(--filo)}
+.idx button,.arcl a,.idx .dl{border-bottom-color:var(--filo)}
+.dots span:not(.on){background:var(--filo)}
+/* === una sola "scheda" in tutto il giornale: carta più chiara che lascia vedere la trama del foglio === */
+:root{--scheda:color-mix(in srgb,var(--card) 50%,transparent)}
+.card,.tz,.tzs,.fine .prec,.sample,.mbtn,.gok,.steps .k{background-color:var(--scheda)}
+[data-schede="liscia"] .card,[data-schede="liscia"] .tzs{background-color:var(--card)}
+.idx button[aria-current="page"]{background:linear-gradient(90deg,transparent,var(--scheda) 8%,var(--scheda) 92%,transparent)}
+/* sulla barra in basso sotto non c'è il foglio: la carta la portano i tasti stessi */
+.where,.bar .nav{background-color:rgb(var(--cm));background-image:linear-gradient(var(--scheda),var(--scheda)),linear-gradient(rgb(var(--cm) / var(--ca)),rgb(var(--cm) / var(--ca))),var(--carta);background-size:auto,auto,700px 900px}
+@media (max-width:699px){.tzs .tz{background:none}}
+@media (min-width:700px){.tzs{background:none}}
+/* === prova "stampato sul foglio": niente riquadri, le notizie separate da filetti come in un quotidiano === */
+[data-schede="stampa"] .card,[data-schede="stampa"] .tzs,[data-schede="stampa"] .tz,[data-schede="stampa"] .fine .prec{background:none!important;border:0;border-radius:0;box-shadow:none;padding-left:0;padding-right:0}
+[data-schede="stampa"] .card{border-top:1px solid var(--rule);padding-top:12px;padding-bottom:4px}
+[data-schede="stampa"] .card.hero,[data-schede="stampa"] .grid>.card:first-child,[data-schede="stampa"] .prima>.card:first-child{border-top:0;padding-top:4px}
+[data-schede="stampa"] .card.mini{border-top:3px double var(--rule)}
+[data-schede="stampa"] .ph{border-radius:2px}
+[data-schede="stampa"] .tzs{padding:0}
+[data-schede="stampa"] .tz{border-top:1px dotted var(--filo);padding:9px 0}
+[data-schede="stampa"] .tz:first-child{border-top:0}
+[data-schede="stampa"] .fine .prec{border-top:1px solid var(--rule);border-bottom:1px solid var(--rule);padding:8px 0}
+@media (min-width:700px){[data-schede="stampa"] .rest{column-rule:1px solid var(--filo)}[data-schede="stampa"] .rest .card:first-child{border-top:0}}
+/* foto come stampate: il bianco prende il colore della carta invece di accendersi */
+img.ph{mix-blend-mode:multiply}
+:root[data-theme="dark"] img.ph{mix-blend-mode:normal;filter:grayscale(.3) sepia(.15) brightness(.72) contrast(1.05)}
+@media (prefers-color-scheme:dark){:root:not([data-theme="light"]) img.ph{mix-blend-mode:normal;filter:grayscale(.3) sepia(.15) brightness(.72) contrast(1.05)}}
+/* caroselli: si vede l'inizio del pezzo dopo, così si capisce che si scorre di lato */
+@media (max-width:699px){
+  .track>*{flex-basis:86%}
+  [data-schede="stampa"] .track{gap:0}
+  [data-schede="stampa"] .track>*{padding-right:14px}
+  [data-schede="stampa"] .track>*+*{border-left:1px solid var(--filo);padding-left:14px}
+}
+/* foto: più vive, con la trama della carta sopra in tutti e due i temi */
+img.ph{filter:grayscale(.08) sepia(.06) contrast(1.03)}
+.phw{position:relative;display:block;margin:0 0 10px;cursor:zoom-in}
+.phw>img.ph{margin:0}
+.phw::after{content:"";position:absolute;inset:0;border-radius:inherit;pointer-events:none;background:url(../carta-chiara.jpg) 0 0/700px 900px;mix-blend-mode:soft-light;opacity:calc(1 - var(--ca))}
+:root[data-theme="dark"] img.ph{mix-blend-mode:normal;filter:grayscale(.08) sepia(.06) brightness(.88) contrast(1.03)}
+@media (prefers-color-scheme:dark){:root:not([data-theme="light"]) img.ph{mix-blend-mode:normal;filter:grayscale(.08) sepia(.06) brightness(.88) contrast(1.03)}}
+/* foto ingrandita al tocco */
+.zoom{position:fixed;inset:0;z-index:60;display:flex;align-items:center;justify-content:center;padding:16px;background:rgba(10,8,5,.86);cursor:zoom-out;animation:zf .18s ease-out}
+.zoom img{max-width:100%;max-height:100%;border-radius:3px;box-shadow:0 10px 40px rgba(0,0,0,.5)}
+.zoom small{position:absolute;left:16px;right:16px;bottom:calc(16px + env(safe-area-inset-bottom,0px));text-align:center;font:600 12px var(--label);color:#e9e2d2}
+@keyframes zf{from{opacity:0}to{opacity:1}}
+.phw:empty{display:none}
+/* tema scuro: la foto è "stampata" su un ritaglio di carta chiara un po' in ombra, così il bianco non abbaglia */
+:root[data-theme="dark"] .phw{isolation:isolate;background:url(../carta-chiara.jpg) 0 0/700px 900px;filter:brightness(.8)}
+:root[data-theme="dark"] .phw img.ph{mix-blend-mode:multiply;filter:grayscale(.08) sepia(.06) contrast(1.03)}
+@media (prefers-color-scheme:dark){:root:not([data-theme="light"]) .phw{isolation:isolate;background:url(../carta-chiara.jpg) 0 0/700px 900px;filter:brightness(.8)}
+:root:not([data-theme="light"]) .phw img.ph{mix-blend-mode:multiply;filter:grayscale(.08) sepia(.06) contrast(1.03)}}
+/* parola aperta: evidenziata nel colore delle parole spiegate, si vede anche sulla carta */
+.term[aria-expanded="true"]{background:color-mix(in srgb,var(--term) 26%,transparent);box-shadow:0 0 0 3px color-mix(in srgb,var(--term) 26%,transparent);border-radius:3px;text-decoration-style:solid;text-decoration-thickness:2px}
+:root[data-theme="dark"] .term[aria-expanded="true"]{background:color-mix(in srgb,var(--term) 32%,transparent);box-shadow:0 0 0 3px color-mix(in srgb,var(--term) 32%,transparent)}
+@media (prefers-color-scheme:dark){:root:not([data-theme="light"]) .term[aria-expanded="true"]{background:color-mix(in srgb,var(--term) 32%,transparent);box-shadow:0 0 0 3px color-mix(in srgb,var(--term) 32%,transparent)}}
+/* meteo su telefono: il carosello chiuso da due filetti doppi, come quello della prima pagina */
+@media (max-width:699px){
+  [data-schede="stampa"] .wxcar{border-top:3px double var(--rule);border-bottom:3px double var(--rule);padding-bottom:10px;margin-top:4px}
+  [data-schede="stampa"] .wxcar .card{border-top:0}
+  [data-schede="stampa"] .wx .note{margin-top:12px}
+}
+/* === meteo con la mappa: Nord, Centro e Sud su una cartina, Oggi/Domani con due tasti === */
+.wxm{display:block}
+.wxmap{padding-top:12px}
+[data-schede="stampa"] .wxmap{border-top:3px double var(--rule);border-bottom:3px double var(--rule);padding-bottom:10px;margin-top:4px}
+.wxtab{margin:0 0 6px}
+.wxtab button{font-size:12.5px}
+.mapbox{position:relative;max-width:330px;margin:0 auto}
+.wx svg.itmap{display:block;width:100%;height:auto;color:inherit}
+.itmap .land{fill:color-mix(in srgb,var(--ink) 7%,transparent);stroke:var(--ink);stroke-width:1.1;stroke-linejoin:round}
+.itmap .conf{stroke:var(--muted);stroke-width:1.2;stroke-dasharray:4 4;fill:none}
+.itmap .casa{fill:var(--red)}
+.itmap .casat{font:700 9.5px var(--label);fill:var(--red);text-anchor:start;paint-order:stroke;stroke:rgb(var(--cm));stroke-width:3px;letter-spacing:.02em}
+.zl{position:absolute;inset:0;pointer-events:none}
+.zch{position:absolute;display:grid;grid-template-columns:auto auto;grid-template-rows:auto auto;column-gap:7px;align-items:center;padding:5px 9px 6px 7px;border:1px solid var(--rule);border-radius:9px;background-color:rgb(var(--cm));background-image:linear-gradient(var(--scheda),var(--scheda)),linear-gradient(rgb(var(--cm) / var(--ca)),rgb(var(--cm) / var(--ca))),var(--carta);background-size:auto,auto,700px 900px;box-shadow:0 2px 6px var(--shadow)}
+.zch i{grid-column:1/-1;font:800 10px var(--label);font-style:normal;letter-spacing:.12em;text-transform:uppercase;color:var(--muted)}
+.zch .zi svg{width:26px;height:26px}
+.zch b{font:800 16px var(--label);font-variant-numeric:tabular-nums;white-space:nowrap;line-height:1.1}
+.zch b small{display:block;font:600 9.5px var(--label);color:var(--muted);letter-spacing:.06em;text-transform:uppercase}
+.zn{left:56%;top:4%}
+.zc{left:0;top:37%}
+.zs{left:58%;top:60%}
+.avv{list-style:none;margin:10px 0 0;padding:0}
+.avv li{display:grid;grid-template-columns:30px 1fr;gap:10px;align-items:center;padding:7px 0;border-top:1px dotted var(--filo);font:600 14px var(--label)}
+.avv li:first-child{border-top:3px double var(--rule)}
+.avv .ic svg{width:24px;height:24px;color:var(--ink);display:block}
+.avv0{margin:10px 0 0;padding-top:8px;border-top:3px double var(--rule);font:italic 14px var(--body,inherit);color:var(--muted)}
+.wxmap .casa.kick{margin-top:12px}
+/* mappa v2: icone sui capoluoghi, le tre zone in fila sotto la cartina */
+.wxmap .zch{position:static;box-shadow:none;justify-items:center;grid-template-columns:auto;padding:7px 4px 8px;text-align:center;row-gap:2px}
+.zrow{display:grid;grid-template-columns:repeat(3,1fr);gap:8px;margin-top:8px}
+.zch i{grid-column:auto}
+.zch b{font-size:15.5px}
+.itmap .cap circle{fill:var(--muted)}
+.itmap .cap circle.bg{fill:rgb(var(--cm));stroke:var(--rule);stroke-width:.8}
+.itmap .cap svg{color:var(--ink);overflow:visible}
+.itmap .cap.lum circle.bg{stroke:var(--red);stroke-width:2}
+.itmap .cap{cursor:pointer}
+.ctip{position:absolute;z-index:2;padding:6px 10px;border:1px solid var(--rule);border-radius:8px;background:rgb(var(--cm));box-shadow:0 4px 12px var(--shadow);font:700 13px var(--label);white-space:nowrap;pointer-events:none}
+.ctip small{display:block;font-weight:500;color:var(--muted);font-size:11.5px}
+.mapnota{margin:8px 0 0;font:italic 12.5px var(--body,inherit);color:var(--muted);text-align:center}
+.omsrc{margin:10px 0 0;font:600 11px var(--label);color:var(--muted);text-align:right}
+.omsrc a{color:inherit}
+.wxmap[data-vivo="1"] .riserva{display:none}
+.wxmap:not([data-vivo="1"]) .casa-l,.wxmap:not([data-vivo="1"]) .zrow,.wxmap:not([data-vivo="1"]) .mapnota,.wxmap[data-vivo="0"] .omsrc{display:none}
+.wxmap[data-vivo="0"] .itmap .cap{display:none}
+.wxm:has(.wxmap[data-vivo="1"])+.note{display:none}
+.src a{color:inherit;text-decoration:none}
+.src a:hover{text-decoration:underline}
+.mast .old{color:var(--red);font-weight:700;text-decoration:none}
+
+.segn{margin-top:18px;border-top-style:double;border-top-width:4px}
+.segn .segn-n{font:italic 14px var(--body,inherit);color:var(--muted);margin:2px 0 6px}
+.segn ul{list-style:none;margin:0;padding:0}
+.segn li{border-top:1px dotted var(--filo)}
+.segn li a{display:block;padding:9px 0 8px;color:inherit;text-decoration:none}
+.segn li b{display:block;font:700 16px/1.3 var(--head)}
+.segn li small{display:block;margin-top:3px;font:600 12px var(--label);color:var(--muted);letter-spacing:.02em}
+.segn li b::after{content:" ↗";color:var(--c);font-weight:400}
+
+/* nomi */
+.term.nome{color:var(--ink);text-decoration:underline dotted;text-decoration-color:var(--term);text-decoration-thickness:2.5px;text-underline-offset:4px}
+.pop .k{margin:0 0 2px;font:700 11px var(--label);letter-spacing:.1em;text-transform:uppercase;color:var(--red)}
+/* testata compatta */
+.mast h1{font-size:clamp(30px,8.6vw,64px);margin:0 0 6px;white-space:nowrap}
+.mast .line{border-bottom:4px double var(--rule);font-size:11px}
+.prima .hero .ph.big{margin-top:2px}
+/* meteo, prima le tue città */
+
+
+.wxmap .casa.kick{margin-top:4px}
+.wxmap .casa-l li .lu{font-size:19px}
+/* musica */
+.muscar{margin:6px 0 16px}.box-mus{margin:0;padding-bottom:6px}
+.usc,.clas{list-style:none;margin:6px 0 0;padding:0}
+.usc li{display:grid;grid-template-columns:62px 1fr;column-gap:10px;padding:7px 0;border-bottom:1.5px dotted var(--muted)}
+.usc li i{grid-row:span 2;font:700 10px var(--label);letter-spacing:.08em;text-transform:uppercase;color:var(--muted);align-self:center}
+.usc li b{font-family:var(--head);font-size:17px}.usc li span{font-style:italic}
+.clas{counter-reset:c}.clas li{counter-increment:c;display:grid;grid-template-columns:30px 1fr auto;column-gap:8px;padding:6px 0;border-bottom:1.5px dotted var(--muted)}
+.clas li::before{content:counter(c);grid-row:span 2;font:900 22px var(--head);align-self:center}
+.clas li b{font-family:var(--head);font-size:16px}.clas li span{grid-column:2;color:var(--muted);font-size:14px}.clas li em{grid-row:1/span 2;grid-column:3;align-self:center;font:700 10px var(--label);color:var(--red);text-transform:uppercase}
+
+.muscar .dots{display:flex!important}
+.muscar .track{align-items:start}
+
+.wxmap .gday .casa,.wxmap .gday .casa-l{display:none!important}
+.wxmap:not([data-vivo="1"]) .casa2{display:none}
+.casa2{margin:0 0 12px}.casa2 .kick{margin:0 0 6px}
+.c2row{display:grid;grid-template-columns:1fr 1fr;gap:10px}
+.c2{display:grid;grid-template-columns:auto 1fr;column-gap:8px;align-items:center;border:1px solid var(--rule);border-radius:10px;padding:8px 10px}
+.c2 i{grid-column:1/-1;font:700 10.5px var(--label);font-style:normal;letter-spacing:.08em;text-transform:uppercase;color:var(--muted);margin-bottom:4px}
+.c2 .ic{grid-row:span 2}.c2 .ic svg{width:30px;height:30px}
+.c2 b{font:800 19px var(--label)}.c2 small{grid-column:2;font-size:13px;color:var(--muted);line-height:1.2}
+.wxmap .gday .avv{margin-top:10px}
+.muscar{margin:16px 0 6px}
+
+/* meteo in uno schermo: mappa a sinistra, Nord/Centro/Sud in colonna a destra */
+.wxmap{display:grid;grid-template-columns:minmax(0,1fr) 96px;column-gap:10px;align-items:start}
+.wxmap>*{grid-column:1/-1}
+.wxmap .casa2{grid-row:1}.wxmap .wxtab{grid-row:2;margin-bottom:4px}
+.wxmap .mapbox{grid-column:1;grid-row:3;margin:0;max-width:none}
+.wxmap .zrow{grid-column:2;grid-row:3;grid-template-columns:1fr;gap:8px;margin:0;align-self:center}
+.wxmap .mapnota{grid-row:4;text-align:left;margin-top:4px}
+.wxmap .gday{grid-row:5}.wxmap .omsrc{grid-row:6}
+.wxmap .zch b{font-size:15px}
+.muscar{border-top:3px double var(--rule);border-bottom:3px double var(--rule);padding:4px 0 10px;margin:16px 0 6px}
+/* carosello musica come quello della prima pagina, zone meteo senza riquadro in rilievo */
+.muscar{border-top:0;border-bottom:0;margin-bottom:0}
+[data-schede="stampa"] .muscar .card{border-top:3px double var(--rule)}
+.wxmap .zch{background:none;box-shadow:none}
+
+/* copertine */
+.usc li{grid-template-columns:46px 62px 1fr}.usc li .cov{grid-row:span 2}
+.usc li i{grid-column:2}.usc li b,.usc li span:not(.cov){grid-column:3}
+.clas li{grid-template-columns:26px 46px 1fr auto}.clas li .cov{grid-row:span 2;grid-column:2}
+.clas li b{grid-column:3}.clas li span:not(.cov){grid-column:3}.clas li em{grid-column:4}
+.cov{width:46px;height:46px;border-radius:4px;border:1px solid var(--rule);background:var(--soft) center/cover no-repeat;display:grid;place-items:center;font:400 22px var(--gothic);color:var(--paper);align-self:center}
+.cov.on{color:transparent}
+/* meteo: i giorni di Lumezzane sono i tasti */
+.wxmap[data-vivo="1"] .wxtab{display:none}
+.c2{font:inherit;color:var(--ink);background:none;text-align:left;cursor:pointer}
+.c2[aria-pressed="true"]{background:var(--ink);color:var(--paper);border-color:var(--ink)}
+.c2[aria-pressed="true"] i,.c2[aria-pressed="true"] small{color:var(--paper);opacity:.8}
+.casa2 .kick::after{content:" · tocca un giorno per la mappa";color:var(--muted);letter-spacing:.04em;text-transform:none;font-weight:500}
+.wxmap .mapbox{margin-top:8px}
+/* testata: S e C nuove, un po' piu marcata */
+.gc{font-family:"Manufacturing Consent",var(--gothic);font-size:1.02em}
+.mast h1{-webkit-text-stroke:.7px currentColor}
+.pghead span,.folio .fn,.fine .h,.mh .g{-webkit-text-stroke:.35px currentColor}
+.c2[aria-pressed="true"] .ic{color:var(--paper)}.c2[aria-pressed="true"] .ic svg *{fill:none}
+
+/* musica: sottotitolo sotto l'occhiello */
+.box-mus .sotto{margin:2px 0 4px;font-family:var(--head);font-weight:700;font-size:17px}
+/* testata: piu grande, I nuova */
+.mast h1{font-size:calc((min(100vw,620px) - 44px) / 9.6);letter-spacing:-.01em}
+
+/* gerenza */
+.gerenza{margin-top:4px;padding-top:4px}
+.gerenza .kick{color:var(--red)}
+.gz-row{display:grid;grid-template-columns:1fr 1fr;gap:0;margin-top:6px;border-bottom:1px solid var(--rule)}
+.gz-b{display:flex;flex-direction:column;gap:2px;padding:8px 0 10px;text-decoration:none;color:var(--ink)}
+.gz-b+.gz-b{border-left:1px solid var(--rule);padding-left:12px}
+.gz-b i{font:800 10.5px var(--label);font-style:normal;letter-spacing:.1em;text-transform:uppercase;color:var(--muted)}
+.gz-b b{font-family:var(--head);font-size:17px;line-height:1.2}
+.gz-link{display:flex;justify-content:space-between;align-items:center;padding:9px 0 14px}
+.gz-link a,.gz-link button{font:700 12.5px var(--label);color:var(--red);text-decoration:none;background:none;border:0;padding:0;cursor:pointer}
+.gz-link button{color:var(--ink)}
+
+.mast .ult{color:var(--red);font-weight:700}
+@media (max-width:699px){.pghead{flex-direction:row;align-items:baseline;gap:8px}.pghead h2{font-size:24px}.pghead span{font-size:13px;line-height:1;white-space:nowrap;flex:none}}
+</style>
+<script>try{var t=localStorage.getItem("corriere-tema");if(t)document.documentElement.setAttribute("data-theme",t);var z=localStorage.getItem("corriere-testo");if(z)document.documentElement.setAttribute("data-testo",z)}catch(e){}</script>
+</head>
+<body>
+<main class="book" id="book" data-ed="2026-11-30-sera" data-edl="sera di lunedì 30 novembre" data-arch="1"><section class="page pri" data-name="Prima pagina"><div class="in"><header class="mast"><h1><span class="gc">I</span>l <span class="gc">C</span>orriere dello <span class="gc">S</span>teruz</h1><div class="line"><span>Lunedì 30 novembre 2026 · Sera</span><a class="old" href="../index.html">Edizione passata · vai all'ultima →</a></div></header><div class="prima"><article class="card hero ita"><img class="ph big" src="https://static-prod.cdnilpost.com/wp-content/uploads/2026/11/30/1796034933-stasi.jpg" alt="Alberto Stasi fuori dal tribunale di Pavia (ANSA/Pavia Press)" loading="lazy" referrerpolicy="no-referrer" onerror="var c=this.closest('.lead');if(c)c.classList.remove('wf');(this.closest('.lp')||this).remove()"><div class="kick">Italia · Caso Garlasco</div><h2>Garlasco, la procura generale di Milano chiede la revisione del processo ad Alberto Stasi</h2><p class="deck">Secondo la procuratrice generale Francesca Nanni i nuovi elementi delle indagini potrebbero dimostrare che Stasi, condannato a 16 anni per l&#x27;omicidio di Chiara Poggi, va assolto. Decide la Corte d&#x27;appello di Brescia. La famiglia Poggi prende le distanze.</p><p class="drop">La <span class="term" role="button" tabindex="0" data-d="La magistrata che guida la procura generale, l&#x27;ufficio dell&#x27;accusa che lavora presso la Corte d&#x27;appello.">procuratrice generale</span> di Milano, <span class="term nome" role="button" tabindex="0" data-d="Procuratrice generale di Milano.">Francesca Nanni</span>, ha chiesto la <span class="term" role="button" tabindex="0" data-d="La possibilità di rifare un processo già chiuso con una condanna definitiva, se emergono prove nuove." data-x="In Italia una sentenza definitiva non si può più appellare. La revisione è l&#x27;unica eccezione: si chiede quando nuove prove, da sole o insieme a quelle vecchie, potrebbero dimostrare che il condannato è innocente. Se il giudice la accoglie si rifà il processo; se alla fine il condannato viene assolto, può chiedere un risarcimento allo Stato.">revisione</span> del processo ad <span class="term nome" role="button" tabindex="0" data-d="L&#x27;ex fidanzato di Chiara Poggi, condannato in via definitiva nel 2015 per il suo omicidio.">Alberto Stasi</span>. Stasi è stato condannato a 16 anni di carcere per l&#x27;omicidio di <span class="term nome" role="button" tabindex="0" data-d="La ragazza di 26 anni uccisa nella sua casa di Garlasco il 13 agosto 2007.">Chiara Poggi</span>, uccisa a 26 anni nella sua casa di Garlasco, in provincia di Pavia, il 13 agosto 2007. È stato in carcere fino a giugno e ora sconta il resto della pena fuori dal carcere. Secondo Nanni, i nuovi elementi delle indagini in corso «potrebbero dimostrare» che Stasi debba essere assolto.</p><p>La richiesta è stata presentata alla <span class="term" role="button" tabindex="0" data-d="Il tribunale di secondo grado, che riesamina i processi; qui decide se rifare il processo.">Corte d&#x27;appello</span> di Brescia, che è competente per le revisioni dei casi seguiti dai magistrati di Milano: la data dell&#x27;udienza non si conosce ancora. Tra gli elementi citati ci sono nuovi documenti del <span class="term" role="button" tabindex="0" data-d="Il reparto dei carabinieri che fa le analisi scientifiche sulle scene del crimine (impronte, Dna, tracce).">Ris</span> di Parma sulle analisi biologiche dell&#x27;epoca, una perizia sull&#x27;«impronta 33» (l&#x27;impronta di una mano destra trovata nel 2007 sul muro delle scale della cantina), gli accertamenti sulle unghie della vittima e nuove analisi sui tappetini dell&#x27;auto di Stasi. Anche gli avvocati di Stasi, Antonio De Rensis e Giada Bocellari, hanno presentato una loro richiesta di revisione: secondo loro le nuove prove mostrano che Stasi è estraneo all&#x27;omicidio.</p><p>Nella nuova indagine l&#x27;unico <span class="term" role="button" tabindex="0" data-d="Una persona su cui i magistrati stanno indagando perché sospettata di un reato: non vuol dire che sia colpevole.">indagato</span> è <span class="term nome" role="button" tabindex="0" data-d="Amico del fratello minore di Chiara Poggi; nel 2007 aveva 19 anni. Oggi è l&#x27;unico indagato nella nuova inchiesta di Pavia.">Andrea Sempio</span>: secondo la procura di Pavia avrebbe ucciso Chiara Poggi colpendola più volte con un oggetto contundente, ma è solo l&#x27;ipotesi dell&#x27;accusa. Contro di lui c&#x27;è una <span class="term" role="button" tabindex="0" data-d="La domanda dei pm di mandare a processo un indagato; decide un giudice in un&#x27;udienza apposita.">richiesta di rinvio a giudizio</span> su cui deve decidere un giudice. Gli avvocati della famiglia Poggi dicono di prendere atto della richiesta ma se ne distanziano, e ribadiscono «piena fiducia» nella condanna di Stasi.</p><p class="src"><a href="https://www.ilpost.it/2026/11/30/procura-chiede-revisione-processo-alberto-stasi-omicidio-garlasco/&amp;gsessionid=32b_or90KCkdAO61b-6Geo8jeZ0nlRE5aTG3WJMTIcJN1jLsJ-Z7yw" target="_blank" rel="noopener">Fonte: Il Post</a></p></article><article class="card spalla mon"><img class="ph" src="https://www.ansa.it/webimages/img_1280x720/2026/11/30/e769dad811a39379c58eb4ea52727678.jpg" alt="Fondi libici, Sarkozy condannato anche in appello: confermata l&#x27;associazione per delinquere, ma non va in carcere" loading="lazy" referrerpolicy="no-referrer" onerror="var c=this.closest('.lead');if(c)c.classList.remove('wf');(this.closest('.lp')||this).remove()"><div class="kick">Mondo · Francia</div><h3>Fondi libici, Sarkozy condannato anche in appello: confermata l&#x27;associazione per delinquere, ma non va in carcere</h3><p>La Corte d&#x27;appello di Parigi ha confermato l&#x27;<span class="term" role="button" tabindex="0" data-d="Il reato di chi si mette d&#x27;accordo con altri per commettere crimini in modo organizzato.">associazione per delinquere</span> per l&#x27;ex presidente francese <span class="term nome" role="button" tabindex="0" data-d="Presidente della Francia dal 2007 al 2012, leader della destra francese." data-x="Dopo la presidenza ha avuto diversi processi. In questo caso è accusato di aver preso soldi dalla Libia di Gheddafi per la campagna elettorale del 2007. In primo grado era stato condannato a cinque anni ed era rimasto in carcere una ventina di giorni, prima di ottenere la libertà vigilata.">Nicolas Sarkozy</span> e per due suoi ex collaboratori, <span class="term nome" role="button" tabindex="0" data-d="Ex ministro ed ex collaboratore di Sarkozy.">Brice Hortefeux</span> e <span class="term nome" role="button" tabindex="0" data-d="Ex ministro ed ex collaboratore di Sarkozy.">Claude Guéant</span>. Il caso riguarda i soldi libici che sarebbero serviti per la campagna elettorale del 2007. Secondo l&#x27;ANSA, per questo reato è stata confermata la pena di cinque anni; i giudici hanno scritto che «c&#x27;era un patto di corruzione fin dal 2005».</p><p>Sarkozy però non andrà in carcere prima della decisione della <span class="term" role="button" tabindex="0" data-d="In Francia come in Italia, il tribunale più alto: controlla le sentenze d&#x27;appello e rende la condanna definitiva.">Cassazione</span>, attesa tra 12 e 18 mesi. Per la corruzione non è stato dichiarato colpevole, perché secondo la Corte era coperta dall&#x27;<span class="term" role="button" tabindex="0" data-d="La protezione che impedisce di processare il presidente per ciò che fa mentre è in carica.">immunità presidenziale</span>, e a differenza del primo grado è caduta l&#x27;accusa di finanziamento illecito: non ci sono prove che sapesse delle donazioni in contanti. Sarkozy aveva chiesto di essere assolto.</p><p class="src">Fonti: <a href="https://www.ansa.it/sito/notizie/mondo/2026/11/30/giudici-confermano-in-appello-lassociazione-per-delinquere-a-sarkozy_9207d6a5-951e-4063-9dde-bd451bcfba24.html" target="_blank" rel="noopener">ANSA</a> · <a href="https://tg24.sky.it/mondo/2026/11/30/sentenza-sarkozy-carcere" target="_blank" rel="noopener">Sky TG24</a></p></article><div class="car boxes"><div class="track"><aside class="card mini"><h5>La parola del giorno</h5><p class="t">Revisione del processo</p><p>In Italia, quando una condanna diventa definitiva, il processo è chiuso e non si può più fare appello. La revisione è l&#x27;unica strada per riaprirlo: la può chiedere il condannato, i suoi avvocati o la procura generale, ma solo se ci sono prove nuove che potrebbero dimostrare l&#x27;innocenza. Decide una Corte d&#x27;appello di un&#x27;altra città; nel caso di Alberto Stasi è quella di Brescia.</p></aside><aside class="card mini"><h5>Accadde oggi</h5><p class="t">30 novembre 1786</p><p>Il Granducato di Toscana, guidato da Pietro Leopoldo d&#x27;Asburgo-Lorena, abolisce la pena di morte e la tortura con un nuovo codice penale, il cosiddetto «Codice leopoldino». È il primo Stato al mondo a cancellare la pena capitale per legge, seguendo le idee di Cesare Beccaria. Per questo il 30 novembre è la festa della Regione Toscana.</p></aside></div><div class="dots" aria-hidden="true"></div></div><section class="inside"><h4>Nelle altre pagine</h4><div class="tzs"><button type="button" class="tz loc" data-go="1"><b>2</b><span><i>Lumezzane e Brescia</i>Cantiere del potabilizzatore di Bovegno, rimossi gli inerti senza certificazioni</span><em>6 notizie</em></button><button type="button" class="tz ita" data-go="2"><b>3</b><span><i>Italia</i>I funerali di De Gennaro con Mattarella. Il capo della polizia Pisani: «Ci hai insegnato il valore del silenzio»</span><em>6 notizie</em></button><button type="button" class="tz mon" data-go="3"><b>4</b><span><i>Dal mondo</i>Dopo la sconfitta Sánchez lascia la guida dei socialisti e anche il seggio da deputato</span><em>5 notizie</em></button><button type="button" class="tz tec" data-go="4"><b>5</b><span><i>Tecnologia</i>Facebook e Instagram, ora si segnala un contenuto illegale in due clic: Meta cede all&#x27;Ue</span><em>3 notizie</em></button><button type="button" class="tz mus" data-go="5"><b>6</b><span><i>Musica</i>Marracash annuncia il tour nei palasport 2027 e un nuovo album in lavorazione</span><em>3 notizie</em></button><button type="button" class="tz met" data-go="6"><b>7</b><span><i>Meteo</i>Freddo e asciutto: stasera cielo poco nuvoloso, domani più sole ma gelate al mattino</span><em>Oggi e domani</em></button></div></section></div><footer class="folio"><span class="fm">Il Corriere dello Steruz · Anno I · N. 66 · Lunedì 30 novembre 2026 · edizione della sera · Lumezzane (BS)</span></footer></div></section><section class="page loc" data-name="Lumezzane e Brescia" hidden><div class="in"><header class="pghead"><h2>Lumezzane e Brescia</h2><span><span class="gc">C</span>orriere dello <span class="gc">S</span>teruz</span></header><div class="grid"><article class="card lead wf"><div class="lp"><img class="ph" src="https://api.gdb.atexcloud.io/image-service/view/acePublic/alias/contentid/1ve73kptzmh96gh7tj2/0/il-cantiere-dell-acquedotto-di-bovegno.webp?f=16%3A9&amp;w=1200" alt="Cantiere del potabilizzatore di Bovegno, rimossi gli inerti senza certificazioni" loading="lazy" referrerpolicy="no-referrer" onerror="var c=this.closest('.lead');if(c)c.classList.remove('wf');(this.closest('.lp')||this).remove()"></div><div class="lt"><div class="kick">Valtrompia · Bovegno · Storia aperta</div><h3>Cantiere del potabilizzatore di Bovegno, rimossi gli inerti senza certificazioni</h3><p>Nel cantiere del <span class="term" role="button" tabindex="0" data-d="Impianto che rende potabile l&#x27;acqua presa da sorgenti o fiumi prima di mandarla nelle case.">potabilizzatore</span> di Bovegno, in località Campassi, parte del futuro acquedotto della Valtrompia, è stato rimosso il materiale usato per la piattaforma provvisoria. Da settembre c&#x27;erano controlli dei <span class="term" role="button" tabindex="0" data-d="Il reparto dei carabinieri che si occupa di ambiente, boschi e rifiuti.">carabinieri forestali</span> e dell&#x27;<span class="term" role="button" tabindex="0" data-d="L&#x27;agenzia regionale che controlla l&#x27;inquinamento di aria, acqua e suolo.">Arpa</span>: secondo gli esiti, gli <span class="term" role="button" tabindex="0" data-d="Ghiaia, sabbia e materiali di scavo usati nei cantieri per fare fondi e piattaforme.">inerti</span> usati dall&#x27;impresa non avrebbero avuto le certificazioni richieste. Sempre secondo i controlli il terreno non sarebbe contaminato e il materiale tolto non sarebbe pericoloso.</p><p>Ora l&#x27;impresa può rifare la piattaforma con materiale certificato. <span class="term nome org" role="button" tabindex="0" data-d="La società pubblica che gestisce acquedotti, fognature e depuratori in gran parte della provincia di Brescia.">Acque Bresciane</span> dice di non essere coinvolta: l&#x27;area è un terreno privato affittato dall&#x27;impresa per baracche e deposito. I residenti di Campassi sono contrari all&#x27;impianto in una zona agricola. Il progetto completo ha cinque lotti per circa 40 milioni di euro, di cui 27,5 milioni dal <span class="term" role="button" tabindex="0" data-d="Il Piano nazionale di ripresa e resilienza, il grande programma di investimenti pagato con fondi europei.">Pnrr</span> per i primi tre.</p><p class="src"><a href="https://www.giornaledibrescia.it/cronaca/bovegno-rimossi-inerti-cantiere-potabilizzatore-ilt9i1vx" target="_blank" rel="noopener">Fonte: Giornale di Brescia</a></p></div></article><div class="rest"><article class="card "><img class="ph" src="https://bsnews.it/wp-content/uploads/2026/11/bsnews-2-4.jpg" alt="Michele Davide Sinigaglia è il nuovo questore di Brescia" loading="lazy" referrerpolicy="no-referrer" onerror="var c=this.closest('.lead');if(c)c.classList.remove('wf');(this.closest('.lp')||this).remove()"><div class="kick">Brescia · Sicurezza</div><h3>Michele Davide Sinigaglia è il nuovo questore di Brescia</h3><p>Ora è ufficiale: il nuovo <span class="term" role="button" tabindex="0" data-d="Il capo della polizia di Stato in una provincia." data-x="Lo nomina il ministero dell&#x27;Interno e dirige la questura, cioè gli uffici della polizia di una provincia. Si occupa dell&#x27;ordine pubblico, per esempio durante manifestazioni e partite, e rilascia passaporti, porto d&#x27;armi e permessi di soggiorno. Lavora insieme al prefetto, che rappresenta il governo sul territorio.">questore</span> di Brescia è <span class="term nome" role="button" tabindex="0" data-d="Dirigente della polizia di Stato, nato a Barletta nel 1965, finora questore di Taranto.">Michele Davide Sinigaglia</span>, che lascia la questura di Taranto, guidata dall&#x27;ottobre 2024. Prende il posto di <span class="term nome" role="button" tabindex="0" data-d="Questore di Brescia uscente, nominato magistrato consigliere della Corte dei conti.">Paolo Sartori</span>, nominato alla <span class="term" role="button" tabindex="0" data-d="Il tribunale che controlla come lo Stato e gli enti pubblici spendono i soldi.">Corte dei conti</span>. Sinigaglia è in polizia dal 1989: ha lavorato a lungo alla questura di Milano, dove ha curato anche la sicurezza di Expo 2015, poi è stato il primo questore di Monza e Brianza e dal 2022 questore di Cremona.</p><p class="src"><a href="https://bsnews.it/2026/11/30/michele-davide-sinigaglia-e-il-nuovo-questore-di-brescia/" target="_blank" rel="noopener">Fonte: BsNews</a></p></article><article class="card "><img class="ph" src="https://www.ilgiorno.it/image-service/view/acePublic/alias/contentid/MzI2NDY1NjQtMWQ4NS00/1/aviaria-allerta-massima-in-lombardia.jpg?f=16:9&amp;w=1200&amp;h=675" alt="Aviaria, nel Bresciano tre uccelli selvatici positivi: torna l&#x27;allerta in Lombardia" loading="lazy" referrerpolicy="no-referrer" onerror="var c=this.closest('.lead');if(c)c.classList.remove('wf');(this.closest('.lp')||this).remove()"><div class="kick">Brescia · Salute animale</div><h3>Aviaria, nel Bresciano tre uccelli selvatici positivi: torna l&#x27;allerta in Lombardia</h3><p>Torna l&#x27;allerta per l&#x27;<span class="term" role="button" tabindex="0" data-d="L&#x27;influenza degli uccelli: colpisce soprattutto uccelli selvatici e polli, raramente le persone." data-x="È causata da virus influenzali che girano tra gli uccelli migratori e possono passare negli allevamenti, dove si diffondono molto in fretta. Quando un allevamento è colpito, gli animali vengono abbattuti per fermare il contagio. Si teme il «salto» all&#x27;uomo, cioè che il virus impari a passare da persona a persona.">aviaria</span> in Lombardia. Nell&#x27;ultimo mese la provincia di Brescia ha avuto il numero più alto di uccelli selvatici infetti: tre anatre positive a Orzinuovi, Rovato (frazione Duomo) e Bagnolo Mella; un altro caso è nel Lodigiano, e un primo focolaio è stato trovato in provincia di Venezia. Il periodo più a rischio, secondo il ministero, va dal 15 settembre al 15 marzo.</p><p>Gli allevamenti sono sotto sorveglianza con prelievi periodici: se si trova un uccello domestico positivo gli animali vengono abbattuti. L&#x27;anno scorso nel Bresciano, dove si allevano circa 55 milioni di polli e tacchini, c&#x27;era stato un solo focolaio. <span class="term nome" role="button" tabindex="0" data-d="Direttrice del Servizio sanità animale dell&#x27;Ats di Brescia.">Claudia Nassuato</span> dell&#x27;<span class="term" role="button" tabindex="0" data-d="L&#x27;Agenzia di tutela della salute, l&#x27;ente della Regione che controlla la sanità in una provincia.">Ats</span> di Brescia consiglia a chi lavora con il pollame di fare il vaccino contro l&#x27;influenza stagionale.</p><p class="src"><a href="https://www.ilgiorno.it/brescia/cronaca/aviaria-lombardia-casi-b8fssmro" target="_blank" rel="noopener">Fonte: Il Giorno</a></p></article><article class="card "><div class="kick">Brescia · Cronaca</div><h3>Furti in casa tra Brescia e Padova: presa una banda di tre ladri, colpo anche a Cologne</h3><p>La <span class="term" role="button" tabindex="0" data-d="Il reparto della polizia che fa le indagini sui reati più gravi.">squadra mobile</span> di Padova ha fermato tre uomini albanesi di 30, 32 e 22 anni che, partendo dalla Campania, facevano furti in casa tra le province di Padova e Brescia, usando Brescia come base. Sono ritenuti responsabili anche del furto del 27 novembre a Cologne, dove sono spariti gioielli e mille euro. I due più grandi sono in <span class="term" role="button" tabindex="0" data-d="Un arresto deciso dalla polizia prima del giudice, che poi deve convalidarlo entro pochi giorni." data-x="Si usa quando c&#x27;è il pericolo che i sospettati scappino. Entro 48 ore la richiesta va al giudice, che ha altri due giorni per decidere se convalidarlo e se tenere la persona in carcere. Non è una condanna: le accuse andranno provate nel processo.">fermo</span> nel carcere di Brescia in attesa di convalida, il più giovane è stato denunciato; per tutti e tre è partita la procedura di espulsione.</p><p class="src"><a href="https://www.ilgiorno.it/brescia/cronaca/brescia-presa-banda-di-ladri-trasfertisti-j1txacvs" target="_blank" rel="noopener">Fonte: Il Giorno</a></p></article><article class="card "><img class="ph" src="https://www.quibrescia.it/photogallery_new/images/2026/11/festa-80-anni-destra-italiana-638312.660x368.jpg" alt="La Russa a Brescia per gli 80 anni della destra: «Il mio sogno è Meloni al Quirinale»" loading="lazy" referrerpolicy="no-referrer" onerror="var c=this.closest('.lead');if(c)c.classList.remove('wf');(this.closest('.lp')||this).remove()"><div class="kick">Brescia · Politica</div><h3>La Russa a Brescia per gli 80 anni della destra: «Il mio sogno è Meloni al Quirinale»</h3><p>Sabato sera all&#x27;Area12 Hub di Brescia più di 450 persone hanno partecipato a una serata di <span class="term nome org" role="button" tabindex="0" data-d="Il partito di destra guidato da Giorgia Meloni, oggi il primo partito del governo.">Fratelli d&#x27;Italia</span> per gli 80 anni della destra italiana, dal <span class="term nome org" role="button" tabindex="0" data-d="Il Movimento sociale italiano, partito di destra nato nel 1946 da ex fascisti; da lì sono nati poi An e Fratelli d&#x27;Italia.">Msi</span> a oggi. Ha chiuso il presidente del Senato <span class="term nome" role="button" tabindex="0" data-d="Presidente del Senato, tra i fondatori di Fratelli d&#x27;Italia.">Ignazio La Russa</span>, che ha detto che il suo «sogno» è vedere <span class="term nome" role="button" tabindex="0" data-d="Presidente del Consiglio e leader di Fratelli d&#x27;Italia.">Giorgia Meloni</span>, finito il mandato da premier, diventare presidente della Repubblica. Tra gli ospiti anche il ministro <span class="term nome" role="button" tabindex="0" data-d="Ministro per gli Affari europei, il Pnrr e la coesione.">Tommaso Foti</span> e la sottosegretaria <span class="term nome" role="button" tabindex="0" data-d="Sottosegretaria all&#x27;Istruzione, di Fratelli d&#x27;Italia.">Paola Frassinetti</span>.</p><p class="src"><a href="https://www.quibrescia.it/politica/2026/11/30/la-russa-a-brescia-il-mio-sogno-e-meloni-al-quirinale/853274/" target="_blank" rel="noopener">Fonte: QuiBrescia</a></p></article><article class="card "><div class="kick">Brescia · Comune</div><h3>In Consiglio comunale il bilancio 2026-2028: domande su parcheggi, Pgt e tram</h3><p>Oggi il Consiglio comunale di Brescia, riunito al Broletto mentre la sala della Loggia è in restauro, vota il <span class="term" role="button" tabindex="0" data-d="Il documento in cui il Comune decide quanto pensa di incassare e spendere nei prossimi anni.">bilancio di previsione</span> 2026-2028. Il centrodestra chiede conto degli aumenti delle strisce blu, anche per i residenti del centro, e della fine della sosta gratis per le auto elettriche. Altre domande riguardano il ritardo della variante al <span class="term" role="button" tabindex="0" data-d="Il Piano di governo del territorio, il piano urbanistico che decide cosa si può costruire e dove." data-x="In Lombardia ogni Comune deve averne uno: stabilisce quali zone sono per case, fabbriche, negozi o verde, e quanto si può costruire. Una «variante» è una modifica: per questo i consiglieri chiedono perché a Brescia sia in ritardo rispetto ai tempi annunciati.">Pgt</span>, prevista per fine ottobre, e i problemi di tempi e costi del tram T2 Pendolina–Fiera.</p><p class="src"><a href="https://www.quibrescia.it/palazzo-loggia/2026/11/30/brescia-bilancio-2026-2028-in-consiglio-parcheggi-pgt-e-tram-tra-i-nodi-da-affrontare/853241/" target="_blank" rel="noopener">Fonte: QuiBrescia</a></p></article></div></div><footer class="folio"><span class="fm">Il Corriere dello Steruz · Anno I · N. 66 · Lunedì 30 novembre 2026 · edizione della sera · Lumezzane (BS)</span></footer></div></section><section class="page ita" data-name="Italia" hidden><div class="in"><header class="pghead"><h2>Italia</h2><span><span class="gc">C</span>orriere dello <span class="gc">S</span>teruz</span></header><div class="grid"><article class="card lead wf"><div class="lp"><img class="ph" src="https://www.ansa.it/webimages/img_1280x720/2026/11/30/4a53aeef87b1b0a38ba43445a0a3ad28.jpg" alt="I funerali di De Gennaro con Mattarella. Il capo della polizia Pisani: «Ci hai insegnato il valore del silenzio»" loading="lazy" referrerpolicy="no-referrer" onerror="var c=this.closest('.lead');if(c)c.classList.remove('wf');(this.closest('.lp')||this).remove()"></div><div class="lt"><div class="kick">Italia · Cronaca</div><h3>I funerali di De Gennaro con Mattarella. Il capo della polizia Pisani: «Ci hai insegnato il valore del silenzio»</h3><p>Oggi a Roma, nella basilica di Santa Maria degli Angeli, ci sono stati i funerali solenni di <span class="term nome" role="button" tabindex="0" data-d="Ex capo della polizia, morto il 21 novembre; era indagato dalla procura di Caltanissetta." data-x="È stato per decenni uno dei volti più importanti della sicurezza in Italia, anche nella lotta alla mafia. La procura di Caltanissetta lo accusava di aver nascosto e distrutto documenti sulle indagini per la strage di via D&#x27;Amelio del 1992, in cui fu ucciso il giudice Paolo Borsellino.">Gianni De Gennaro</span>, con il presidente della Repubblica <span class="term nome" role="button" tabindex="0" data-d="Presidente della Repubblica dal 2015.">Sergio Mattarella</span>. Non c&#x27;era la premier <span class="term nome" role="button" tabindex="0" data-d="Presidente del Consiglio e leader di Fratelli d&#x27;Italia.">Giorgia Meloni</span>, che oggi incontrava a Roma il cancelliere tedesco <span class="term nome" role="button" tabindex="0" data-d="Cancelliere della Germania, cioè il capo del governo tedesco.">Friedrich Merz</span>.</p><p>Il capo della polizia <span class="term nome" role="button" tabindex="0" data-d="Capo della polizia di Stato.">Vittorio Pisani</span> ha parlato dall&#x27;altare, accolto da 30 secondi di applausi. Ha ricordato che De Gennaro insegnava «il valore del silenzio istituzionale», cioè il rispetto per il lavoro dei magistrati, e ha definito l&#x27;indagine «un punto di rottura» che ha pesato sulla serenità che De Gennaro si era conquistato. Ha aggiunto che la polizia rispetterà le valutazioni dei giudici in ogni fase.</p><p class="src">Fonti: <a href="https://www.ansa.it/sito/notizie/cronaca/2026/11/30/pisani-caro-capo-ci-hai-insegnato-il-valore-del-silenzio.-lindagine-un-punto_08f79172-cc2c-4044-8790-8bb2f1d19f25.html" target="_blank" rel="noopener">ANSA</a> · <a href="https://www.ilpost.it/2026/11/30/funerali-gianni-de-gennaro" target="_blank" rel="noopener">Il Post</a></p></div></article><div class="rest"><article class="card "><img class="ph" src="https://www.ansa.it/webimages/img_1280x720/2026/11/26/0383ecef61de7ce54bef6eddc9e18bc7.jpg" alt="Pnrr, via libera Ue all&#x27;ultima rata da 28,4 miliardi. Meloni: «Senza perdere neanche un euro»" loading="lazy" referrerpolicy="no-referrer" onerror="var c=this.closest('.lead');if(c)c.classList.remove('wf');(this.closest('.lp')||this).remove()"><div class="kick">Italia · Economia</div><h3>Pnrr, via libera Ue all&#x27;ultima rata da 28,4 miliardi. Meloni: «Senza perdere neanche un euro»</h3><p>La <span class="term" role="button" tabindex="0" data-d="Il «governo» dell&#x27;Unione europea: propone le leggi e controlla che i Paesi rispettino gli impegni.">Commissione europea</span> ha dato parere positivo al pagamento della decima e ultima rata del <span class="term" role="button" tabindex="0" data-d="Il Piano nazionale di ripresa e resilienza, il programma di investimenti pagato con i fondi europei nati dopo il Covid." data-x="L&#x27;Ue dà i soldi a rate, solo dopo aver controllato che il Paese abbia raggiunto gli obiettivi promessi: riforme approvate (milestone) e opere o risultati misurabili (target). L&#x27;Italia è il Paese che ha ricevuto più fondi in assoluto.">Pnrr</span>: secondo Palazzo Chigi vale 28,4 miliardi di euro ed è legata a 156 obiettivi, 112 <span class="term" role="button" tabindex="0" data-d="Obiettivi misurabili, come numeri di opere finite o di persone coinvolte.">target</span> e 44 <span class="term" role="button" tabindex="0" data-d="Tappe da raggiungere, come una legge o una riforma approvata.">milestone</span>. La presidente del Consiglio <span class="term nome" role="button" tabindex="0" data-d="Presidente del Consiglio e leader di Fratelli d&#x27;Italia.">Giorgia Meloni</span> ha parlato di un risultato «straordinario» e ha detto che l&#x27;Italia ha avuto tutte le risorse «senza perdere neanche un euro». L&#x27;articolo non riporta commenti dell&#x27;opposizione.</p><p class="src"><a href="https://www.ansa.it/sito/notizie/politica/2026/11/30/meloni-sul-pnrr-risultato-straordinario-senza-perdere-neanche-un-euro_27f662a5-2516-49e4-9fed-fb6ebff035fb.html" target="_blank" rel="noopener">Fonte: ANSA</a></p></article><article class="card "><img class="ph" src="https://www.ansa.it/webimages/img_1280x720/2024/1/25/5a30d60373310524bbb205a67b4d444d.jpg" alt="Chip, firmato l&#x27;accordo su STMicroelectronics: 9,7 miliardi di investimenti in Italia" loading="lazy" referrerpolicy="no-referrer" onerror="var c=this.closest('.lead');if(c)c.classList.remove('wf');(this.closest('.lp')||this).remove()"><div class="kick">Italia · Industria</div><h3>Chip, firmato l&#x27;accordo su STMicroelectronics: 9,7 miliardi di investimenti in Italia</h3><p>Al <span class="term" role="button" tabindex="0" data-d="Il ministero delle Imprese e del Made in Italy, che si occupa di industria e aziende.">Mimit</span> è stato firmato un <span class="term" role="button" tabindex="0" data-d="Un&#x27;intesa generale che fissa gli obiettivi e le regole, da completare poi con accordi più dettagliati.">accordo quadro</span> su <span class="term nome org" role="button" tabindex="0" data-d="Grande azienda italo-francese che produce chip e semiconduttori, con stabilimenti ad Agrate Brianza e Catania.">STMicroelectronics</span>, al termine di un incontro di circa quattro ore. Prevede 9,7 miliardi di euro di investimenti in Italia entro il 2034. Il ministro <span class="term nome" role="button" tabindex="0" data-d="Ministro delle Imprese e del Made in Italy, di Fratelli d&#x27;Italia.">Adolfo Urso</span> lo ha definito un passo avanti per l&#x27;«autonomia strategica» dell&#x27;Italia e dell&#x27;Ue; l&#x27;agenzia non dà altri dettagli su posti di lavoro e chi mette i soldi.</p><p class="src"><a href="https://www.ansa.it/sito/notizie/topnews/2026/11/30/firmato-al-mimit-accordo-quadro-su-stm-97-miliardi-di-investimenti-in-italia_e57603b4-2483-43ff-9fa1-bdf57cf15c23.html" target="_blank" rel="noopener">Fonte: ANSA</a></p></article><article class="card "><img class="ph" src="https://www.ansa.it/webimages/img_1280x720/2026/11/30/67e5e98f604fbc5ea99ee793d21d4c38.jpg" alt="Oltre 400 pedoni morti sulle strade dall&#x27;inizio dell&#x27;anno: la Lombardia è la regione peggiore" loading="lazy" referrerpolicy="no-referrer" onerror="var c=this.closest('.lead');if(c)c.classList.remove('wf');(this.closest('.lp')||this).remove()"><div class="kick">Italia · Sicurezza stradale</div><h3>Oltre 400 pedoni morti sulle strade dall&#x27;inizio dell&#x27;anno: la Lombardia è la regione peggiore</h3><p>Secondo l&#x27;osservatorio <span class="term nome org" role="button" tabindex="0" data-d="L&#x27;Associazione sostenitori e amici della Polizia stradale, che raccoglie dati sugli incidenti.">Asaps</span>, dal primo gennaio in Italia sono morti 401 pedoni, 12 solo nell&#x27;ultima settimana; l&#x27;anno scorso, secondo l&#x27;<span class="term" role="button" tabindex="0" data-d="L&#x27;Istituto nazionale di statistica, l&#x27;ente pubblico che raccoglie i dati ufficiali sull&#x27;Italia.">Istat</span>, erano stati 419 in tutto. Novembre è il mese peggiore, con 49 morti tra i 15 e i 93 anni; circa 200 vittime avevano più di 65 anni. La regione con più morti è la Lombardia (60), poi Veneto (46), Campania (36) e Lazio (35). Gli investimenti mortali sulle strisce sono stati 175, e in 34 casi il conducente è scappato senza soccorrere. I dati del 2026 sono un conteggio dell&#x27;associazione, non ancora ufficiale.</p><p class="src"><a href="https://www.ansa.it/sito/notizie/cronaca/2026/11/30/asaps-strage-senza-fine-tra-i-pedoni-con-piu-di-400-vittime_00223df4-5729-4460-b25b-25e716febd62.html" target="_blank" rel="noopener">Fonte: ANSA</a></p></article><article class="card "><img class="ph" src="https://static-prod.cdnilpost.com/wp-content/uploads/2026/11/30/1796047975-a-bollate.jpg" alt="Il call center di Bee4 nel carcere di Bollate" loading="lazy" referrerpolicy="no-referrer" onerror="var c=this.closest('.lead');if(c)c.classList.remove('wf');(this.closest('.lp')||this).remove()"><div class="kick">Italia · Carceri</div><h3>Vigevano, un call center per far lavorare i detenuti mai usato: il carcere diventa solo per il 41-bis</h3><p>Nel carcere di Vigevano (Pavia) era pronto un call center dove la cooperativa <span class="term nome org" role="button" tabindex="0" data-d="Cooperativa sociale che dà lavoro ai detenuti, con sede nel carcere milanese di Bollate.">Bee4</span> doveva assumere decine di detenuti: inaugurato a settembre 2024, è stato fermato perché il ministero della Giustizia ha deciso di trasformare il carcere in un istituto solo per il <span class="term" role="button" tabindex="0" data-d="Il «carcere duro» per i boss mafiosi e i terroristi, con isolamento e controlli molto rigidi." data-x="Serve a impedire che i capi delle organizzazioni criminali continuino a dare ordini da dentro il carcere. Prevede celle singole, pochi colloqui con i familiari attraverso un vetro e niente contatti con gli altri detenuti. È nato dopo le stragi di mafia del 1992.">41-bis</span>. Secondo il presidente di Bee4, <span class="term nome" role="button" tabindex="0" data-d="Presidente della cooperativa Bee4.">Pino Cantatore</span>, erano stati spesi 90mila euro, 60mila dal ministero, e le attrezzature sono ancora inutilizzate.</p><p>Il piano del governo, chiamato «Kairos» e riservato, prevede di concentrare oltre 700 detenuti al 41-bis in sette carceri: Vigevano, Cagliari-Uta, Alessandria, Nuoro, Sassari, L&#x27;Aquila e Parma. Lo aveva sostenuto l&#x27;ex sottosegretario <span class="term nome" role="button" tabindex="0" data-d="Ex sottosegretario alla Giustizia di Fratelli d&#x27;Italia, poi dimesso.">Andrea Delmastro</span>, secondo cui migliora sicurezza e isolamento. Per ora, scrive Il Post, l&#x27;effetto concreto è lo stop alle attività di lavoro e studio in queste carceri.</p><p class="src"><a href="https://www.ilpost.it/2026/11/30/progetto-call-center-carcere-vigevano-41-bis-piano-governo" target="_blank" rel="noopener">Fonte: Il Post</a></p></article><article class="card "><div class="kick">Italia · Cronaca</div><h3>Pescara, anziani legati al letto senza prescrizione: denunciati i responsabili di una casa di riposo</h3><p>I carabinieri del <span class="term" role="button" tabindex="0" data-d="Il nucleo dei carabinieri che controlla sanità, cibo e strutture di assistenza.">Nas</span> di Pescara hanno denunciato i responsabili di una casa di riposo della città. Secondo l&#x27;indagine il personale usava fasce addominali per impedire ad alcuni anziani di alzarsi dal letto da soli, senza prescrizione medica e senza il consenso delle famiglie: le vittime sarebbero quattro. Le fasce sono state sequestrate e gli anziani affidati alla valutazione dell&#x27;<span class="term" role="button" tabindex="0" data-d="L&#x27;Azienda sanitaria locale, che gestisce ospedali e servizi sanitari di una zona.">Asl</span>. Si tratta di una denuncia, non di una condanna.</p><p class="src"><a href="https://www.ansa.it/sito/notizie/cronaca/2026/11/30/anziani-legati-al-letto-denunciati-i-responsabili-di-una-struttura_c1d3ed12-5caf-4935-8cfb-325aedfa5fba.html" target="_blank" rel="noopener">Fonte: ANSA</a></p></article></div></div><footer class="folio"><span class="fm">Il Corriere dello Steruz · Anno I · N. 66 · Lunedì 30 novembre 2026 · edizione della sera · Lumezzane (BS)</span></footer></div></section><section class="page mon" data-name="Dal mondo" hidden><div class="in"><header class="pghead"><h2>Dal mondo</h2><span><span class="gc">C</span>orriere dello <span class="gc">S</span>teruz</span></header><div class="grid"><article class="card lead wf"><div class="lp"><img class="ph" src="https://www.ansa.it/webimages/img_1280x720/2026/11/30/98f65a508afcd44906696ef4ee5ed629.jpg" alt="Dopo la sconfitta Sánchez lascia la guida dei socialisti e anche il seggio da deputato" loading="lazy" referrerpolicy="no-referrer" onerror="var c=this.closest('.lead');if(c)c.classList.remove('wf');(this.closest('.lp')||this).remove()"></div><div class="lt"><div class="kick">Mondo · Spagna</div><h3>Dopo la sconfitta Sánchez lascia la guida dei socialisti e anche il seggio da deputato</h3><p>Il premier uscente spagnolo <span class="term nome" role="button" tabindex="0" data-d="Presidente del governo spagnolo dal 2018, leader dei socialisti del Psoe.">Pedro Sánchez</span> lascia tutti gli incarichi nel suo partito, il <span class="term nome org" role="button" tabindex="0" data-d="Il Partito socialista spagnolo, principale partito della sinistra in Spagna.">Psoe</span>: si è dimesso da segretario generale e da presidente dell&#x27;<span class="term nome org" role="button" tabindex="0" data-d="L&#x27;organizzazione mondiale che riunisce i partiti socialisti e socialdemocratici.">Internazionale socialista</span>, e non prenderà il seggio da deputato a Madrid. Ha parlato del «risultato inequivocabile» delle elezioni di domenica e ha detto che sarà «un militante fra gli altri».</p><p>Il voto ha dato la maggioranza ai <span class="term nome org" role="button" tabindex="0" data-d="Il Partido Popular, il principale partito del centrodestra spagnolo.">Popolari</span> di <span class="term nome" role="button" tabindex="0" data-d="Leader del Partido Popular, con tutta probabilità il prossimo premier spagnolo.">Alberto Núñez Feijóo</span> insieme a <span class="term nome org" role="button" tabindex="0" data-d="Partito spagnolo di estrema destra guidato da Santiago Abascal.">Vox</span>. Nel discorso della notte Sánchez aveva promesso un&#x27;opposizione dura: «Quando accenderete la <span class="term" role="button" tabindex="0" data-d="Il simbolo dei grandi tagli alla spesa pubblica del presidente argentino Javier Milei, a cui si ispira Vox.">motosega</span>, ci metteremo di traverso».</p><p class="src">Fonti: <a href="https://ansa.it/sito/notizie/mondo/europa/2026/11/30/sanchez-mi-dimetto-da-leader-e-da-deputato-saro-un-semplice-militante_88836b5a-0ace-4da9-8429-49c5aae9fc69.html" target="_blank" rel="noopener">ANSA</a> · <a href="https://www.ilpost.it/2026/11/30/pedro-sanchez-discorso-sconfitta/?homepagePosition=8.2" target="_blank" rel="noopener">Il Post</a></p></div></article><div class="rest"><article class="card "><div class="kick">Mondo · Balcani</div><h3>La Bosnia espelle quattro diplomatici iraniani: sospetto spionaggio</h3><p>La Bosnia-Erzegovina ha dichiarato <span class="term" role="button" tabindex="0" data-d="Un diplomatico straniero che il Paese che lo ospita non vuole più: deve andarsene." data-x="I diplomatici hanno l&#x27;immunità, cioè non possono essere arrestati né processati nel Paese dove lavorano. Per questo, se uno Stato li sospetta di spionaggio, l&#x27;unica strada è dichiararli «non graditi» e costringerli a lasciare il Paese. Spesso lo Stato colpito risponde espellendo a sua volta dei diplomatici.">persona non grata</span> quattro diplomatici iraniani, sospettati di attività di <span class="term" role="button" tabindex="0" data-d="Il lavoro dei servizi segreti: raccogliere informazioni riservate, anche spiando.">intelligence</span> dopo le indagini dei servizi di sicurezza di Sarajevo. Secondo le informazioni raccolte dall&#x27;ANSA, uno sarebbe legato al ministero dell&#x27;Intelligence iraniano e gli altri tre ai <span class="term nome org" role="button" tabindex="0" data-d="Il Corpo delle guardie della rivoluzione islamica, la potente forza militare dell&#x27;Iran che risponde direttamente alla Guida suprema.">Pasdaran</span>. Il ministro degli Esteri <span class="term nome" role="button" tabindex="0" data-d="Ministro degli Esteri della Bosnia-Erzegovina.">Elmedin Konaković</span> ha detto che il caso spetta solo alle istituzioni della sicurezza.</p><p class="src"><a href="https://www.ansa.it/nuova_europa/it/notizie/rubriche/altrenews/2026/11/30/la-bosnia-espelle-4-diplomatici-iraniani-sospetto-spionaggio_40e424a7-2e31-453f-928c-d50224f93bbb.html" target="_blank" rel="noopener">Fonte: ANSA</a></p></article><article class="card "><img class="ph" src="https://www.ansa.it/webimages/img_1280x720/2026/11/30/26d877363505283431c31a03f8a7f27c.jpg" alt="Haftar rafforza la flotta con tre nuovi pattugliatori, otto giorni dopo l&#x27;attacco alle navi russe a Bengasi" loading="lazy" referrerpolicy="no-referrer" onerror="var c=this.closest('.lead');if(c)c.classList.remove('wf');(this.closest('.lp')||this).remove()"><div class="kick">Mondo · Libia</div><h3>Haftar rafforza la flotta con tre nuovi pattugliatori, otto giorni dopo l&#x27;attacco alle navi russe a Bengasi</h3><p>Le forze del generale <span class="term nome" role="button" tabindex="0" data-d="Il generale che controlla l&#x27;est della Libia (la Cirenaica), alleato della Russia.">Khalifa Haftar</span> hanno messo in servizio tre nuove navi pattugliatrici, con una cerimonia nella base navale di Bengasi. C&#x27;erano anche i figli del generale, <span class="term nome" role="button" tabindex="0" data-d="Figlio di Khalifa Haftar, vicecomandante generale delle forze dell&#x27;est libico.">Saddam Haftar</span> e <span class="term nome" role="button" tabindex="0" data-d="Figlio di Khalifa Haftar, capo di stato maggiore delle forze dell&#x27;est libico.">Khaled Haftar</span>. Non si sa da dove vengano le navi né chi le abbia costruite. Arrivano otto giorni dopo l&#x27;attacco ucraino del 22 novembre contro navi russe nel porto di Bengasi, ma un legame diretto non è stato reso pubblico.</p><p class="src"><a href="https://www.ansa.it/sito/notizie/mondo/mediooriente/2026/11/30/libia-haftar-rafforza-la-flotta-militare-con-tre-nuovi-pattugliatori_4e3d7f01-6c89-4c0e-986a-d751f5464060.html" target="_blank" rel="noopener">Fonte: ANSA</a></p></article><article class="card "><img class="ph" src="https://www.ansa.it/webimages/img_1280x720/2026/11/26/97ba2b9392350b0e80f9a7c78905d4da.jpg" alt="Lagarde: nel 2026 l&#x27;economia dell&#x27;eurozona crescerà più del previsto" loading="lazy" referrerpolicy="no-referrer" onerror="var c=this.closest('.lead');if(c)c.classList.remove('wf');(this.closest('.lp')||this).remove()"><div class="kick">Mondo · Economia</div><h3>Lagarde: nel 2026 l&#x27;economia dell&#x27;eurozona crescerà più del previsto</h3><p>La presidente della <span class="term" role="button" tabindex="0" data-d="La Banca centrale europea, che decide i tassi d&#x27;interesse per i Paesi che usano l&#x27;euro." data-x="Ha sede a Francoforte. Il suo compito principale è tenere sotto controllo l&#x27;inflazione, cioè l&#x27;aumento dei prezzi: quando alza i tassi, i prestiti costano di più e l&#x27;economia rallenta; quando li abbassa succede il contrario. Per questo le sue previsioni sulla crescita sono seguite da governi, banche e mercati.">Bce</span> <span class="term nome" role="button" tabindex="0" data-d="Presidente della Banca centrale europea dal 2019.">Christine Lagarde</span> ha detto al Parlamento europeo che quest&#x27;anno la crescita dell&#x27;<span class="term" role="button" tabindex="0" data-d="L&#x27;insieme dei Paesi dell&#x27;Ue che usano l&#x27;euro.">eurozona</span> dovrebbe essere più alta delle stime di settembre. Aiutano gli investimenti delle aziende legati all&#x27;intelligenza artificiale, che spingono industria, servizi digitali ed esportazioni, e la spesa pubblica per infrastrutture e difesa. Ma i maggiori costi per avere prestiti «probabilmente peseranno» sulla crescita nei prossimi mesi.</p><p class="src"><a href="https://www.ansa.it/sito/notizie/topnews/2026/11/30/lagarde-crescita-eurozona-2026-sopra-le-stime-di-settembre_a2deea0d-11ed-46e2-8552-674205e694c5.html" target="_blank" rel="noopener">Fonte: ANSA</a></p></article><article class="card "><img class="ph" src="https://tg24.sky.it/assets/images/3c92fce6042b276e7ab7ecdebd2900315d85263d/skytg24/it/mondo/2026/11/30/kate-middleton-documentario-heal/Screenshot_2026-11-30_123839.png?im=Resize,width=1218" alt="Kate racconta il cancro in un documentario della Bbc: «Ti cambia»" loading="lazy" referrerpolicy="no-referrer" onerror="var c=this.closest('.lead');if(c)c.classList.remove('wf');(this.closest('.lp')||this).remove()"><div class="kick">Mondo · Regno Unito</div><h3>Kate racconta il cancro in un documentario della Bbc: «Ti cambia»</h3><p>Domenica sera la <span class="term" role="button" tabindex="0" data-d="La tv pubblica del Regno Unito.">Bbc</span> ha trasmesso «Heal», un documentario di circa 30 minuti in cui <span class="term nome" role="button" tabindex="0" data-d="Principessa del Galles, moglie dell&#x27;erede al trono William; ha 44 anni.">Kate Middleton</span> racconta la sua malattia e la guarigione. Dice che il cancro «ti cambia», nel corpo e nel modo di vedere la vita. Il documentario la segue anche nella Three Peaks Challenge, la scalata in un giorno delle cime più alte di Inghilterra, Galles e Scozia, che ha fatto per «restituire qualcosa» a chi affronta problemi di salute simili.</p><p class="src"><a href="https://tg24.sky.it/mondo/2026/11/30/kate-middleton-documentario-heal" target="_blank" rel="noopener">Fonte: Sky TG24</a></p></article></div></div><footer class="folio"><span class="fm">Il Corriere dello Steruz · Anno I · N. 66 · Lunedì 30 novembre 2026 · edizione della sera · Lumezzane (BS)</span></footer></div></section><section class="page tec" data-name="Tecnologia" hidden><div class="in"><header class="pghead"><h2>Tecnologia</h2><span><span class="gc">C</span>orriere dello <span class="gc">S</span>teruz</span></header><div class="grid"><article class="card lead wf"><div class="lp"><img class="ph" src="https://multiplayer.net-cdn.it/thumbs/images/2026/10/26/instagram-logo_jpg_1280x720_crop_q85.jpg" alt="Facebook e Instagram, ora si segnala un contenuto illegale in due clic: Meta cede all&#x27;Ue" loading="lazy" referrerpolicy="no-referrer" onerror="var c=this.closest('.lead');if(c)c.classList.remove('wf');(this.closest('.lp')||this).remove()"></div><div class="lt"><div class="kick">Tecnologia · Social</div><h3>Facebook e Instagram, ora si segnala un contenuto illegale in due clic: Meta cede all&#x27;Ue</h3><p>Per evitare una multa dell&#x27;Ue, <span class="term nome org" role="button" tabindex="0" data-d="L&#x27;azienda di Mark Zuckerberg che possiede Facebook, Instagram e WhatsApp.">Meta</span> ha cambiato il modo in cui si segnalano i contenuti illegali su Facebook e Instagram: ora bastano due clic, contro gli 11-20 di prima, con categorie già pronte come truffe e vendita di merci illegali. Nei ricorsi si potranno anche aggiungere spiegazioni e fino a tre file. L&#x27;accordo è stato annunciato dalla Commissione europea, che aveva contestato i problemi nell&#x27;ottobre 2025 in base al <span class="term" role="button" tabindex="0" data-d="Il Digital Services Act, la legge europea che obbliga le grandi piattaforme a combattere i contenuti illegali." data-x="È in vigore dal 2024 per i servizi più grandi, come social e motori di ricerca. Le piattaforme devono permettere di segnalare facilmente contenuti illegali, spiegare come funzionano i loro algoritmi e valutare i rischi per gli utenti. Chi non rispetta le regole rischia multe fino al 6% del fatturato mondiale.">Dsa</span>; resta da vedere come funzionerà nella pratica.</p><p class="src"><a href="https://multiplayer.it/notizie/meta-modifica-facebook-instagram-vitare-multa-ue-segnalazioni-due-clic.html" target="_blank" rel="noopener">Fonte: Multiplayer.it</a></p></div></article><div class="rest"><article class="card "><img class="ph" src="https://multiplayer.net-cdn.it/thumbs/images/2026/11/17/gtavi_38_jpg_1280x720_crop_q85.jpg" alt="GTA 6, arriva la patch 1.003. Su PS5 Sony indaga su un errore che blocca la console" loading="lazy" referrerpolicy="no-referrer" onerror="var c=this.closest('.lead');if(c)c.classList.remove('wf');(this.closest('.lp')||this).remove()"><div class="kick">Tecnologia · Videogiochi</div><h3>GTA 6, arriva la patch 1.003. Su PS5 Sony indaga su un errore che blocca la console</h3><p>Rockstar ha pubblicato per GTA 6 la <span class="term" role="button" tabindex="0" data-d="Un aggiornamento che corregge errori di un programma o di un gioco.">patch</span> 1.003 su PS5 e Xbox Series X|S: pesa 1,178 GB su PS5 e circa 2,34 GB su Xbox. Corregge il meteo, che poteva bloccare le missioni, molti blocchi nelle missioni, il comportamento della polizia e dei personaggi, e chiude un <span class="term" role="button" tabindex="0" data-d="Un errore del gioco che i giocatori sfruttano per fare cose non previste.">glitch</span> su Xbox che faceva andare il gioco più fluido del previsto.</p><p>Intanto su PS5 resta l&#x27;errore CE-108255-1, che fa crashare tutta la console e a volte crea problemi ai salvataggi. Secondo un utente di Reddit, l&#x27;assistenza Sony in India gli ha scritto che i tecnici stanno indagando e gli ha offerto un rimborso; ma è un caso non verificato e la mail potrebbe anche essere falsa.</p><p class="src">Fonti: <a href="https://multiplayer.it/notizie/gta-6-riceve-oggi-il-grosso-aggiornamento-1003-corregge-il-meteo-e-migliora-tante-altre-cose.html" target="_blank" rel="noopener">Multiplayer.it</a> · <a href="https://multiplayer.it/notizie/sony-conferma-che-lerrore-ce-108255-1-di-gta-6-su-ps5-e-sotto-indagine-e-spunta-un-caso-di-rimborso.html" target="_blank" rel="noopener">Multiplayer.it</a></p></article><article class="card "><img class="ph" src="https://multiplayer.net-cdn.it/thumbs/images/2026/11/30/goat-up-2_jpg_1280x720_crop_q85.jpg" alt="Tornano gratis su iPhone nove vecchi giochi di Jeff Minter, «morti» nel 2017" loading="lazy" referrerpolicy="no-referrer" onerror="var c=this.closest('.lead');if(c)c.classList.remove('wf');(this.closest('.lp')||this).remove()"><div class="kick">Tecnologia · Videogiochi</div><h3>Tornano gratis su iPhone nove vecchi giochi di Jeff Minter, «morti» nel 2017</h3><p>Nove giochi per iOS usciti tra il 2010 e il 2013 dallo studio <span class="term nome org" role="button" tabindex="0" data-d="Piccolo studio di videogiochi fondato nel 1982 da Jeff Minter, famoso per giochi psichedelici e pieni di animali.">Llamasoft</span> di <span class="term nome" role="button" tabindex="0" data-d="Sviluppatore britannico di videogiochi, attivo dagli anni Ottanta.">Jeff Minter</span> sono di nuovo sull&#x27;App Store, gratis e tutti in un&#x27;app da circa 20 MB, «The Minotaur Project». Avevano smesso di funzionare nel 2017, quando iOS è passato ai <span class="term" role="button" tabindex="0" data-d="Un tipo di architettura dei processori: i programmi vecchi a 32 bit non girano più sui sistemi solo a 64 bit.">64 bit</span>. Li ha recuperati lo sviluppatore <span class="term nome" role="button" tabindex="0" data-d="Sviluppatore noto online come Gingerbeardman.">Matt Sephton</span>, con il permesso di Minter: tra i titoli ci sono Gridrunner, Goat Up e Minotaur Rescue.</p><p class="src"><a href="https://multiplayer.it/notizie/the-minotaur-project-i-vecchi-giochi-ios-di-jeff-minter-rinascono-gratis-sullapp-store.html" target="_blank" rel="noopener">Fonte: Multiplayer.it</a></p></article></div></div><footer class="folio"><span class="fm">Il Corriere dello Steruz · Anno I · N. 66 · Lunedì 30 novembre 2026 · edizione della sera · Lumezzane (BS)</span></footer></div></section><section class="page mus" data-name="Musica" hidden><div class="in"><header class="pghead"><h2>Musica</h2><span><span class="gc">C</span>orriere dello <span class="gc">S</span>teruz</span></header><div class="grid"><article class="card lead wf"><div class="lp"><img class="ph" src="https://www.allmusicitalia.it/wp-content/uploads/2026/11/marracash-tour-2027-palasport.jpg" alt="Marracash annuncia il tour nei palasport 2027 e un nuovo album in lavorazione" loading="lazy" referrerpolicy="no-referrer" onerror="var c=this.closest('.lead');if(c)c.classList.remove('wf');(this.closest('.lp')||this).remove()"></div><div class="lt"><div class="kick">Musica · Rap italiano</div><h3>Marracash annuncia il tour nei palasport 2027 e un nuovo album in lavorazione</h3><p>Con una lettera aperta <span class="term nome" role="button" tabindex="0" data-d="Fabio Bartolo Rizzo, rapper siciliano cresciuto a Milano, tra i più importanti del rap italiano.">Marracash</span> ha annunciato il «Marracash Palasport Tour 2027»: sei date, tutte alle 21. Si parte il 28 settembre al Palazzo del Turismo di Jesolo, poi il 1° ottobre a Firenze (Nelson Mandela Forum), il 5 a Torino (Inalpi Arena), l&#x27;8 a Milano (Unipol Dome), il 15 a Roma (Palazzo dello Sport) e il 21 a Casalecchio di Reno (Unipol Arena).</p><p>I biglietti sono in vendita da domani, 1° dicembre, alle 16 su TicketOne. Marracash ha detto che sta lavorando a un nuovo album, di cui farà sentire qualcosa nei palasport; nel 2028 ci saranno anche gli stadi, con le date annunciate il 15 aprile 2027. Chi compra un biglietto per i palasport potrà registrarsi per una <span class="term" role="button" tabindex="0" data-d="La vendita dei biglietti riservata ad alcuni, prima di quella aperta a tutti.">prevendita</span> dedicata per gli stadi.</p><p class="src"><a href="https://www.allmusicitalia.it/tour/marracash-tour-2027-date-biglietti.html" target="_blank" rel="noopener">Fonte: All Music Italia</a></p></div></article><div class="rest"><article class="card "><img class="ph" src="https://www.newsic.it/wp-content/uploads/2026/11/Night-Skinny-Credito-fotografico-Federico-Massimi-2026-pp-11-1.webp" alt="Night Skinny svela i 29 ospiti di «Silk Road»: da Geolier a Kid Yugi, da Guè a Tedua" loading="lazy" referrerpolicy="no-referrer" onerror="var c=this.closest('.lead');if(c)c.classList.remove('wf');(this.closest('.lp')||this).remove()"><div class="kick">Musica · Rap italiano</div><h3>Night Skinny svela i 29 ospiti di «Silk Road»: da Geolier a Kid Yugi, da Guè a Tedua</h3><p>Il produttore <span class="term nome" role="button" tabindex="0" data-d="Produttore e dj, tra i più importanti del rap italiano, noto per i suoi album pieni di ospiti.">Night Skinny</span> ha svelato i <span class="term" role="button" tabindex="0" data-d="Le collaborazioni: gli artisti ospiti che cantano o rappano nei brani di un altro.">featuring</span> di «Silk Road», il nuovo album in uscita l&#x27;11 dicembre. Sono 29: 18K, 22SIMBA, Achille Lauro, Alkhazar, Artie 5ive, Capo Plaza, Ele A, Ernia, Frah Quintale, Geolier, Glocky, Guè, Jake La Furia, Khodi, Kid Yugi, Latrelle, Lubi, Macello, Madame, Nerissima Serpe, Noyz Narcos, Paky, Papa V, Promessa, Sayf, Simba La Rue, Speranza, Tedua e Tony Boy.</p><p>L&#x27;album accosta l&#x27;antica Via della Seta al <span class="term" role="button" tabindex="0" data-d="La parte nascosta di internet, raggiungibile solo con programmi speciali, dove si vendono anche merci illegali." data-x="Ci si entra con programmi come Tor, che nascondono chi visita i siti. È usato anche da giornalisti e dissidenti per sfuggire alla censura, ma è noto soprattutto per i mercati di droga e armi. Il mercato chiamato «Silk Road» era uno di questi.">dark web</span>, dove anni fa c&#x27;era un mercato illegale con lo stesso nome. Ci saranno anche quattro vinili colorati e autografati che, messi insieme, diventano un gioco da tavolo.</p><p class="src"><a href="https://www.newsic.it/night-skinny-silk-road-i-feat-del-nuovo-album/" target="_blank" rel="noopener">Fonte: Newsic</a></p></article><article class="card "><img class="ph" src="https://multiplayer.net-cdn.it/thumbs/images/2026/11/05/grand-theft-auto-vi_2026_11-05-26_030_jpg_1280x720_crop_q85.jpg" alt="La colonna sonora di GTA 6 debutta prima negli Usa: è la prima volta per un videogioco" loading="lazy" referrerpolicy="no-referrer" onerror="var c=this.closest('.lead');if(c)c.classList.remove('wf');(this.closest('.lp')||this).remove()"><div class="kick">Musica · Classifiche</div><h3>La colonna sonora di GTA 6 debutta prima negli Usa: è la prima volta per un videogioco</h3><p>«Grand Theft Auto VI: The Album», la colonna sonora ufficiale del gioco fatta con Atlantic Records, ha esordito al primo posto della <span class="term" role="button" tabindex="0" data-d="La classifica degli album più venduti e ascoltati negli Stati Uniti.">Billboard 200</span> con 165mila copie nella prima settimana, secondo quanto riportato. È la prima colonna sonora di un videogioco ad arrivare in vetta. Ha 34 brani originali; il pezzo del trailer, «Flower in a Hurricane», è dei <span class="term nome org" role="button" tabindex="0" data-d="Duo francese di musica elettronica.">Justice</span> con Tame Impala, SZA e King Gizzard and the Lizard Wizard. Anche in Italia è secondo nella classifica FIMI degli album, dietro a Sfera Ebbasta.</p><p class="src"><a href="https://multiplayer.it/notizie/gta-6-the-album-prima-colonna-sonora-videoludica-esordire-vetta-billboard-200.html" target="_blank" rel="noopener">Fonte: Multiplayer.it</a></p></article></div></div><div class="car muscar"><div class="track"><section class="card box-mus"><div class="kick">Musica · Uscite</div><p class="sotto">Rap italiano · venerdì 27 novembre</p><ul class="usc"><li><span class="cov" data-img="https://i.scdn.co/image/ab67616d0000b273b92de1fbcf8395ddbc2af787">M</span><i>Album</i><b>MACE</b><span>SANGHA</span></li><li><span class="cov" data-q="Prhome Tarantola" data-e="album" data-alt="https://www.rapologia.it/wp-content/uploads/2026/11/Phrome.jpg">P</span><i>Album</i><b>Prhome</b><span>Tarantola</span></li><li><span class="cov" data-q="Inoki État de Guerre" data-e="song" data-alt="https://www.rapologia.it/wp-content/uploads/2021/11/INOKINESS2.jpg">I</span><i>Singolo</i><b>Inoki</b><span>État de Guerre</span></li><li><span class="cov" data-q="Niky Savage Non basterà" data-e="song" data-alt="https://www.allmusicitalia.it/wp-content/uploads/2026/11/niky-savage-non-bastera.jpg">N</span><i>Singolo</i><b>Niky Savage</b><span>Non basterà</span></li><li><span class="cov" data-q="Eddie Brock Incommentabile" data-e="song" data-alt="https://www.allmusicitalia.it/wp-content/uploads/2026/11/eddie-brock-incommentabile.jpg.jpg">E</span><i>Singolo</i><b>Eddie Brock</b><span>Incommentabile</span></li></ul></section><section class="card box-mus"><div class="kick">Musica · Album FIMI</div><p class="sotto">I più venduti · 20–26 novembre</p><ol class="clas"><li><span class="cov" data-img="https://media.fimi.it/folder_1/17919f592a944ef58e1157e25b6ff032-small.jpg">S</span><b>Purosangue</b><span>Sfera Ebbasta</span><em>nuovo</em></li><li><span class="cov" data-img="https://media.fimi.it/folder_16/6a3dc196cf8506a5fdfc77733025255f.jpg">A</span><b>Grand Theft Auto VI: The Album (O.S.T.)</b><span>Artisti vari</span><em>nuovo</em></li><li><span class="cov" data-img="https://media.fimi.it/folder_12/155c67895b5a6ea66ce8a99de83ed469-small.jpg">G</span><b>Tutto è possibile – Atto II</b><span>Geolier</span><em>=</em></li><li><span class="cov" data-img="https://media.fimi.it/folder_5/33da4af86488943ea8429adca2f7db02-small.jpg">K</span><b>Anche gli eroi muoiono Post Mortem</b><span>Kid Yugi</span><em>=</em></li><li><span class="cov" data-img="https://media.fimi.it/folder_16/571a2a89399cb3c29cea61502f4cc6e5.jpg">O</span><b>Tutta vita (sempre)</b><span>Olly</span><em>=</em></li></ol><p class="src">Fonte: FIMI/NIQ, settimana 48</p></section><section class="card box-mus"><div class="kick">Musica · Singoli FIMI</div><p class="sotto">I più venduti · 20–26 novembre</p><ol class="clas"><li><span class="cov" data-img="https://media.fimi.it/folder_1/17919f592a944ef58e1157e25b6ff032-small.jpg">S</span><b>Victory Lap</b><span>Sfera Ebbasta, Shiva &amp; Geolier</span><em>nuovo</em></li><li><span class="cov" data-img="https://media.fimi.it/folder_1/17919f592a944ef58e1157e25b6ff032-small.jpg">S</span><b>800 CV</b><span>Sfera Ebbasta</span><em>nuovo</em></li><li><span class="cov" data-img="https://media.fimi.it/folder_1/17919f592a944ef58e1157e25b6ff032-small.jpg">S</span><b>Purosangue</b><span>Sfera Ebbasta</span><em>nuovo</em></li><li><span class="cov" data-img="https://media.fimi.it/folder_1/17919f592a944ef58e1157e25b6ff032-small.jpg">S</span><b>Non guardarmi così</b><span>Sfera Ebbasta</span><em>nuovo</em></li><li><span class="cov" data-img="https://media.fimi.it/folder_1/17919f592a944ef58e1157e25b6ff032-small.jpg">S</span><b>Moonlight</b><span>Sfera Ebbasta &amp; Tony Boy</span><em>nuovo</em></li></ol><p class="src">Fonte: FIMI/NIQ, settimana 48</p></section></div><div class="dots" aria-hidden="true"></div></div><footer class="folio"><span class="fm">Il Corriere dello Steruz · Anno I · N. 66 · Lunedì 30 novembre 2026 · edizione della sera · Lumezzane (BS)</span></footer></div></section><section class="page met" data-name="Meteo" hidden><div class="in"><header class="pghead"><h2>Meteo</h2><span><span class="gc">C</span>orriere dello <span class="gc">S</span>teruz</span></header><div class="grid wx wxm"><article class="card lead"><div class="kick">La situazione</div><h3>Freddo e asciutto: stasera cielo poco nuvoloso, domani più sole ma gelate al mattino</h3><p>L&#x27;alta pressione tiene il tempo stabile e senza piogge, mentre l&#x27;aria più fredda arrivata da oggi porta temperature invernali. Stasera a Brescia cielo poco nuvoloso e temperature in calo verso i 2-3 gradi a mezzanotte. Domani più sole, ma in pianura notte e mattino con gelate e possibili nebbie, soprattutto tra Pavese, basso Milanese, Lodigiano e Cremonese. Da mercoledì minime sotto zero anche a Brescia, sempre senza precipitazioni importanti.</p></article><div class="car wxcar"><div class="track"><article class="card"><div class="kick">Stasera · lunedì 30</div><ul class="wxl"><li><span class="ic"><svg class="wx" viewBox="0 0 32 32" aria-hidden="true"><circle cx="12" cy="12" r="5" fill="none" stroke="currentColor" stroke-width="2"/><path d="M12 3v2M3 12h2M5.5 5.5l1.4 1.4M18.5 5.5l-1.4 1.4" stroke="currentColor" stroke-width="2" stroke-linecap="round"/><path d="M11 26h13a5 5 0 0 0 0-10 7 7 0 0 0-13 2 4 4 0 0 0 0 8z" fill="var(--paper)" stroke="currentColor" stroke-width="2" stroke-linejoin="round"/></svg></span><span class="lu">Brescia<small>Poco nuvoloso, temperature in calo</small></span><b>3°–7°</b></li><li><span class="ic"><svg class="wx" viewBox="0 0 32 32" aria-hidden="true"><path d="M5 12h22M3 17h26M6 22h20M9 27h14" stroke="currentColor" stroke-width="2" stroke-linecap="round"/></svg></span><span class="lu">Pianura lombarda<small>Possibili nebbie nella notte, gelate</small></span><b>-2°–8°</b></li></ul></article><article class="card"><div class="kick">Domani · martedì 1</div><ul class="wxl"><li><span class="ic"><svg class="wx" viewBox="0 0 32 32" aria-hidden="true"><circle cx="16" cy="16" r="6" fill="none" stroke="currentColor" stroke-width="2"/><path d="M16 3v4M16 25v4M3 16h4M25 16h4M7 7l3 3M22 22l3 3M7 25l3-3M22 10l3-3" stroke="currentColor" stroke-width="2" stroke-linecap="round"/></svg></span><span class="lu">Brescia<small>Più soleggiato</small></span><b>0°–6°</b></li><li><span class="ic"><svg class="wx" viewBox="0 0 32 32" aria-hidden="true"><path d="M5 12h22M3 17h26M6 22h20M9 27h14" stroke="currentColor" stroke-width="2" stroke-linecap="round"/></svg></span><span class="lu">Pianura Padana<small>Gelate e nebbie al mattino, poi sole</small></span><b>-3°–8°</b></li><li><span class="ic"><svg class="wx" viewBox="0 0 32 32" aria-hidden="true"><circle cx="12" cy="12" r="5" fill="none" stroke="currentColor" stroke-width="2"/><path d="M12 3v2M3 12h2M5.5 5.5l1.4 1.4M18.5 5.5l-1.4 1.4" stroke="currentColor" stroke-width="2" stroke-linecap="round"/><path d="M11 26h13a5 5 0 0 0 0-10 7 7 0 0 0-13 2 4 4 0 0 0 0 8z" fill="var(--paper)" stroke="currentColor" stroke-width="2" stroke-linejoin="round"/></svg></span><span class="lu">Centro (coste)<small>Schiarite sul Tirreno, nubi sull&#x27;Adriatico</small></span><b>4°–14°</b></li><li><span class="ic"><svg class="wx" viewBox="0 0 32 32" aria-hidden="true"><path d="M9 20h14a5 5 0 0 0 0-10 7 7 0 0 0-13 2 4 4 0 0 0-1 8z" fill="none" stroke="currentColor" stroke-width="2" stroke-linejoin="round"/><path d="M11 24l-1.5 4M17 24l-1.5 4M23 24l-1.5 4" stroke="currentColor" stroke-width="2" stroke-linecap="round"/></svg></span><span class="lu">Sud e isole (coste)<small>Qualche pioggia tra Puglia, Calabria e Sicilia orientale</small></span><b>8°–16°</b></li></ul></article></div><div class="dots" aria-hidden="true"></div></div></div><section class="wxav"><div class="kick">Avvisi · Stasera · lunedì 30</div><ul class="avv"><li><span class="ic"><svg class="wx" viewBox="0 0 32 32" aria-hidden="true"><path d="M5 12h22M3 17h26M6 22h20M9 27h14" stroke="currentColor" stroke-width="2" stroke-linecap="round"/></svg></span>Possibili nebbie nella notte sulle pianure lombarde</li><li><span class="ic"><svg class="wx" viewBox="0 0 32 32" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" aria-hidden="true"><path d="M16 3v26M4.7 9.5l22.6 13M4.7 22.5l22.6-13M12 5l4 4 4-4M12 27l4-4 4 4"/></svg></span>Gelate notturne in pianura, minime tra 0° e -2°</li></ul><div class="kick">Avvisi · Domani · martedì 1</div><ul class="avv"><li><span class="ic"><svg class="wx" viewBox="0 0 32 32" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" aria-hidden="true"><path d="M16 3v26M4.7 9.5l22.6 13M4.7 22.5l22.6-13M12 5l4 4 4-4M12 27l4-4 4 4"/></svg></span>Gelate diffuse al Nord al mattino, minime fino a -3°</li><li><span class="ic"><svg class="wx" viewBox="0 0 32 32" aria-hidden="true"><path d="M5 12h22M3 17h26M6 22h20M9 27h14" stroke="currentColor" stroke-width="2" stroke-linecap="round"/></svg></span>Nebbia al mattino in Pianura Padana</li></ul></section><p class="note">Per Lumezzane le fonti consultate stasera non danno valori: la mappa dal vivo mostra la previsione aggiornata. Le righe di domani per Centro e Sud vengono dalle previsioni di iLMeteo lette stamattina. Le fonti non sono d&#x27;accordo sulla minima di domani a Brescia (0° per QuiBrescia, 1° per iLMeteo).</p><p class="src">Fonti: <a href="https://www.quibrescia.it/meteo/2026/11/30/meteo-brescia-settimana-fredda-minime-sotto-zero-da-mercoledi/853207/" target="_blank" rel="noopener">QuiBrescia · Meteo Brescia</a> · <a href="https://www.3bmeteo.com/meteo/lombardia/4" target="_blank" rel="noopener">3BMeteo · Lombardia</a> · <a href="https://www.ilmeteo.it/meteo/brescia" target="_blank" rel="noopener">iLMeteo · Brescia</a> · <a href="https://www.ilmeteo.it/notizie/verso-linverno-meteorologico-fase-stabile-e-fredda-con-gelate-diffuse-il-punto-di-gussoni-180001" target="_blank" rel="noopener">iLMeteo</a></p><footer class="gerenza"><div class="kick">Fine dell'edizione</div><div class="gz-row"><a class="gz-b" href="2026-11-30-mattina.html"><i>← Edizione precedente</i><b>Lunedì 30 novembre · mattina</b></a></div><div class="gz-link"><a href="../archivio.html">Tutte le edizioni nell'Archivio →</a><button type="button" data-go="0">↑ Prima pagina</button></div></footer><footer class="folio"><span class="fm">Il Corriere dello Steruz · Anno I · N. 66 · Lunedì 30 novembre 2026 · edizione della sera · Lumezzane (BS)</span></footer></div></section><div class="ush" id="ush" hidden></div><div class="flapw" id="flapw" hidden><div class="flap" id="flap"></div></div></main>
+<nav class="bar" aria-label="Sfoglia"><button type="button" class="nav" id="prev" aria-label="Pagina precedente">←</button><button type="button" class="where" id="where" aria-expanded="false" aria-haspopup="dialog"><span class="name" id="pname">Prima pagina</span><span class="num" id="pnum">Pagina 1 di 7</span></button><button type="button" class="nav" id="next" aria-label="Pagina successiva">→</button></nav>
+<div class="menu" id="menu" hidden><div class="box" role="dialog" aria-label="Sommario e impostazioni"><button class="x" id="mx" type="button" aria-label="Chiudi">×</button><div class="views" id="views"><section class="view" id="vSom"><div class="mh"><span class="g">Sommario</span><small>Edizione della sera · lunedì 30 novembre</small></div><ol class="idx"><li><button type="button" class="pri" data-go="0"><span class="t">Prima pagina</span><span class="dl"></span><b>1</b></button></li><li><button type="button" class="loc" data-go="1"><span class="t">Lumezzane e Brescia</span><span class="dl"></span><b>2</b></button></li><li><button type="button" class="ita" data-go="2"><span class="t">Italia</span><span class="dl"></span><b>3</b></button></li><li><button type="button" class="mon" data-go="3"><span class="t">Dal mondo</span><span class="dl"></span><b>4</b></button></li><li><button type="button" class="tec" data-go="4"><span class="t">Tecnologia</span><span class="dl"></span><b>5</b></button></li><li><button type="button" class="mus" data-go="5"><span class="t">Musica</span><span class="dl"></span><b>6</b></button></li><li><button type="button" class="met" data-go="6"><span class="t">Meteo</span><span class="dl"></span><b>7</b></button></li></ol><div class="mfoot"><button type="button" class="mbtn" id="toSet"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><circle cx="12" cy="12" r="3"/><path d="M19.4 15a1.65 1.65 0 0 0 .33 1.82l.06.06a2 2 0 1 1-2.83 2.83l-.06-.06a1.65 1.65 0 0 0-1.82-.33 1.65 1.65 0 0 0-1 1.51V21a2 2 0 1 1-4 0v-.09A1.65 1.65 0 0 0 9 19.4a1.65 1.65 0 0 0-1.82.33l-.06.06a2 2 0 1 1-2.83-2.83l.06-.06A1.65 1.65 0 0 0 4.68 15a1.65 1.65 0 0 0-1.51-1H3a2 2 0 1 1 0-4h.09A1.65 1.65 0 0 0 4.6 9a1.65 1.65 0 0 0-.33-1.82l-.06-.06a2 2 0 1 1 2.83-2.83l.06.06A1.65 1.65 0 0 0 9 4.68a1.65 1.65 0 0 0 1-1.51V3a2 2 0 1 1 4 0v.09a1.65 1.65 0 0 0 1 1.51 1.65 1.65 0 0 0 1.82-.33l.06-.06a2 2 0 1 1 2.83 2.83l-.06.06A1.65 1.65 0 0 0 19.4 9a1.65 1.65 0 0 0 1.51 1H21a2 2 0 1 1 0 4h-.09a1.65 1.65 0 0 0-1.51 1z"/></svg> Impostazioni</button><button type="button" class="mbtn" id="toArc">≡ Archivio</button></div></section><section class="view" id="vSet" inert><div class="mh"><span class="g">Impostazioni</span><small>Come vuoi leggere il giornale</small></div><div class="row"><span class="lab">Tema</span><div class="seg" id="segTema"><button type="button" data-v="auto">Automatico</button><button type="button" data-v="light"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" aria-hidden="true"><circle cx="12" cy="12" r="4.5"/><path d="M12 2v2.5M12 19.5V22M2 12h2.5M19.5 12H22M4.9 4.9l1.8 1.8M17.3 17.3l1.8 1.8M4.9 19.1l1.8-1.8M17.3 6.7l1.8-1.8"/></svg>Chiaro</button><button type="button" data-v="dark"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linejoin="round" aria-hidden="true"><path d="M20 14.5A8 8 0 0 1 9.5 4a8 8 0 1 0 10.5 10.5z"/></svg>Scuro</button></div></div><div class="row"><span class="lab">Grandezza del testo</span><div class="seg sz" id="segTesto"><button type="button" data-v="-1" style="font-size:13px" aria-label="Piccolo">A</button><button type="button" data-v="0" style="font-size:16px" aria-label="Normale">A</button><button type="button" data-v="1" style="font-size:19px" aria-label="Grande">A</button><button type="button" data-v="2" style="font-size:22px" aria-label="Molto grande">A</button></div><div class="sample"><div class="kick">Così si legge</div><h3>Titoli e testo crescono insieme</h3><p>Vale per tutto il giornale.</p></div></div><div class="row"><span class="lab">Notizie</span><div class="seg" id="segSchede"><button type="button" data-v="stampa">Stampate sul foglio</button><button type="button" data-v="schede">In schede</button></div></div><div class="row"><span class="lab">Effetto carta</span><div class="cartar"><small>Liscia</small><input type="range" id="cartaR" min="0" max="100" step="5" value="50" aria-label="Effetto carta"><small>Stropicciata</small></div></div><button type="button" class="lnk" id="homebtn"><img src="../icona.png" alt="" width="36" height="36"><span><b>Aggiungi alla schermata Home</b><small>Istruzioni per iPhone e Android</small></span></button><div class="mfoot"><button type="button" class="back" data-som>← Torna al sommario</button></div></section><section class="view" id="vArc" inert><div class="mh"><span class="g">Archivio</span><small>Le ultime edizioni</small></div><ol class="arcl"><li class="day">Lunedì 30 novembre</li><li><a class="on" aria-current="page"><b>Sera</b><small>Stai leggendo</small></a></li><li><a href="2026-11-30-mattina.html"><b>Mattina</b><small>Apri ›</small></a></li><li class="day">Domenica 29 novembre</li><li><a href="2026-11-29-sera.html"><b>Sera</b><small>Apri ›</small></a></li><li><a href="2026-11-29-domenica.html"><b>Mattina della domenica</b><small>Apri ›</small></a></li><li class="day">Sabato 28 novembre</li><li><a href="2026-11-28-sera.html"><b>Sera</b><small>Apri ›</small></a></li><li><a href="2026-11-28-mattina.html"><b>Mattina</b><small>Apri ›</small></a></li><li class="day">Venerdì 27 novembre</li><li><a href="2026-11-27-sera.html"><b>Sera</b><small>Apri ›</small></a></li></ol><div class="mfoot"><button type="button" class="back" data-som>← Torna al sommario</button><a class="back tutte" href="../archivio.html">Tutte le edizioni →</a></div></section></div></div></div><div class="guide" id="guide" hidden><div class="box" role="dialog" aria-label="Aggiungi alla schermata Home">
+<button class="x" id="gx" type="button" aria-label="Chiudi">×</button>
+<div class="gh"><img src="../icona.png" alt="" width="60" height="60"><div><b>Il Corriere sulla schermata Home</b><small>Lo apri con un tocco e si vede a tutto schermo, come un'app.</small></div></div>
+<div class="seg" id="segOs"><button type="button" data-v="ios">iPhone e iPad</button><button type="button" data-v="and">Android</button></div>
+<ol class="steps" data-os="ios">
+<li><div>Apri il giornale con <b>Safari</b>.</div></li>
+<li><div>Tocca <span class="k"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M12 3v12M8 7l4-4 4 4"/><path d="M6 11H5v10h14V11h-1"/></svg> Condividi</span> nella barra di Safari. Se non lo vedi, tocca prima <span class="k">···</span> in basso a destra.</div></li>
+<li><div>Scorri l'elenco e tocca <span class="k"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" aria-hidden="true"><rect x="3.5" y="3.5" width="17" height="17" rx="4"/><path d="M12 8v8M8 12h8"/></svg> Aggiungi alla schermata Home</span>.</div></li>
+<li><div>Tocca <b>Aggiungi</b> in alto a destra. L'icona del Corriere compare tra le tue app.</div></li></ol>
+<ol class="steps" data-os="and" hidden>
+<li><div>Apri il giornale con <b>Chrome</b>.</div></li>
+<li><div>Tocca <span class="k"><svg viewBox="0 0 24 24" fill="currentColor" aria-hidden="true"><circle cx="12" cy="5" r="2"/><circle cx="12" cy="12" r="2"/><circle cx="12" cy="19" r="2"/></svg></span> in alto a destra.</div></li>
+<li><div>Tocca <span class="k"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" aria-hidden="true"><rect x="3.5" y="3.5" width="17" height="17" rx="4"/><path d="M12 8v8M8 12h8"/></svg> Aggiungi a schermata Home</span>. Su alcuni telefoni la voce si chiama <b>Installa app</b>.</div></li>
+<li><div>Conferma con <b>Aggiungi</b> (o <b>Installa</b>). L'icona del Corriere compare nella schermata Home.</div></li></ol>
+<button type="button" class="inst" id="inst" hidden>Aggiungi ora alla schermata Home</button>
+<p class="gok" id="gok" hidden>✓ Stai già leggendo il giornale dall'icona sulla schermata Home.</p>
+</div></div>
+<div class="toast" id="toast" hidden><span id="toastt"></span><button type="button" id="toastb" hidden></button></div>
+<div class="pop" id="pop" hidden><div class="box" role="dialog" aria-live="polite"><button class="x" id="px" type="button" aria-label="Chiudi">×</button><p class="k" id="pk" hidden>Chi è</p><p class="w" id="pw"></p><p class="d" id="pd"></p><button type="button" class="more" id="pmore" hidden>Approfondisci ▾</button><p class="d long" id="pl" hidden></p></div></div>
+<script>(function(){
+  var root=document.documentElement, book=document.getElementById('book');
+  var pages=[].slice.call(book.querySelectorAll('.page')), N=pages.length, cur=0;
+  var prev=document.getElementById('prev'), next=document.getElementById('next'), where=document.getElementById('where'), pname=document.getElementById('pname'), pnum=document.getElementById('pnum');
+  var idx=[].slice.call(document.querySelectorAll('.idx button'));
+  var flapw=document.getElementById('flapw'), flap=document.getElementById('flap'), ush=document.getElementById('ush');
+  var calm=window.matchMedia('(prefers-reduced-motion: reduce)').matches;
+  function get(k){try{return localStorage.getItem(k)}catch(e){return null}}
+  function put(k,v){try{if(v===null)localStorage.removeItem(k);else localStorage.setItem(k,v)}catch(e){}}
+
+  // Aggiorna barra, indice e pallini dopo un cambio di pagina
+  function segna(){
+    var p=pages[cur];
+    where.className='where '+p.className.replace(/\b(page|top|under)\b/g,'').trim();
+    pname.textContent=p.dataset.name; pnum.textContent='Pagina '+(cur+1)+' di '+N;
+    prev.disabled=cur===0; next.disabled=cur===N-1;
+    idx.forEach(function(b,k){b.setAttribute('aria-current',k===cur?'page':'false')});
+    dots(); salva();
+  }
+  function show(i,y){
+    if(i<0||i>=N)return;
+    pages.forEach(function(p,k){p.hidden=k!==i});
+    cur=i; pages[i].scrollTop=y||0; segna();
+  }
+
+  /* Pagina che si gira, come un foglio vero.
+     Il dito tiene il bordo del foglio: la piega sta a metà strada tra il bordo di partenza e il dito.
+     Il foglio sopra viene tagliato lungo la piega; il pezzo tagliato si ribalta e diventa il lembo,
+     che mostra il retro della carta con la luce della curva; sotto si vede la pagina nuova con l'ombra. */
+  var R=null;
+  function el(cls,parent){var d=document.createElement('div');d.className=cls;if(parent)parent.appendChild(d);return d}
+  function begin(to,oy){
+    if(R||to===cur||to<0||to>=N)return false;
+    closePop();
+    var dir=to>cur?1:-1, a=pages[cur], b=pages[to];
+    b.scrollTop=0; b.hidden=false;
+    var top=dir>0?a:b, under=dir>0?b:a;
+    top.classList.add('top'); under.classList.add('under'); book.classList.add('turning');
+    var W=book.clientWidth, H=book.clientHeight, sc=top.scrollTop, BIG=Math.ceil(Math.hypot(W,H))*2;
+    R={dir:dir,to:to,top:top,under:under,W:W,H:H,oy:oy,low:oy>H*.5,fx:dir>0?W:-W,fy:oy,BIG:BIG};
+    // Il foglio che si gira è fatto di copie ferme della pagina: a ogni passo cambiano solo le posizioni,
+    // così il telefono non deve ridisegnare niente e la girata resta fluida.
+    flapw.textContent='';
+    var src=top.querySelector('.in'), br=book.getBoundingClientRect(), sr=src.getBoundingClientRect();
+    // la copia deve avere la stessa larghezza e la stessa posizione del testo vero, così va a capo uguale
+    var cw=sr.width.toFixed(2), cx=(sr.left-br.left).toFixed(2), cy=(sr.top-br.top).toFixed(2);
+    function copia(){var w=document.createElement('div');w.className='t-copia';w.style.width=cw+'px';w.style.transform='translate('+cx+'px,'+cy+'px)';var n=src.cloneNode(true);[].forEach.call(n.querySelectorAll('img'),function(i){i.removeAttribute('loading');i.decoding='sync'});w.appendChild(n);return w}
+    R.sh=el('t-ush',flapw);
+    R.clip=el('t-clip',flapw); R.clip.style.width=BIG+'px'; R.clip.style.height=2*BIG+'px';
+    R.wrl=el('t-wrl',R.clip); R.wrl.style.width=W+'px'; R.wrl.style.height=H+'px';
+    var kp=el('t-keep '+top.className.replace(/\b(page|top|under)\b/g,''),R.wrl), kin=copia(); kp.appendChild(kin); kp.style.backgroundPosition='0 0,0 '+(-sc)+'px,0 0';
+    R.fl=el('t-flap',R.wrl);
+    if(root.getAttribute('data-retro')!=='liscio'){
+      var gp=el('gpaper',R.fl); gp.style.backgroundPosition='0 0,0 '+(-sc)+'px';
+      var gi=el('gink',R.fl), gin=copia(); gi.appendChild(gin);
+    }
+    R.cv=el('t-curva',R.fl); R.cv.style.height=2*BIG+'px'; R.sh.style.height=2*BIG+'px';
+    // la pagina vera resta visibile finché le foto della copia non sono pronte: niente lampo di foto vuote
+    R.kp=kp; if(dir<0){top.style.visibility='hidden'}else kp.style.opacity='0';
+    var pronti=[].map.call(kp.querySelectorAll('img'),function(i){return i.decode?i.decode().catch(function(){}):0});
+    var via=function(){if(R&&R.kp===kp&&kp.style.opacity==='0'){kp.style.opacity='';top.style.visibility='hidden'}};
+    Promise.all(pronti).then(function(){requestAnimationFrame(via)}); setTimeout(via,250);
+    flapw.hidden=false; draw(R.fx,R.fy);
+    return true;
+  }
+  function draw(fx,fy){
+    var W=R.W,H=R.H, ox=W, oy=R.oy, BIG=R.BIG;
+    var lim=.3*Math.abs(W-fx); fy=oy+Math.max(-lim,Math.min(lim,fy-oy));
+    // un foglio vero non si piega dritto: il bordo si alza un po' in diagonale, più a metà giro
+    var tilt=.13*(W-fx)*(fx+W)/W*(R.low?-1:1);
+    fy=fy+tilt; R.fx=fx; R.fy=fy-tilt;
+    var dx=ox-fx, dy=oy-fy, L=Math.hypot(dx,dy);
+    if(L<1){dx=1;dy=0;L=1;fx=ox-1}
+    var nx=dx/L, ny=dy/L, mx=(ox+fx)/2, my=(oy+fy)/2, th=Math.atan2(ny,nx)*180/Math.PI;
+    var w=Math.max(8,Math.min(L/2,W)), k=Math.sin(Math.PI*Math.min(1,Math.max(0,(W-fx)/(2*W))));
+    var at='translate('+mx.toFixed(1)+'px,'+my.toFixed(1)+'px) rotate('+th.toFixed(3)+'deg)';
+    // ritaglio: tiene solo la parte del foglio che resta giù (prima della piega)
+    R.clip.style.transform=at+' translate('+(-BIG)+'px,'+(-BIG)+'px)';
+    R.wrl.style.transform='translate('+BIG+'px,'+BIG+'px) rotate('+(-th).toFixed(3)+'deg) translate('+(-mx).toFixed(1)+'px,'+(-my).toFixed(1)+'px)';
+    // lembo: il foglio ribaltato lungo la piega
+    var c=2*(mx*nx+my*ny);
+    R.fl.style.transform='matrix('+[1-2*nx*nx,-2*nx*ny,-2*nx*ny,1-2*ny*ny,c*nx,c*ny].map(function(v){return v.toFixed(4)}).join(',')+')';
+    R.cv.style.transform=at+' translate(0,'+(-BIG)+'px) scaleX('+(w/50).toFixed(3)+')';
+    // ombra sulla pagina nuova, appena oltre la piega
+    var sw=Math.min(70,w*.5);
+    R.sh.style.transform=at+' translate(0,'+(-BIG)+'px) scaleX('+(sw/100).toFixed(3)+')';
+    R.sh.style.opacity=((.45*k+.1)/.55).toFixed(2);
+  }
+  function finish(ok){
+    var r=R; R=null;
+    flapw.hidden=true; flapw.textContent='';
+    r.top.style.visibility=''; r.top.classList.remove('top'); r.under.classList.remove('under'); book.classList.remove('turning');
+    if(ok){pages[cur].hidden=true; pages[r.to].hidden=false; cur=r.to; segna()}
+    else pages[r.to].hidden=true;
+  }
+  function animateTo(tx,ty,ms,done){
+    if(calm){done();return}
+    var sx=R.fx, sy=R.fy, t0=performance.now(), r=R, fatto=false;
+    R.anim=true;
+    function fine(){if(fatto)return;fatto=true;if(R===r){draw(tx,ty);done()}}
+    (function step(now){
+      if(fatto||R!==r)return;
+      var t=Math.max(0,Math.min(1,(now-t0)/ms)), e=1-Math.pow(1-t,3);
+      draw(sx+(tx-sx)*e, sy+(ty-sy)*e);
+      if(t<1)requestAnimationFrame(step);else fine();
+    })(t0);
+    // se Safari smette di disegnare (app in secondo piano, risparmio energetico) la girata si chiude lo stesso
+    setTimeout(fine,ms+400);
+  }
+  // fine del gesto: il foglio va avanti se è oltre metà o se il dito ha dato uno strappo
+  function lascia(v){
+    var ok=R.dir>0?(R.fx<R.W*.25||v<-.45):(R.fx>-R.W*.25||v>.45);
+    var avanti=R.dir>0?ok:!ok;   // "avanti" = il foglio sopra finisce girato a sinistra
+    animateTo(avanti?-R.W-4:R.W,R.oy,ok?380:300,function(){finish(ok)});
+  }
+  // girata con i tasti o dall'indice: parte dall'angolo in basso
+  function go(i){
+    if(i===cur||i<0||i>=N||R)return;
+    if(calm){show(i);return}
+    begin(i,book.clientHeight*.86);
+    if(R.dir>0)animateTo(-R.W-4,R.oy,620,function(){finish(true)});
+    else{R.fx=-R.W;animateTo(R.W,R.oy,620,function(){finish(true)})}
+  }
+  document.addEventListener('click',function(e){var g=e.target.closest('[data-go]');if(g){apri(false);go(+g.dataset.go)}});
+  prev.addEventListener('click',function(){go(cur-1)}); next.addEventListener('click',function(){go(cur+1)});
+
+  // Col dito: si decide dopo i primi millimetri. In verticale scorre la pagina, in orizzontale si gira il foglio.
+  // I caroselli e le parole spiegate restano per conto loro.
+  var P=null, noClick=false;
+  function giu(id,x,y,t){
+    // un gesto rimasto a metà (dito perso da Safari) non deve bloccare i successivi
+    if(P&&performance.now()-P.lt>1500)P=null;
+    if(R&&!R.anim&&!P)finish(false);
+    if(R||P)return;
+    // si può girare partendo anche da una parola spiegata o da un link: il tocco semplice li apre comunque
+    if(t.closest('.track,input'))return;
+    var b=book.getBoundingClientRect();
+    P={id:id,sx:x,sy:y,oy:y-b.top,lock:null,lx:x,lt:performance.now(),v:0};
+  }
+  function muovi(id,x,y){
+    if(!P||id!==P.id)return false;
+    var dx=x-P.sx, dy=y-P.sy;
+    if(P.lock===null){
+      if(Math.abs(dx)<10&&Math.abs(dy)<10)return false;
+      if(Math.abs(dx)>Math.abs(dy)*1.5){
+        var to=cur+(dx<0?1:-1);
+        if(begin(to,P.oy))P.lock='x';
+        // oltre la prima o l'ultima pagina il foglio non si gira: lo diciamo, e il gesto non passa al browser
+        else if(to<0||to>=N){P.lock='fine';
+          if(to>=N)avvisa("Fine dell'edizione.",'Archivio',function(){apri(true);faccia(2)});else avvisa('Sei alla prima pagina.');}
+        else{P=null;return false}
+      }else{P=null;return false}
+    }
+    if(P.lock==='fine'||!R||R.anim)return true;
+    var now=performance.now(); P.v=P.v*.6+.4*(x-P.lx)/Math.max(1,now-P.lt); P.lx=x; P.lt=now;
+    var base=R.dir>0?R.W:-R.W;
+    voglio(Math.max(-R.W,Math.min(R.W,base+dx*1.7)), P.oy+Math.max(-80,Math.min(80,dy*.5)));
+    return true;
+  }
+  var raf=0, vx=0, vy=0;
+  function voglio(x,y){vx=x;vy=y;if(!raf)raf=requestAnimationFrame(function(){raf=0;if(R&&!R.anim)draw(vx,vy)})}
+  function su(id,annulla){
+    if(!P||id!==P.id)return;
+    var p=P; P=null;
+    if(p.lock==='x'&&R&&!R.anim){if(raf){cancelAnimationFrame(raf);raf=0;draw(vx,vy)}noClick=true;setTimeout(function(){noClick=false},350);lascia(annulla?0:p.v)}
+  }
+  book.addEventListener('touchstart',function(e){if(e.touches.length===1){var t=e.touches[0];giu(t.identifier,t.clientX,t.clientY,e.target)}else P=null},{passive:true});
+  book.addEventListener('touchmove',function(e){var t=e.changedTouches[0];if(P&&muovi(t.identifier,t.clientX,t.clientY)&&P&&P.lock)e.preventDefault()},{passive:false});
+  book.addEventListener('touchend',function(e){su(e.changedTouches[0].identifier,false);if(P&&!e.touches.length)su(P.id,false)});
+  book.addEventListener('touchcancel',function(e){su(e.changedTouches[0].identifier,true);if(P&&!e.touches.length)su(P.id,true)});
+  book.addEventListener('pointerdown',function(e){if(e.pointerType==='mouse'&&e.button===0)giu('m',e.clientX,e.clientY,e.target)});
+  window.addEventListener('pointermove',function(e){if(e.pointerType==='mouse')muovi('m',e.clientX,e.clientY)});
+  window.addEventListener('pointerup',function(e){if(e.pointerType==='mouse')su('m',false)});
+  book.addEventListener('click',function(e){if(noClick){e.stopPropagation();e.preventDefault()}},true);
+  window.addEventListener('resize',function(){if(R&&!R.anim){finish(false)}});
+
+  // Caroselli con i pallini
+  function dots(){[].forEach.call(pages[cur].querySelectorAll('.car'),function(c){
+    var tr=c.querySelector('.track'), d=c.querySelector('.dots'), n=tr.children.length;
+    if(!d.children.length){for(var i=0;i<n;i++){var b=document.createElement('span');d.appendChild(b)}
+      tr.addEventListener('scroll',function(){pallino(c)},{passive:true})}
+    pallino(c)})}
+  function pallino(c){var tr=c.querySelector('.track'), k=Math.round(tr.scrollLeft/Math.max(1,tr.clientWidth));
+    [].forEach.call(c.querySelectorAll('.dots span'),function(s,i){s.classList.toggle('on',i===k)})}
+  window.addEventListener('resize',dots);
+
+  // Parole spiegate: la nota si appoggia vicino alla parola (sotto, o sopra se la parola è in basso) e segue la pagina
+  var pop=document.getElementById('pop'),pbox=pop.querySelector('.box'),pw=document.getElementById('pw'),pd=document.getElementById('pd'),pm=document.getElementById('pmore'),pl=document.getElementById('pl'),open=null;
+  document.querySelectorAll('.term').forEach(function(t){t.setAttribute('aria-expanded','false')});
+  function closePop(){pop.hidden=true;if(open)open.setAttribute('aria-expanded','false');open=null}
+  // la nota sta ferma in basso: si chiude solo se la parola esce dal foglio
+  function piazza(){
+    if(!open)return;
+    var r=open.getBoundingClientRect(), b=book.getBoundingClientRect();
+    if(r.bottom<b.top||r.top>b.bottom)closePop();
+  }
+  document.addEventListener('click',function(e){
+    var t=e.target.closest('.term');
+    if(t){if(open===t){closePop();return}if(open)open.setAttribute('aria-expanded','false');open=t;t.setAttribute('aria-expanded','true');
+      var w=t.textContent.trim();pw.textContent=w.charAt(0).toUpperCase()+w.slice(1);pd.textContent=t.dataset.d;
+      var pk=document.getElementById('pk');pk.hidden=!t.classList.contains('nome');pk.textContent=t.classList.contains('org')?'Cos\'è':'Chi è';pl.hidden=true;pm.textContent='Approfondisci ▾';if(t.dataset.x){pm.hidden=false;pl.textContent=t.dataset.x}else pm.hidden=true;pop.hidden=false;piazza();return}
+    if(e.target.closest('#pmore')){pl.hidden=!pl.hidden;pm.textContent=pl.hidden?'Approfondisci ▾':'Chiudi ▴';piazza();return}
+    if(e.target.closest('#px')||!e.target.closest('.pop .box'))closePop();
+  });
+  book.addEventListener('scroll',piazza,true); window.addEventListener('resize',piazza);
+  document.addEventListener('keydown',function(e){var t=e.target.closest&&e.target.closest('.term');if(t&&(e.key==='Enter'||e.key===' ')){e.preventDefault();t.click()}});
+
+  // Indice in basso: tutte le pagine, tema e grandezza del testo
+  var menu=document.getElementById('menu');
+  // Sommario, Impostazioni e Archivio: tre facce della stessa scheda, che scorre di lato
+  var views=document.getElementById('views'), facce=[].slice.call(views.children);
+  function faccia(k){views.style.transform='translateX('+(-100*k/facce.length)+'%)';facce.forEach(function(f,i){f.inert=i!==k})}
+  document.getElementById('toSet').addEventListener('click',function(){faccia(1)});
+  document.getElementById('toArc').addEventListener('click',function(){faccia(2)});
+  [].forEach.call(views.querySelectorAll('[data-som]'),function(b){b.addEventListener('click',function(){faccia(0)})});
+  function apri(o){menu.hidden=!o;where.setAttribute('aria-expanded',String(o));if(o){closePop();faccia(0);menu.querySelector('.box').scrollTop=0}}
+  where.addEventListener('click',function(){apri(menu.hidden)});
+  document.getElementById('mx').addEventListener('click',function(){apri(false)});
+  menu.addEventListener('click',function(e){if(!e.target.closest('.box'))apri(false)});
+  function tema(v){if(v==='auto')root.removeAttribute('data-theme');else root.setAttribute('data-theme',v);put('corriere-tema',v==='auto'?null:v);segni()}
+  function testo(v){root.setAttribute('data-testo',v);put('corriere-testo',v==='0'?null:v);segni()}
+  function segni(){var t=root.getAttribute('data-theme')||'auto', s=root.getAttribute('data-testo')||'0';
+    [].forEach.call(document.querySelectorAll('#segTema button'),function(b){b.setAttribute('aria-pressed',String(b.dataset.v===t))});
+    [].forEach.call(document.querySelectorAll('#segTesto button'),function(b){b.setAttribute('aria-pressed',String(b.dataset.v===s))})}
+  document.getElementById('segTema').addEventListener('click',function(e){var b=e.target.closest('button');if(b)tema(b.dataset.v)});
+  document.getElementById('segTesto').addEventListener('click',function(e){var b=e.target.closest('button');if(b)testo(b.dataset.v)});
+  testo(get('corriere-testo')||'0'); segni();
+  // effetto carta: 0 liscia, 50 come di base, 100 il doppio
+  var cr=document.getElementById('cartaR');
+  function carta(v){v=+v;root.style.setProperty('--ca',(1-v/100).toFixed(2));cr.value=v;put('corriere-carta',v===50?null:String(v))}
+  cr.addEventListener('input',function(){carta(cr.value)});
+  carta(get('corriere-carta')||50);
+  // foto: un involucro per la trama della carta; un tocco la ingrandisce, un altro la chiude
+  [].forEach.call(document.querySelectorAll('img.ph'),function(i){var w=document.createElement('span');w.className='phw';i.parentNode.insertBefore(w,i);w.appendChild(i)});
+  book.addEventListener('click',function(e){var i=e.target.closest('.phw');if(!i||noClick||R)return;var im=i.querySelector('img');
+    var z=document.createElement('div');z.className='zoom';z.setAttribute('role','dialog');z.setAttribute('aria-label','Foto ingrandita');
+    var c=im.cloneNode();c.removeAttribute('class');c.removeAttribute('onerror');z.appendChild(c);var t=document.createElement('small');t.textContent='Tocca per chiudere';z.appendChild(t);
+    z.addEventListener('click',function(){z.remove()});document.body.appendChild(z)});
+  // notizie stampate sul foglio (di base) o in schede, più separate tra loro
+  function schede(v){if(v==='schede')root.removeAttribute('data-schede');else root.setAttribute('data-schede','stampa');put('corriere-schede',v==='schede'?'schede':null);
+    [].forEach.call(document.querySelectorAll('#segSchede button'),function(b){b.setAttribute('aria-pressed',String(b.dataset.v===v))})}
+  document.getElementById('segSchede').addEventListener('click',function(e){var b=e.target.closest('button');if(b)schede(b.dataset.v)});
+  schede(get('corriere-schede')||'stampa');
+
+  // Istruzioni per la schermata Home: si apre già sul telefono giusto
+  var guide=document.getElementById('guide'), ua=navigator.userAgent, inst=document.getElementById('inst'), richiesta=null;
+  var giaHome=window.navigator.standalone===true||window.matchMedia('(display-mode: standalone)').matches;
+  function os(v){[].forEach.call(document.querySelectorAll('#segOs button'),function(b){b.setAttribute('aria-pressed',String(b.dataset.v===v))});
+    [].forEach.call(guide.querySelectorAll('.steps'),function(o){o.hidden=o.dataset.os!==v});
+    inst.hidden=!(v==='and'&&richiesta)}
+  document.getElementById('segOs').addEventListener('click',function(e){var b=e.target.closest('button');if(b)os(b.dataset.v)});
+  document.getElementById('homebtn').addEventListener('click',function(){apri(false);guide.hidden=false;document.getElementById('gok').hidden=!giaHome;os(/Android/i.test(ua)?'and':'ios')});
+  document.getElementById('gx').addEventListener('click',function(){guide.hidden=true});
+  guide.addEventListener('click',function(e){if(!e.target.closest('.box'))guide.hidden=true});
+  window.addEventListener('beforeinstallprompt',function(e){e.preventDefault();richiesta=e});
+  inst.addEventListener('click',function(){if(richiesta){richiesta.prompt();richiesta=null;inst.hidden=true}});
+
+  // Avviso breve in basso
+  var toast=document.getElementById('toast'), tt=document.getElementById('toastt'), tb=document.getElementById('toastb'), tTimer;
+  function avvisa(msg,btn,fn){tt.textContent=msg;tb.hidden=!btn;if(btn){tb.textContent=btn;tb.onclick=function(){toast.hidden=true;fn()}}
+    toast.hidden=false;clearTimeout(tTimer);tTimer=setTimeout(function(){toast.hidden=true},5000)}
+
+  // Dove eri arrivato: vale solo per la stessa edizione; con un'edizione nuova si riparte dalla prima pagina
+  var ED=book.dataset.ed, sTimer;
+  function salva(){clearTimeout(sTimer);sTimer=setTimeout(function(){put('corriere-punto',JSON.stringify({ed:ED,p:cur,y:Math.round(pages[cur].scrollTop)}))},300)}
+  book.addEventListener('scroll',function(e){if(e.target===pages[cur])salva()},true);
+
+  var h=(location.hash.match(/^#p(\d+)$/)||[])[1], punto=null;
+  try{punto=JSON.parse(get('corriere-punto')||'null')}catch(e){}
+  if(book.dataset.arch){show(h?Math.min(N,Math.max(1,+h))-1:0);avvisa("Stai leggendo un'edizione passata.","Vai all'ultima",function(){location.href='../index.html'});salva=function(){};return}
+  if(h){show(Math.min(N,Math.max(1,+h))-1)}
+  else if(punto&&punto.ed===ED&&(punto.p>0||punto.y>300)){
+    show(Math.min(N-1,punto.p),punto.y);
+    avvisa('Sei tornato dove eri arrivato.','Vai alla prima',function(){go(0)});
+  }else{
+    show(0);
+    if(punto&&punto.ed!==ED)avvisa('Nuova edizione: '+book.dataset.edl+'.');
+  }
+})();
+;if(/schede=liscia/.test(location.search))document.documentElement.setAttribute("data-schede","liscia");
+;(function(){
+  // Meteo: le previsioni arrivano dal vivo da Open-Meteo, per i capoluoghi di regione e per Lumezzane e Brescia
+  var box=document.querySelector('.wxmap'), t=box&&box.querySelector('.wxtab'); if(!box)return;
+  var D=JSON.parse(document.getElementById('wxdati').textContent), V=null, g='oggi';
+  function tipo(c){return c===0?'sole':c<=2?'parz':c===3?'nuvole':c<=48?'nebbia':c<=67||(c>=80&&c<=82)?'pioggia':c<=77||c===85||c===86?'neve':'temporale'}
+  var DESC={0:'Sereno',1:'Poco nuvoloso',2:'Nuvole e schiarite',3:'Coperto',45:'Nebbia',48:'Nebbia con brina',51:'Pioviggine debole',53:'Pioviggine',55:'Pioviggine fitta',56:'Pioviggine gelata',57:'Pioviggine gelata',61:'Pioggia debole',63:'Pioggia',65:'Pioggia forte',66:'Pioggia gelata',67:'Pioggia gelata forte',71:'Neve debole',73:'Neve',75:'Neve forte',77:'Nevischio',80:'Rovesci deboli',81:'Rovesci',82:'Rovesci forti',85:'Rovesci di neve',86:'Forti rovesci di neve',95:'Temporale',96:'Temporale con grandine',99:'Temporale con grandine'};
+  function ico(k){return D.ico[k]||D.ico.nuvole}
+  function gr(v){return Math.round(v)+'°'}
+  // Lumezzane oggi e domani, sempre visibili sopra la mappa
+  function lum2(){var i=-1;D.cap.forEach(function(c,k){if(c.n==='Lumezzane')i=k});if(i<0)return;var gg=['Dom','Lun','Mar','Mer','Gio','Ven','Sab'];
+    box.querySelector('.c2row').innerHTML=[0,1].map(function(d){var w=V[i].weather_code[d],p=V[i].time[d].split('-'),dt=new Date(+p[0],p[1]-1,+p[2]);
+      return '<button type="button" class="c2" data-g="'+(d?'domani':'oggi')+'" aria-pressed="'+(g===(d?'domani':'oggi'))+'"><i>'+(d?'Domani':'Oggi')+' · '+gg[dt.getDay()]+' '+dt.getDate()+'</i><span class="ic">'+ico(tipo(w))+'</span><b>'+gr(V[i].temperature_2m_min[d])+'–'+gr(V[i].temperature_2m_max[d])+'</b><small>'+(DESC[w]||'')+'</small></button>'}).join('')}
+  function disegna(){
+    if(!V)return; var d=g==='oggi'?0:1;
+    [].forEach.call(box.querySelectorAll('.cap'),function(el){var c=V[+el.dataset.i];var k=tipo(c.weather_code[d]);
+      el.innerHTML='<circle class="bg" r="12"/><svg x="-10.5" y="-10.5" width="21" height="21" viewBox="0 0 32 32">'+ico(k).replace(/^<svg[^>]*>|<\/svg>$/g,'')+'</svg>'});
+    ['n','c','s'].forEach(function(z){var mi=0,ma=0,n=0,cnt={};
+      D.cap.forEach(function(c,i){if(c.z!==z)return;n++;mi+=V[i].temperature_2m_min[d];ma+=V[i].temperature_2m_max[d];var k=tipo(V[i].weather_code[d]);cnt[k]=(cnt[k]||0)+1});
+      var best=Object.keys(cnt).sort(function(a,b){return cnt[b]-cnt[a]})[0], ch=box.querySelector('.zch[data-z="'+z+'"]');
+      ch.querySelector('.zi').innerHTML=ico(best); ch.querySelector('b').textContent=gr(mi/n)+'–'+gr(ma/n)});
+    var casa='';D.cap.forEach(function(c,i){if(c.n!=='Lumezzane')return;var w=V[i].weather_code[d];
+      casa+='<li><span class="ic">'+ico(tipo(w))+'</span><span class="lu">'+c.n+'<small>'+(DESC[w]||'')+'</small></span><b>'+gr(V[i].temperature_2m_min[d])+'–'+gr(V[i].temperature_2m_max[d])+'</b></li>'});
+    [].forEach.call(box.querySelectorAll('.casa-l'),function(u){u.innerHTML=casa});
+  }
+  // i tasti prendono il giorno vero delle previsioni: se apri il giornale il giorno dopo, "Oggi" è davvero oggi
+  function etichette(tt){var gg=['domenica','lunedì','martedì','mercoledì','giovedì','venerdì','sabato'];
+    [].forEach.call(t.querySelectorAll('button'),function(b,i){var p=tt[i].split('-'),d=new Date(+p[0],p[1]-1,+p[2]);b.textContent=(i?'Domani':'Oggi')+' · '+gg[d.getDay()]+' '+d.getDate()})}
+  var u='https://api.open-meteo.com/v1/forecast?latitude='+D.cap.map(function(c){return c.lat}).join(',')+'&longitude='+D.cap.map(function(c){return c.lon}).join(',')+'&daily=weather_code,temperature_2m_max,temperature_2m_min&timezone=Europe%2FRome&forecast_days=2';
+  fetch(u).then(function(r){if(!r.ok)throw 0;return r.json()}).then(function(j){V=(Array.isArray(j)?j:[j]).map(function(x){return x.daily});box.removeAttribute('data-attesa');box.setAttribute('data-vivo','1');etichette(V[0].time);disegna();lum2()})
+    .catch(function(){box.removeAttribute('data-attesa');box.setAttribute('data-vivo','0')});
+  box.querySelector('.c2row').addEventListener('click',function(e){var c=e.target.closest('.c2');if(!c)return;t.querySelector('button[data-g="'+c.dataset.g+'"]').click();
+    [].forEach.call(box.querySelectorAll('.c2'),function(x){x.setAttribute('aria-pressed',String(x===c))})});
+  t.addEventListener('click',function(e){var b=e.target.closest('button');if(!b)return;g=b.dataset.g;
+    [].forEach.call(t.querySelectorAll('button'),function(x){x.setAttribute('aria-pressed',String(x===b))});
+    [].forEach.call(box.querySelectorAll('.gday'),function(x){x.hidden=x.dataset.g!==g});tip.hidden=true;disegna()});
+  // tocco su un'icona: nome della città con minima e massima
+  var tip=box.querySelector('.ctip'), mb=box.querySelector('.mapbox');
+  box.querySelector('.itmap').addEventListener('click',function(e){
+    // il dito è grosso: si prende l'icona più vicina al punto toccato
+    var el=null,best=34*34;[].forEach.call(box.querySelectorAll('.cap'),function(c){var r=c.getBoundingClientRect(),dx=r.left+r.width/2-e.clientX,dy=r.top+r.height/2-e.clientY,q=dx*dx+dy*dy;if(q<best){best=q;el=c}});
+    if(!el||!V){tip.hidden=true;return}
+    var i=+el.dataset.i,c=D.cap[i],d=g==='oggi'?0:1,w=V[i].weather_code[d];
+    tip.innerHTML='<b>'+c.n+'</b> '+gr(V[i].temperature_2m_min[d])+'–'+gr(V[i].temperature_2m_max[d])+'<small>'+(DESC[w]||'')+'</small>';
+    var r=el.getBoundingClientRect(),b=mb.getBoundingClientRect();tip.hidden=false;
+    var x=Math.max(0,Math.min(b.width-tip.offsetWidth,r.left-b.left+r.width/2-tip.offsetWidth/2));tip.style.left=x+'px';tip.style.top=(r.top-b.top-tip.offsetHeight-6)+'px'});
+})();
+
+// Copertine di album e singoli: prima quella scritta nel giornale, poi la memoria del telefono, poi Deezer e iTunes dal vivo
+(function(){var n=0;
+  function get(k){try{return localStorage.getItem(k)}catch(e){return null}}
+  function put(k,v){try{localStorage.setItem(k,v)}catch(e){}}
+  function metti(el,u,ko){var im=new Image();im.onload=function(){el.style.backgroundImage='url("'+u+'")';el.classList.add('on')};if(ko)im.onerror=ko;im.src=u}
+  function jsonp(url,pick,ok,ko){var cb='cop'+(n++),fatto=false,s=document.createElement('script');
+    var t=setTimeout(function(){if(!fatto){fatto=true;ko()}},5000);
+    window[cb]=function(r){if(fatto)return;fatto=true;clearTimeout(t);var u=pick(r);u?ok(u):ko()};
+    s.src=url+(url.indexOf('?')<0?'?':'&')+'callback='+cb;s.onerror=function(){if(!fatto){fatto=true;clearTimeout(t);ko()}};document.body.appendChild(s)}
+  function deezer(q,e,ok,ko){jsonp('https://api.deezer.com/search/'+(e==='album'?'album':'track')+'?output=jsonp&limit=1&q='+encodeURIComponent(q),
+    function(r){var x=r&&r.data&&r.data[0];return x&&(e==='album'?x.cover_medium:x.album&&x.album.cover_medium)},ok,ko)}
+  function itunes(q,e,ok,ko){jsonp('https://itunes.apple.com/search?country=it&limit=1&media=music&entity='+e+'&term='+encodeURIComponent(q),
+    function(r){var x=r&&r.results&&r.results[0];return x&&x.artworkUrl100&&x.artworkUrl100.replace('100x100','300x300')},ok,ko)}
+  [].forEach.call(document.querySelectorAll('.cov'),function(el){
+    var alt=function(){if(el.dataset.alt)metti(el,el.dataset.alt)};
+    if(el.dataset.img)return metti(el,el.dataset.img,alt);
+    if(!el.dataset.q)return alt();
+    var k='cop2:'+el.dataset.e+':'+el.dataset.q.toLowerCase(),c=get(k);if(c)return metti(el,c);
+    var ok=function(u){put(k,u);metti(el,u)};
+    deezer(el.dataset.q,el.dataset.e,ok,function(){itunes(el.dataset.q,el.dataset.e,ok,alt)})})})();
+</script>
+</body>
+</html>
