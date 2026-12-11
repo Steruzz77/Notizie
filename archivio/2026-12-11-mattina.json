@@ -1,0 +1,609 @@
+{
+ "data": "2026-12-11",
+ "edizione": "mattina",
+ "prima": {
+  "apertura": {
+   "occhiello": "Mondo · Israele",
+   "titolo": "Eisenkot si insedia: «Momento molto difficile». Trump lo invita alla Casa Bianca",
+   "sommario": "Dopo la fiducia della Knesset il nuovo premier riunisce di notte il primo Consiglio dei ministri. L'Iran festeggia l'uscita di scena di Netanyahu.",
+   "testo": [
+    "Ieri sera la [[Knesset|Il Parlamento di Israele, con 120 deputati.]] ha dato la fiducia al governo di [[@Gadi Eisenkot|Ex capo di Stato maggiore dell'esercito israeliano, da ieri primo ministro di Israele.||È stato il comandante di tutte le forze armate israeliane prima di entrare in politica. Guida un governo di minoranza nato per mandare all'opposizione Benjamin Netanyahu, che resta fuori dalla maggioranza.]] con 58 voti a favore e 50 contrari. È un [[governo di minoranza|Un governo che non ha la maggioranza assoluta dei seggi ma nasce lo stesso, perché i sì superano i no grazie ad astensioni e appoggi esterni.]], il 38° nella storia del Paese, ed Eisenkot è il quindicesimo primo ministro. Dopo il voto è andato al [[Muro del Pianto|Il resto delle mura dell'antico Tempio di Gerusalemme, il luogo più sacro per gli ebrei per la preghiera.]] con il rabbino del Muro [[@Shmuel Rabinowitz|Rabbino responsabile del Muro del Pianto a Gerusalemme.]] e ha detto che è un dovere «portare unità tra il popolo».",
+    "Nella notte ha riunito il primo [[Consiglio dei ministri|La riunione di tutti i ministri del governo, dove si prendono le decisioni più importanti.]]: secondo il suo ufficio ha detto che il governo comincia «in un momento molto difficile» per Israele, con una società molto divisa. [[@Donald Trump|Presidente degli Stati Uniti, al secondo mandato.]] gli ha telefonato per congratularsi e, parlando con il sito americano Axios, ha detto di averlo invitato alla Casa Bianca: «Penso che sia una brava persona, ci vedremo presto». I due hanno parlato di come rafforzare i rapporti tra Israele e Stati Uniti.",
+    "Dall'Iran invece è arrivato un commento di festa: [[@Mohsen Rezaï|Segretario del Consiglio supremo di sicurezza nazionale dell'Iran.]], citato dall'agenzia iraniana IRNA, ha celebrato «la sconfitta e la destituzione» di [[@Benjamin Netanyahu|Ex primo ministro di Israele e leader del Likud, il principale partito della destra israeliana, ora all'opposizione.]], che ha chiamato «macellaio di Gaza»."
+   ],
+   "fonte": [
+    {
+     "nome": "ANSA",
+     "url": "https://ansa.it/sito/notizie/mondo/2026/12/11/eisenkot-riunisce-il-primo-cdm-momento-molto-difficile-per-israele_3ab9c9cd-0d41-4ad2-aaaf-2b4da6531840.html"
+    },
+    {
+     "nome": "Sky TG24",
+     "url": "https://tg24.sky.it/mondo/2026/12/11/guerra-iran-usa-trump-news-diretta"
+    }
+   ],
+   "foto": {
+    "url": "https://www.ansa.it/webimages/img_1280x720/2026/12/10/fce251f3083828887d750363e1107be8.jpg",
+    "didascalia": "Gadi Eisenkot (foto ANSA)"
+   }
+  },
+  "spalle": [
+   {
+    "occhiello": "Italia · Manovra",
+    "titolo": "Banche, il governo fa marcia indietro sullo «spalmacrediti» da 20,5 miliardi",
+    "testo": [
+     "Il governo ha presentato un [[emendamento|Una proposta di modifica a una legge mentre il Parlamento la discute.]] alla [[legge di bilancio|La legge che ogni anno decide come lo Stato spende e incassa i soldi nell'anno successivo.]] che toglie lo «spalmacrediti»: avrebbe permesso allo Stato di non pagare alle banche, nel 2027, un debito da 20,5 miliardi di euro legato ai crediti del [[Superbonus|Lo sconto fiscale del 110% sui lavori edilizi introdotto nel 2020; le banche hanno comprato questi crediti e li incassano dallo Stato.||Chi faceva i lavori poteva cedere il credito a un'azienda o a una banca, che poi lo recuperava pagando meno tasse. Per lo Stato è diventato un costo enorme da restituire negli anni, ed è per questo che il governo cercava di rimandare una parte dei pagamenti.]], dividendolo prima su dieci anni e poi su cinque. Il ministro dell'Economia [[@Giancarlo Giorgetti|Ministro dell'Economia, della Lega.]] l'aveva chiamata una «provocazione».",
+     "La misura era stata criticata duramente dai capi delle grandi banche: [[@Carlo Messina|Amministratore delegato di Intesa Sanpaolo, la più grande banca italiana.]] l'aveva definita «sudamericana», [[@Andrea Orcel|Amministratore delegato di UniCredit.]] aveva detto che le banche non possono pagare i buchi del bilancio. Secondo Il Post uno Stato che non paga un debito nei tempi previsti è, in gergo, in [[default|Quando uno Stato o un'azienda non riesce o non vuole pagare i propri debiti alla scadenza.]], anche se limitato. Il ritiro non è ancora definitivo e il governo dovrà spiegare come coprire i 20,5 miliardi. Banche e assicurazioni pagheranno comunque 4,4 miliardi in più nel 2027, tra cui un aumento di 3 punti dell'[[Ires|L'imposta sui profitti delle società.]]."
+    ],
+    "fonte": {
+     "nome": "Il Post",
+     "url": "https://www.ilpost.it/2026/12/10/governo-spalmacrediti-emendamento-legge-di-bilancio-2027-banche/"
+    },
+    "foto": {
+     "url": "https://static-prod.cdnilpost.com/wp-content/uploads/2026/12/10/1796923085-25018321_large.jpg",
+     "didascalia": "Giorgia Meloni alla Camera il 10 dicembre (Roberto Monaldo/LaPresse)"
+    }
+   }
+  ],
+  "parola": {
+   "termine": "Default",
+   "testo": "In inglese vuol dire «mancanza»: è quando uno Stato o un'azienda non paga un debito alla scadenza. Può essere totale (non paga più niente) o parziale, come rimandare un pagamento senza l'accordo di chi deve ricevere i soldi. È una parola che spaventa i mercati, perché chi presta soldi a uno Stato in default chiede poi interessi più alti. Per questo lo «spalmacrediti», che rinviava 20,5 miliardi dovuti alle banche, era stato criticato così tanto."
+  },
+  "accadde": {
+   "data": "11 dicembre 1946",
+   "testo": "L'[[Assemblea generale dell'Onu|L'organo dove siedono tutti i Paesi delle Nazioni Unite, ognuno con un voto.]] crea l'[[#Unicef|Il Fondo delle Nazioni Unite per l'infanzia, che aiuta i bambini in tutto il mondo con cibo, vaccini, acqua e scuola.]], per aiutare i bambini colpiti da fame e malattie dopo la Seconda guerra mondiale. L'Italia è tra i primi Paesi aiutati. Oggi compie 80 anni: dal 1990 la mortalità dei bambini sotto i 5 anni è calata del 60%."
+  }
+ },
+ "sezioni": [
+  {
+   "nome": "Lumezzane e Brescia",
+   "notizie": [
+    {
+     "occhiello": "Valtrompia · Villa Carcina",
+     "titolo": "Villa Carcina, quest'anno il grande cedro di Natale resta al buio",
+     "testo": [
+      "Il grande [[cedro deodara|Un albero sempreverde originario dell'Himalaya, molto alto, usato spesso nei parchi e nei giardini.]] di Villa Carcina non avrà le luci per le feste. Il Comune, d'accordo con gli sponsor, ha deciso così per le condizioni precarie della pianta, che non avrebbero permesso di sistemare le luminarie in modo regolare. In passato l'albero era stato anche candidato come albero di Natale più brutto d'Italia nel concorso Alberellum di Rai Radio2.",
+      "Gli addobbi si concentrano sui «capannoncini», lo spazio usato negli ultimi due anni per iniziative musicali, culturali e sociali, con una Stella Cometa come simbolo. Il Comune non esclude di riaccendere il cedro il prossimo Natale, se la pianta starà meglio."
+     ],
+     "fonte": {
+      "nome": "QuiBrescia",
+      "url": "https://www.quibrescia.it/polemiche/2026/12/10/villa-carcina-il-cedro-di-natale-resta-al-buio-niente-luminarie/854853/"
+     },
+     "foto": {
+      "url": "https://www.quibrescia.it/photogallery_new/images/2026/12/cedro-villa-carcina-638768.660x368.jpg"
+     }
+    },
+    {
+     "occhiello": "Valtrompia · Agenda della settimana",
+     "titolo": "Concesio, sabato un laboratorio gratuito per bambini alla Collezione Paolo VI",
+     "testo": [
+      "Sabato 12 dicembre alle 16, nella notte di Santa Lucia, la [[Collezione Paolo VI|Il museo d'arte moderna e contemporanea di Concesio, il paese natale di papa Paolo VI.]] di Concesio organizza «Sguardi alla finestra», un laboratorio per famiglie con bambini dai sei anni in su. È legato alla mostra «Voci alla finestra» dell'artista giapponese [[@Kanaco Takahashi|Artista giapponese che lavora con la luce, autrice della mostra in corso alla Collezione Paolo VI.]], che parla di attesa e immaginazione.",
+      "La partecipazione è gratuita ma bisogna prenotare su Eventbrite. Sempre a Concesio, la [[#Midnight City Orchestra|Orchestra ritmico-sinfonica di oltre 50 elementi fondata a Brescia da giovani musicisti.]] ha aperto una raccolta fondi online per il suo concerto di Natale del 29 dicembre al Teatro Gloria di Montichiari: ha già raccolto mille euro."
+     ],
+     "fonte": [
+      {
+       "nome": "QuiBrescia",
+       "url": "https://www.quibrescia.it/arte-e-cultura/2026/12/10/sguardi-alla-finestra-laboratori-per-i-piu-piccoli-sabato-alla-collezione-paolo-vi-di-concesio/855019/"
+      },
+      {
+       "nome": "QuiBrescia",
+       "url": "https://www.quibrescia.it/musica/2026/12/10/concesio-la-midnight-city-orchestra-lancia-raccolta-fondi-per-finanziare-il-proprio-progetto-musicale/854915/"
+      }
+     ],
+     "foto": {
+      "url": "https://www.quibrescia.it/photogallery_new/images/2026/05/collezione-paolo-vi-alberta-marniga-629196.660x368.jpg"
+     }
+    },
+    {
+     "occhiello": "Valtrompia · Bovegno",
+     "titolo": "Presepi, dalla Regione 3.500 euro anche per Bovegno",
+     "testo": [
+      "Con un [[bando|Un avviso pubblico con cui un ente offre soldi a chi presenta un progetto con i requisiti richiesti.]] Regione Lombardia ha finanziato cinque progetti bresciani sui presepi, per un totale di 49.882,64 euro. In Valtrompia c'è Bovegno, che riceve 3.546,60 euro per i «Presepi di Bovegno»: un concorso di presepi fatti a mano nella Torre Romanica, un presepe in grotta e uno meccanico nella chiesa di San Rocco.",
+      "Gli altri soldi vanno a Bienno (16.000 euro), al presepe vivente di Ome (18.793), a Coccaglio (8.595,04) e a Magasa (2.948). In tutta la Lombardia il bando ha dato 222.222 euro a 22 progetti, ma 58 domande sono rimaste fuori perché i soldi erano finiti."
+     ],
+     "fonte": {
+      "nome": "BsNews",
+      "url": "https://bsnews.it/2026/12/10/presepi-alla-provincia-di-brescia-quasi-50mila-euro-dalla-regione-finanziati-cinque-progetti/"
+     },
+     "foto": {
+      "url": "https://bsnews.it/wp-content/uploads/2016/12/DSCF9611.jpg"
+     }
+    },
+    {
+     "occhiello": "Brescia · Società",
+     "titolo": "Bresciani sempre più anziani: gli over 85 sono più che raddoppiati in vent'anni",
+     "testo": [
+      "Il rapporto OsservaBrescia 2026, presentato da Intesa Sanpaolo, dice che dal 2005 al 2025 in provincia gli over 65 sono aumentati del 43,4% e gli over 85 del 146,1%, passando da 19.147 a 47.121. L'età media è salita da 41,6 a 45,9 anni e secondo le stime dell'[[Istat|L'Istituto nazionale di statistica, l'ente pubblico che raccoglie i dati ufficiali sull'Italia.]] nel 2050 un residente su tre avrà almeno 65 anni.",
+      "Tra le zone dell'[[Ats|L'Agenzia di tutela della salute, l'ente regionale che organizza la sanità in un territorio.]] la più anziana è il Garda, seguita proprio dalla Valle Trompia, con un [[indice di vecchiaia|Quanti anziani over 65 ci sono ogni 100 ragazzi sotto i 15 anni.]] di 222,4. Oltre il 94% degli over 85 vive ancora a casa e non in strutture."
+     ],
+     "fonte": {
+      "nome": "BsNews",
+      "url": "https://bsnews.it/2026/12/11/brescia-invecchia-boom-di-ultra85enni-146-nel-2050-un-residente-su-tre-sara-over-65"
+     },
+     "foto": {
+      "url": "https://bsnews.it/wp-content/uploads/2021/02/ball-2585603_1280.jpg"
+     }
+    },
+    {
+     "occhiello": "Brescia · Piazza Loggia",
+     "titolo": "Strage di piazza Loggia, la perizia sulle foto: nessuna traccia di Zorzi",
+     "testo": [
+      "Nel processo a [[@Roberto Zorzi|Ex esponente di Ordine Nuovo di Verona, accusato di essere uno degli esecutori della strage di piazza Loggia.]] per la [[strage di piazza Loggia|La bomba esplosa il 28 maggio 1974 in piazza della Loggia a Brescia durante una manifestazione antifascista: otto morti e 102 feriti.||È una delle stragi del terrorismo neofascista degli anni Settanta, con molti processi in cinquant'anni. Oggi in Corte d'Assise si processano i presunti esecutori materiali, cioè chi avrebbe messo la bomba.]], i [[Ris|Il Reparto investigazioni scientifiche dei Carabinieri, che fa le analisi tecniche sulle prove.||Analizza impronte, Dna, foto e video per le indagini. In questo caso ha usato quattro programmi di riconoscimento facciale e l'intelligenza artificiale solo per migliorare la qualità delle vecchie foto, senza creare immagini nuove.]] di Parma hanno illustrato la perizia su 3.729 foto della piazza, confrontate con il riconoscimento facciale con otto persone. Per Zorzi non è emersa nessuna somiglianza scientificamente valida.",
+      "L'unico risultato riguarda [[@Paolo Marchetti|Ex esponente di Ordine Nuovo di Verona, morto di recente, indicato da un ex pentito come uno dei quattro autori della strage.]]: un uomo fotografato dietro una transenna avrebbe circa quattro probabilità in più di essere lui, ma i periti parlano di prova «blanda», non di identificazione certa. Marchetti aveva sempre negato di essere stato in piazza."
+     ],
+     "fonte": {
+      "nome": "QuiBrescia",
+      "url": "https://www.quibrescia.it/strage-di-piazza-loggia/2026/12/11/piazza-loggia-la-perizia-del-ris-nessuna-traccia-di-zorzi-possibile-presenza-di-marchetti/855064/"
+     },
+     "foto": {
+      "url": "https://www.quibrescia.it/photogallery_new/images/2024/03/strage-piazza-loggia-590816.660x368.jpg"
+     }
+    },
+    {
+     "occhiello": "Brescia · Giustizia",
+     "titolo": "Avvocato curdo fermato a Sirmione, niente estradizione in Turchia",
+     "testo": [
+      "[[@Sedat Buldan|Avvocato curdo di 43 anni e attivista per i diritti umani.]], 43 anni, era stato arrestato a fine agosto a Sirmione mentre era in vacanza, per un [[mandato di cattura internazionale|Un ordine d'arresto che un Paese chiede alla polizia degli altri Stati di eseguire.]] della Turchia, dove è stato condannato a 15 anni in un processo per droga. La Corte d'Appello di Brescia ha deciso il «non luogo a procedere»: non sarà consegnato ad Ankara. Lui dice di essere perseguitato per aver difeso politici curdi e di rischiare la vita in Turchia."
+     ],
+     "fonte": {
+      "nome": "Il Giorno",
+      "url": "https://www.ilgiorno.it/brescia/cronaca/sedat-buldan-arrestato-sirmione-respinta-estradizione-turchia-rdw1qbwv"
+     },
+     "foto": {
+      "url": "https://www.ilgiorno.it/image-service/view/acePublic/alias/contentid/MDhkNWMzM2MtNTA0MS00/0/attivista-curdo-arrestato-a-sirmione-respinta-lestradizione-in-turchia.jpg?f=16:9&w=1200&h=675"
+     }
+    }
+   ]
+  },
+  {
+   "nome": "Italia",
+   "notizie": [
+    {
+     "occhiello": "Italia · Politica",
+     "titolo": "Bagarre al Senato tra Meloni e il M5S, espulso Licheri",
+     "testo": [
+      "Ieri pomeriggio [[@Giorgia Meloni|Presidente del Consiglio, leader di Fratelli d'Italia.]] ha chiuso in anticipo le sue [[comunicazioni|Il discorso con cui il capo del governo informa il Parlamento prima di un vertice europeo; poi si votano risoluzioni.||Prima di ogni Consiglio europeo la presidente del Consiglio parla alla Camera e al Senato e spiega cosa sosterrà a Bruxelles. Poi parlano i senatori dei vari gruppi e lei risponde con una «replica»: ieri Meloni l'ha chiusa prima del previsto.]] al Senato sul Consiglio europeo. La senatrice del [[#Movimento 5 Stelle|Partito guidato da Giuseppe Conte, all'opposizione.]] [[@Dolores Bevilacqua|Senatrice del Movimento 5 Stelle.]] aveva citato il caso delle chat del deputato di [[#Fratelli d'Italia|Il partito di destra guidato da Giorgia Meloni, il più grande della maggioranza.]] [[@Andrea Delmastro|Deputato di Fratelli d'Italia, ex sottosegretario alla Giustizia; non è indagato.]], che la Camera non ha dato alla procura, e una foto di [[@Chiara Colosimo|Deputata di Fratelli d'Italia e presidente della commissione Antimafia.]] con un ex terrorista condannato per la strage di Bologna.",
+      "Meloni ha risposto citando le indagini sui depistaggi della strage di via d'Amelio, in cui è stato nominato il senatore M5S [[@Roberto Scarpinato|Senatore del M5S ed ex magistrato di Palermo; non è indagato.]], e ha detto ai senatori grillini: «Vi dovete vergognare». Sono seguite urla e fogli lanciati; il presidente del Senato [[@Ignazio La Russa|Presidente del Senato, di Fratelli d'Italia.]] ha espulso dall'aula [[@Ettore Licheri|Senatore del Movimento 5 Stelle.]], sceso dai banchi a urlare contro la premier."
+     ],
+     "fonte": {
+      "nome": "Il Post",
+      "url": "https://www.ilpost.it/flashes/bagarre-senato-meloni-comunicazioni-movimento-5-stelle/"
+     },
+     "foto": {
+      "url": "https://static-prod.cdnilpost.com/wp-content/uploads/2026/12/10/1796926664-25019210_large.jpg",
+      "didascalia": "Ettore Licheri durante la bagarre (Mauro Scrobogna/LaPresse)"
+     }
+    },
+    {
+     "occhiello": "Italia · Giustizia",
+     "titolo": "Vigilessa uccisa ad Anzola, confermato l'ergastolo per l'ex comandante",
+     "testo": [
+      "La [[Corte d'Assise d'appello|Il tribunale di secondo grado che giudica di nuovo i reati più gravi, come gli omicidi.||In Italia un processo ha tre gradi: primo grado, appello e Cassazione. In Corte d'Assise, oltre ai giudici di professione, decidono anche sei giudici popolari, cittadini estratti a sorte. Dopo l'appello resta solo il ricorso in Cassazione.]] di Bologna ha confermato l'ergastolo per [[@Giampiero Gualandi|Ex comandante della Polizia locale di Anzola dell'Emilia, 65 anni, condannato per l'omicidio della collega Sofia Stefani.]], 65 anni. Il 16 maggio 2024 aveva ucciso con la pistola d'ordinanza la ex collega e amante Sofia Stefani, 33 anni, nel suo ufficio al comando di Anzola dell'Emilia.",
+      "La difesa sostiene che il colpo sia partito per sbaglio durante una colluttazione, ma i giudici, come in primo grado, hanno riconosciuto l'omicidio volontario con l'aggravante della relazione. Prima della sentenza Gualandi ha chiesto scusa ai genitori della vittima: «La responsabilità della morte di Sofia è mia», ma ha negato di averla uccisa volontariamente."
+     ],
+     "fonte": {
+      "nome": "Open",
+      "url": "https://open.online/2026/12/10/omicidio-sofia-stefani-ergastolo-ex-comandante-giampiero-gualandi"
+     },
+     "foto": {
+      "url": "https://static.open.online/wp-content/uploads/2026/12/giampiero-gualandi-sofia-stefani.jpg"
+     }
+    },
+    {
+     "occhiello": "Italia · Cronaca",
+     "titolo": "Anziana trovata in una botola a Taranto, arrestato un 18enne",
+     "testo": [
+      "Antonia Prete, 79 anni, è stata trovata morta in una botola della sua casa nel centro storico di Taranto dai vigili del fuoco, chiamati dai parenti che non riuscivano a sentirla da un paio di giorni. Nella notte tra mercoledì e giovedì è stato arrestato un 18enne ungherese, fidanzato della nipote, che viveva in casa con lei.",
+      "Secondo il [[pm|Il pubblico ministero, il magistrato che fa le indagini e sostiene l'accusa.]] i suoi racconti erano contraddittori; secondo alcuni giornali alla fine avrebbe confessato di averla uccisa a calci e pugni durante una lite. Anche la nipote, minorenne, è [[indagata|Persona su cui la magistratura sta indagando per un reato; non vuol dire che sia colpevole.]] per concorso in omicidio, ma senza misure cautelari. L'autopsia dovrà chiarire come è morta."
+     ],
+     "fonte": [
+      {
+       "nome": "Il Post",
+       "url": "https://www.ilpost.it/2026/12/10/18enne-arrestato-omicidio-anziana-botola-taranto"
+      },
+      {
+       "nome": "Open",
+       "url": "https://www.open.online/2026/12/10/antonia-prete-omicidio-taranto-nonna-botola-arresto-indagini/"
+      }
+     ],
+     "foto": {
+      "url": "https://static-prod.cdnilpost.com/wp-content/uploads/2026/12/10/1796899810-ilpost_20261210114931300_031e22a65aa6a186f730fd0785e1818e.jpg"
+     }
+    },
+    {
+     "occhiello": "Italia · Trasporti",
+     "titolo": "Treni e voli di Natale: per tornare al Sud si paga anche dieci volte tanto",
+     "testo": [
+      "Il Post ha confrontato circa 22mila biglietti per i giorni di Natale con quelli di fine gennaio. Sui treni il prezzo è spesso più che doppio: Torino-Catania costa 220 euro contro 89, Milano-Palermo 200 contro 88. Sugli aerei va peggio: Verona-Palermo passa da 15 a 231,50 euro, Bologna-Catania da 55 a 344.",
+      "Il motivo è il [[prezzo dinamico|Un sistema che cambia il prezzo del biglietto in base a quante persone lo cercano: più domanda, prezzo più alto.||Lo usano da anni le compagnie aeree e gli alberghi: un algoritmo alza il prezzo quando i posti si riempiono e la richiesta cresce. Per questo chi compra all'ultimo momento sotto le feste paga molto di più. Italo, per ora, non lo usa.]], che Trenitalia usa per le Frecce dall'inizio del 2026. Il [[#Codacons|Associazione italiana che difende i consumatori.]] parla di «tassa sugli affetti». Ci sono alcune alternative: il treno speciale Sicilia Express Torino-Palermo da 29,90 euro e quattro Frecciarossa in più Torino-Lecce."
+     ],
+     "fonte": {
+      "nome": "Il Post",
+      "url": "https://www.ilpost.it/2026/12/10/aumento-prezzi-treni-voli-natale"
+     },
+     "foto": {
+      "url": "https://static-prod.cdnilpost.com/wp-content/uploads/2026/12/10/1796898412-GettyImages-2250824673.jpg"
+     }
+    },
+    {
+     "occhiello": "Italia · Società",
+     "titolo": "L'Unicef compie 80 anni e festeggia stasera a Napoli",
+     "testo": [
+      "L'[[#Unicef|Il Fondo delle Nazioni Unite per l'infanzia, che aiuta i bambini con cibo, vaccini, acqua e scuola.]] è nata 80 anni fa, subito dopo la Seconda guerra mondiale. Da allora i risultati sono grandi: dal 1990 la mortalità dei bambini sotto i 5 anni è scesa del 60% e i nuovi contagi di [[Hiv|Il virus che, senza cure, porta all'Aids indebolendo le difese del corpo.]] tra i bambini sono calati del 69% dal 2010. Ma nel 2025 oltre 45 milioni di bambini sono stati costretti a lasciare casa per guerre e violenze, e 412 milioni vivono con meno di 3 dollari al giorno.",
+      "In Italia la festa è stasera al Teatro Mediterraneo della Mostra d'Oltremare di Napoli, con un'orchestra di 144 studenti di 17 scuole campane. La presidente di Unicef Italia [[@Stefania Radoccia|Presidente di Unicef Italia.]] ricorda che l'Italia fu tra i primi Paesi aiutati dopo la guerra."
+     ],
+     "fonte": {
+      "nome": "ANSA",
+      "url": "https://www.ansa.it/sito/notizie/cronaca/2026/12/11/lunicef-celebra-80-anni-di-attivita-dalla-parte-dei-bambini_3f52fddd-7597-4b3b-8e04-3b0a0864fd10.html"
+     },
+     "foto": {
+      "url": "https://www.ansa.it/webimages/img_1280x720/2026/12/11/f18bc6c1704ece9e1bc6554ead0123bc.jpg"
+     }
+    }
+   ]
+  },
+  {
+   "nome": "Dal mondo",
+   "notizie": [
+    {
+     "occhiello": "Mondo · Colombia",
+     "titolo": "Colombia, l'esercito bombarda un campo di ribelli: 20 morti secondo il presidente",
+     "testo": [
+      "L'esercito colombiano ha bombardato nel nord-ovest del Paese un accampamento di una fazione [[dissidente|Un gruppo che si è staccato dall'organizzazione principale e continua per conto suo.]] delle [[#Farc|La più grande guerriglia di sinistra della Colombia, che ha firmato la pace nel 2016; alcuni gruppi non l'hanno accettata e combattono ancora.||Le Forze armate rivoluzionarie della Colombia hanno combattuto contro lo Stato per oltre cinquant'anni. Dopo l'accordo di pace la maggior parte dei guerriglieri ha lasciato le armi, ma alcuni gruppi «dissidenti» hanno continuato, spesso finanziandosi con il traffico di droga.]], accusata di lavorare con i narcotrafficanti. Il presidente [[@Abelardo de la Espriella|Presidente della Colombia.]] ha scritto su X che l'attacco è stato «devastante»: secondo lui 20 guerriglieri sono stati uccisi, due catturati e due si sono arresi. Non ci sono ancora conferme indipendenti."
+     ],
+     "fonte": {
+      "nome": "ANSA",
+      "url": "https://www.ansa.it/sito/notizie/mondo/2026/12/11/bombardato-campo-ribelli-in-colombia-almeno-20-morti_9989c2de-090c-4ef0-92ff-75becb39c5ae.html"
+     },
+     "foto": {
+      "url": "https://www.ansa.it/webimages/img_1280x720/2026/12/11/12343232addbb0903f6170dea0345418.jpg"
+     }
+    },
+    {
+     "occhiello": "Mondo · Ucraina",
+     "titolo": "Attacco russo vicino a Kiev: due morti. Mosca: colpito il ponte sul Dnipro",
+     "testo": [
+      "Nella notte la Russia ha attaccato il quartiere di Buchansky, nella regione di Kiev: secondo le autorità ucraine ci sono due morti e sei feriti, e due case private sono state distrutte e incendiate. Il [[ministero della Difesa russo|Il ministero che guida le forze armate della Russia.]] dice di aver colpito il ponte stradale e ferroviario Yuzhny sul fiume [[Dnipro|Il grande fiume che attraversa l'Ucraina e la città di Kiev.]], una sottostazione elettrica a Kiev e la fabbrica Makarov di Dnipro, uno dei principali impianti ucraini per l'industria aerospaziale e militare. Kiev non ha confermato questi danni."
+     ],
+     "fonte": [
+      {
+       "nome": "ANSA",
+       "url": "https://www.ansa.it/sito/notizie/topnews/2026/12/11/attacco-russo-su-periferia-di-kiev-due-morti-e-sei-feriti_0017175d-7ef8-4516-94dd-5f12223d1750.html"
+      },
+      {
+       "nome": "ANSA",
+       "url": "https://www.ansa.it/sito/notizie/topnews/2026/12/11/raid-russo-su-kiev-colpito-il-ponte-yuzhny_924bf67c-5243-4caa-97c1-a2550ed184bd.html"
+      }
+     ]
+    },
+    {
+     "occhiello": "Mondo · Giappone",
+     "titolo": "Il Giappone verso il 3% del Pil in difesa, ma Washington vuole di più",
+     "testo": [
+      "Il governo della premier [[@Sanae Takaichi|Prima ministra del Giappone, conservatrice.]] prepara il piano di difesa 2027-2031: secondo i media giapponesi potrebbe valere tra 70mila e 80mila miliardi di [[yen|La moneta del Giappone.]], fino a 460 miliardi di euro, quasi il doppio di oggi, soprattutto per droni e missili a lungo raggio. L'obiettivo è portare la spesa per la sicurezza dal 2% al 3% del [[Pil|Prodotto interno lordo: il valore di tutto ciò che un Paese produce in un anno.||Le spese militari si misurano spesso in percentuale del Pil, così si possono confrontare Paesi grandi e piccoli. Gli Stati Uniti chiedono da tempo ai loro alleati di spendere di più: il 3% del Pil giapponese vorrebbe dire una cifra enorme, perché il Giappone è una delle economie più grandi del mondo.]] entro il 2031. Per gli Stati Uniti non basta: il segretario alla Difesa [[@Pete Hegseth|Segretario alla Difesa degli Stati Uniti nel governo Trump.]] indica come modello il 3,5% della Corea del Sud."
+     ],
+     "fonte": {
+      "nome": "ANSA",
+      "url": "https://www.ansa.it/sito/notizie/mondo/asia/2026/12/11/media-in-giappone-spese-difesa-verso-il-3-del-pil-entro-il-2031_4984e413-88b6-4b75-84c6-5920ff30624a.html"
+     },
+     "foto": {
+      "url": "https://www.ansa.it/webimages/img_1280x720/2026/12/11/5cf1b13af7d9fbc5da1a92bf13e4da85.jpg"
+     }
+    },
+    {
+     "occhiello": "Mondo · Brasile",
+     "titolo": "Lula riceve il diploma per il quarto mandato: «Sarà l'ultimo»",
+     "testo": [
+      "A Brasilia il [[Tribunale superiore elettorale|Il tribunale brasiliano che controlla le elezioni e ne ufficializza i risultati.]] ha consegnato a [[@Luiz Inácio Lula da Silva|Presidente del Brasile, ex sindacalista, eletto per la quarta volta.]] il documento che ufficializza la sua elezione. Lula ha detto che è il suo ultimo mandato e ha annunciato una riforma della politica e della magistratura e una legge contro i super stipendi pubblici. Al suo insediamento del 5 gennaio 2027 ha invitato, tra gli altri, Trump, Putin, Xi Jinping e Zelensky, ma non il presidente argentino [[@Javier Milei|Presidente dell'Argentina, di destra.]]."
+     ],
+     "fonte": {
+      "nome": "ANSA",
+      "url": "https://www.ansa.it/sito/notizie/mondo/2026/12/11/brasile-lula-riceve-il-diploma-presidenziale-per-la-quarta-volta-e-annuncia-riforme_85b1f346-ee8e-48bf-8d8c-5a78a0e89dfd.html"
+     },
+     "foto": {
+      "url": "https://www.ansa.it/webimages/img_1280x720/2026/12/11/64f63dcb18c5619484a084b0d926222b.jpg"
+     }
+    },
+    {
+     "occhiello": "Mondo · Canada",
+     "titolo": "Il Canada crea a sorpresa i suoi servizi segreti per l'estero",
+     "testo": [
+      "Il primo ministro [[@Mark Carney|Primo ministro del Canada dal marzo 2025.]] ha annunciato che il Canada ha un'agenzia di [[intelligence|L'attività dei servizi segreti: raccogliere informazioni riservate per la sicurezza di un Paese.]] per l'estero, come la [[#Cia|L'agenzia di spionaggio all'estero degli Stati Uniti.]] americana o l'MI6 britannico. Finora il Paese si affidava soprattutto alle informazioni degli Stati Uniti. Per ora fa parte del [[#Csis|Il servizio di sicurezza e intelligence del Canada.]]; secondo un funzionario anonimo citato dalla tv CBC, i suoi agenti lavorano già in vari Paesi da un anno e mezzo. L'annuncio arriva in un periodo di tensioni con Trump, che ha messo dazi al Canada e ha minacciato di annetterlo."
+     ],
+     "fonte": {
+      "nome": "Il Post",
+      "url": "https://www.ilpost.it/2026/12/11/canada-istituzione-agencia-intelligence-estero"
+     },
+     "foto": {
+      "url": "https://static-prod.cdnilpost.com/wp-content/uploads/2026/12/11/1796966313-AP26344596602712.jpg"
+     }
+    },
+    {
+     "occhiello": "Mondo · Stati Uniti",
+     "titolo": "Altri dieci anni di carcere all'uomo che accoltellò Salman Rushdie",
+     "testo": [
+      "[[@Hadi Matar|L'uomo che nel 2022 accoltellò lo scrittore Salman Rushdie a una conferenza vicino a New York.]] è stato condannato ad altri dieci anni per aver sostenuto un'organizzazione terroristica, [[#Hezbollah|Gruppo politico e militare sciita del Libano, molto legato all'Iran.||Ha un partito in Parlamento e una milizia armata più forte dell'esercito libanese. Gli Stati Uniti lo considerano un'organizzazione terroristica: per questo aiutarlo è un reato negli Usa.]]. A maggio aveva già avuto 25 anni per tentato omicidio. Nel 2022 aveva accoltellato [[@Salman Rushdie|Scrittore britannico di origine indiana, autore dei «Versi satanici».]] a Chautauqua: lo scrittore ha perso la vista dall'occhio destro e in parte l'uso della mano sinistra. Secondo l'accusa Matar si era ispirato alla [[fatwa|Un parere religioso islamico; quella del 1989 contro Rushdie invitava a ucciderlo.||Fu emessa dall'ayatollah Khomeini, allora guida suprema dell'Iran, perché considerava i «Versi satanici» offensivi verso l'Islam. Rushdie visse per anni sotto protezione della polizia. L'attacco del 2022 è arrivato più di trent'anni dopo.]] del 1989 contro Rushdie."
+     ],
+     "fonte": {
+      "nome": "Il Post",
+      "url": "https://www.ilpost.it/2026/12/11/hadi-matar-attentato-salman-rushdie-10-anni-carcere"
+     },
+     "foto": {
+      "url": "https://static-prod.cdnilpost.com/wp-content/uploads/2026/12/11/1796966919-AP25135738087202.jpg"
+     }
+    }
+   ]
+  },
+  {
+   "nome": "Tecnologia",
+   "notizie": [
+    {
+     "occhiello": "Tecnologia · Videogiochi",
+     "titolo": "GTA 6 è il gioco dell'anno ai Game Awards e fa quasi l'en plein",
+     "testo": [
+      "Stanotte ai [[Game Awards|I premi più famosi del mondo dei videogiochi, spesso chiamati gli «Oscar dei videogiochi».||Si tengono ogni dicembre negli Stati Uniti e li assegna una giuria di giornalisti e siti di tutto il mondo, più un premio votato dal pubblico. Oltre ai premi, la serata è famosa per gli annunci di nuovi giochi e trailer.]], presentati da [[@Geoff Keighley|Giornalista canadese, ideatore e presentatore dei Game Awards.]], Grand Theft Auto VI ha vinto il premio più importante, il [[GOTY|Game of the Year, il gioco dell'anno.]]. Il gioco di [[#Rockstar Games|Lo studio che crea la serie Grand Theft Auto.]] ha vinto sette premi della giuria, tra cui miglior regia, miglior storia, miglior colonna sonora e miglior interpretazione per Manni L. Perez, che fa Lucia, e anche il premio votato dal pubblico.",
+      "L'unico premio perso è stato la miglior direzione artistica, andata a The Legend of Zelda: Ocarina of Time. Tra gli altri vincitori: The Blood of Dawnwalker come miglior gioco di ruolo, Phantom Blade Zero come miglior gioco d'azione e The Witcher IV come gioco più atteso."
+     ],
+     "fonte": [
+      {
+       "nome": "Multiplayer.it",
+       "url": "https://multiplayer.it/notizie/grand-theft-auto-6-e-il-gioco-dellanno-ai-the-game-awards-2026-ecco-tutti-i-vincitori.html"
+      },
+      {
+       "nome": "ANSA",
+       "url": "https://www.ansa.it/sito/notizie/topnews/2026/12/11/grand-theft-auto-vi-e-il-gioco-dellanno_1a2a5481-aabe-4ef2-830d-b9c02d2ed56c.html"
+      }
+     ],
+     "foto": {
+      "url": "https://www.videogameschronicle.com/files/2026/12/grand-theft-auto-6-game-of-the-year.jpg"
+     }
+    },
+    {
+     "occhiello": "Tecnologia · Videogiochi",
+     "titolo": "Nuovo BioShock, Lady Gaga in The Witcher 4 e la fine di Final Fantasy VII: gli annunci",
+     "testo": [
+      "Ai Game Awards sono arrivati molti annunci. 2K ha presentato BioShock: Memento Mori, nuovo capitolo della serie, e un [[remake|Un gioco rifatto da zero con grafica e tecnica moderne, partendo da un titolo uscito anni prima.]] del primo BioShock, di nuovo ambientato nella città sottomarina di Rapture. The Witcher 4 ha mostrato un nuovo trailer con Ciri protagonista e [[@Lady Gaga|Cantante e attrice statunitense.]] nel ruolo di Aurelia, governatrice di Cintra.",
+      "È stato annunciato anche Final Fantasy VII Revelation, terza e ultima parte della [[trilogia|Una serie di tre opere che raccontano una sola grande storia.]] che rifà il gioco del 1997: esce l'8 aprile su PC, PS5, Xbox Series e Switch 2. Tra le altre novità, una nuova versione di The Simpsons: Hit & Run prevista per la prossima estate."
+     ],
+     "fonte": {
+      "nome": "Multiplayer.it",
+      "url": "https://multiplayer.it/articoli/the-game-awards-2026-tutti-giochi-annunci-e-vincitori.html"
+     },
+     "foto": {
+      "url": "https://multiplayer.net-cdn.it/thumbs/images/2026/12/11/the-game-awards-2026_jpg_1280x720_crop_q85.jpg"
+     }
+    },
+    {
+     "occhiello": "Tecnologia · Chip",
+     "titolo": "Nvidia non venderà più i suoi supercomputer per evitare il contrabbando in Cina",
+     "testo": [
+      "Il capo di [[#Nvidia|L'azienda americana che produce i chip più usati per l'intelligenza artificiale.]] [[@Jensen Huang|Fondatore e amministratore delegato di Nvidia.]], alla sua terza udienza al [[Congresso|Il Parlamento degli Stati Uniti, formato da Camera e Senato.]] in pochi giorni, ha promesso che l'azienda non venderà più direttamente i chip: i clienti potranno solo assemblare i supercomputer progettati da Nvidia, che ne resterà proprietaria e potrà controllare chi li usa. Condividerà anche informazioni con il governo per scoprire il [[contrabbando|Il commercio illegale di merci, fatto di nascosto per aggirare leggi o divieti.]].",
+      "Gli Stati Uniti sospettano che molti chip siano arrivati in Cina, anche a aziende militari, passando da aziende di altri Paesi come Megaspeed, con sede a Singapore. Huang ha ammesso che i chip venduti a Megaspeed potrebbero essere finiti in Cina."
+     ],
+     "fonte": {
+      "nome": "Il Post",
+      "url": "https://www.ilpost.it/2026/12/11/jensen-huang-controlli-contrabbando-chip"
+     },
+     "foto": {
+      "url": "https://static-prod.cdnilpost.com/wp-content/uploads/2026/12/11/1796967550-AP26344841316231.jpg"
+     }
+    }
+   ]
+  },
+  {
+   "nome": "Musica",
+   "notizie": [
+    {
+     "occhiello": "Musica · Rap italiano",
+     "titolo": "Pitta, il rapper contro il «buonismo»: stanotte il singolo con Salmo",
+     "testo": [
+      "In un'intervista a Billboard Italia il rapper [[@Pitta|Rapper classe 1998, cresciuto a Bologna, ha vissuto a Berlino e oggi sta a Milano.]] presenta «La cura», il nuovo singolo con [[@Salmo|Maurizio Pisciottu, rapper e produttore sardo tra i più importanti del rap italiano.]] uscito nella notte. Nella sua strofa Salmo parla di tumore e di ansia: l'ha scritta lui dopo aver sentito il pezzo.",
+      "Pitta dice che la sua musica è una risposta al «buonismo» della musica italiana e critica la [[trap|Genere nato dal rap del Sud degli Stati Uniti, con basi elettroniche e voce spesso modificata con l'autotune.||In Italia è esplosa a metà degli anni 2010 con artisti come Sfera Ebbasta e la Dark Polo Gang. Racconta spesso soldi, marche e lusso: proprio la parte che Pitta critica.]] di soldi e macchine di lusso, in cui secondo lui la gente non si riconosce più. Sta lavorando a un nuovo album più melodico, vicino al [[cloud rap|Rap con suoni morbidi e sognanti, nato su internet con artisti come Yung Lean.]]."
+     ],
+     "fonte": {
+      "nome": "Billboard Italia",
+      "url": "https://billboard.it/interviste/pitta-intervista/2026/12/10215040/"
+     },
+     "foto": {
+      "url": "https://billboard.it/wp-content/uploads/2026/12/pitta-intervista-1024x576.png"
+     }
+    },
+    {
+     "occhiello": "Musica · Rap italiano",
+     "titolo": "Ugo Borghetti: «Non farei mai un disco all'anno»",
+     "testo": [
+      "Il rapper [[@Ugo Borghetti|Rapper classe 1992, legato al collettivo rap Lovegang.]], che gli amici chiamano Bebbo, racconta a Billboard Italia «Bebbo & Friends», l'album uscito il 20 novembre, cinque anni dopo «Primo Soccorso». Il titolo ricorda il «Pavarotti & Friends»: più che featuring, dice, è un disco di amici. Non farebbe mai un album all'anno perché perderebbe qualità. Nel brano «Caro amico mio» la prima strofa è per un cugino morto e la seconda per un amico in carcere. Sul [[dissing|Una canzone o una strofa in cui un rapper attacca un altro artista.]] dice di essere aperto, ma non sul personale."
+     ],
+     "fonte": {
+      "nome": "Billboard Italia",
+      "url": "https://billboard.it/interviste/ugo-borghetti-bebbo-friends-intervista/2026/12/10214804/"
+     },
+     "foto": {
+      "url": "https://billboard.it/wp-content/uploads/2026/12/ugo-borghetti-bebbo-friends-intervista.jpeg"
+     }
+    },
+    {
+     "occhiello": "Musica · Urban",
+     "titolo": "Blanco pubblica a sorpresa «Officina del mare» su SoundCloud",
+     "testo": [
+      "[[@Blanco|Riccardo Fabbriconi, cantante bresciano di Calvagese della Riviera, vincitore di Sanremo 2022 con Mahmood.]] ha pubblicato ieri a sorpresa un nuovo brano, «Officina del mare», solo su [[SoundCloud|Piattaforma per caricare e ascoltare musica, usata spesso dagli artisti per pubblicare pezzi fuori dai canali ufficiali.]]. Dura 2 minuti e 38 secondi ed è prodotto da Zazu. Per ora non c'è un comunicato che spieghi il significato del pezzo."
+     ],
+     "fonte": {
+      "nome": "All Music Italia",
+      "url": "https://www.allmusicitalia.it/news/blanco-officina-del-mare-testo.html"
+     },
+     "foto": {
+      "url": "https://www.allmusicitalia.it/wp-content/uploads/2026/12/blanco-officina-del-mare.jpg"
+     }
+    }
+   ],
+   "uscite_titolo": "Rap italiano · venerdì 11 dicembre",
+   "uscite": [
+    {
+     "tipo": "Album",
+     "artista": "Night Skinny",
+     "titolo": "Silk Road",
+     "foto_riserva": "https://www.rollingstone.it/wp-content/uploads/2026/12/night-skinny-intervista.jpeg",
+     "cerca": true
+    },
+    {
+     "tipo": "Singolo",
+     "artista": "Pitta feat. Salmo",
+     "titolo": "La cura",
+     "foto_riserva": "https://billboard.it/wp-content/uploads/2026/12/pitta-intervista-1024x576.png",
+     "cerca": true
+    },
+    {
+     "tipo": "Album",
+     "artista": "Marco Mengoni (con Ernia e nayt)",
+     "titolo": "felice sì, ma tutto sbagliato",
+     "copertina": "https://i.scdn.co/image/ab67616d0000b2739d8669c5b6ae576b70508e1f"
+    }
+   ],
+   "classifica": {
+    "titolo": "I più venduti · 27 novembre–3 dicembre",
+    "fonte": "Fonte: FIMI/NIQ, settimana 49",
+    "righe": [
+     {
+      "titolo": "Purosangue",
+      "artista": "Sfera Ebbasta",
+      "nota": "=",
+      "copertina": "https://media.fimi.it/folder_1/17919f592a944ef58e1157e25b6ff032-small.jpg"
+     },
+     {
+      "titolo": "Sangha",
+      "artista": "Mace",
+      "nota": "nuovo",
+      "copertina": "https://media.fimi.it/folder_7/5da80299a4cab88a17225890f98e18fd.jpg"
+     },
+     {
+      "titolo": "Vasco Live 20/26 – The Essentials",
+      "artista": "Vasco Rossi",
+      "nota": "nuovo",
+      "copertina": "https://media.fimi.it/folder_6/2097047467db3d7e33a6b9a999d31f18-small.jpg"
+     },
+     {
+      "titolo": "17 Re (Live 1986-2026)",
+      "artista": "Litfiba",
+      "nota": "nuovo",
+      "copertina": "https://media.fimi.it/folder_14/962116ca152b5add8bf83b4d5cbdfb80.jpg"
+     },
+     {
+      "titolo": "Tutto è possibile – Atto II",
+      "artista": "Geolier",
+      "nota": "▼2",
+      "copertina": "https://media.fimi.it/folder_12/155c67895b5a6ea66ce8a99de83ed469-small.jpg"
+     }
+    ]
+   },
+   "classifica_singoli": {
+    "titolo": "I più venduti · 27 novembre–3 dicembre",
+    "fonte": "Fonte: FIMI/NIQ, settimana 49",
+    "righe": [
+     {
+      "titolo": "Victory Lap",
+      "artista": "Sfera Ebbasta, Shiva & Geolier",
+      "nota": "=",
+      "copertina": "https://media.fimi.it/folder_1/17919f592a944ef58e1157e25b6ff032-small.jpg"
+     },
+     {
+      "titolo": "800 CV",
+      "artista": "Sfera Ebbasta",
+      "nota": "=",
+      "copertina": "https://media.fimi.it/folder_1/17919f592a944ef58e1157e25b6ff032-small.jpg"
+     },
+     {
+      "titolo": "Non guardarmi così",
+      "artista": "Sfera Ebbasta",
+      "nota": "▲1",
+      "copertina": "https://media.fimi.it/folder_1/17919f592a944ef58e1157e25b6ff032-small.jpg"
+     },
+     {
+      "titolo": "Purosangue",
+      "artista": "Sfera Ebbasta",
+      "nota": "▼1",
+      "copertina": "https://media.fimi.it/folder_1/17919f592a944ef58e1157e25b6ff032-small.jpg"
+     },
+     {
+      "titolo": "All I Want for Christmas Is You",
+      "artista": "Mariah Carey",
+      "nota": "▲13",
+      "copertina": "https://media.fimi.it/folder_7/ccfcac65b3e5e81849489f0c0213ecc4.jpeg"
+     }
+    ]
+   }
+  }
+ ],
+ "meteo": {
+  "situazione": {
+   "titolo": "Weekend di sole in Valtrompia e a Brescia, più freddo di notte",
+   "testo": [
+    "Oggi su Lumezzane e Brescia cielo sereno o poco nuvoloso, con qualche foschia nelle prime ore in pianura, e niente pioggia. Domani tempo sereno e venti deboli, ma le temperature calano: a Brescia la minima scende a 0°. Domenica poco nuvoloso e asciutto. Nel resto d'Italia oggi più sole al Nord, ancora un po' di instabilità al Centro-Sud ma in miglioramento."
+   ]
+  },
+  "oggi_etichetta": "Oggi · venerdì 11",
+  "oggi": [
+   {
+    "luogo": "Lumezzane",
+    "icona": "sole",
+    "cond": "Sereno o poco nuvoloso, niente pioggia",
+    "temp": "3°–14°"
+   },
+   {
+    "luogo": "Brescia",
+    "icona": "sole",
+    "cond": "Foschie al mattino, poi sole",
+    "temp": "3°–11°"
+   },
+   {
+    "luogo": "Nord",
+    "icona": "sole",
+    "cond": "Più sole, foschie in pianura al mattino",
+    "temp": "—"
+   },
+   {
+    "luogo": "Centro-Sud",
+    "icona": "parz",
+    "cond": "Ancora instabile, in miglioramento",
+    "temp": "—"
+   }
+  ],
+  "domani_etichetta": "Domani · sabato 12",
+  "domani": [
+   {
+    "luogo": "Lumezzane",
+    "icona": "sole",
+    "cond": "Sereno",
+    "temp": "3°–10°"
+   },
+   {
+    "luogo": "Brescia",
+    "icona": "sole",
+    "cond": "Sereno, venti deboli",
+    "temp": "0°–11°"
+   }
+  ],
+  "avvisi": {
+   "domani": [
+    {
+     "icona": "gelo",
+     "testo": "Minime intorno a 0° a Brescia nella notte"
+    }
+   ]
+  },
+  "nota": "La mappa con le previsioni dal vivo per tutta Italia è qui sopra.",
+  "fonti": [
+   {
+    "nome": "3BMeteo Lumezzane",
+    "url": "https://www.3bmeteo.com/meteo/lumezzane"
+   },
+   {
+    "nome": "QuiBrescia",
+    "url": "https://www.quibrescia.it/meteo/2026/12/11/weekend-di-sole-a-brescia-temperature-in-calo-si-arrivera-a-0c/855054/"
+   },
+   {
+    "nome": "3BMeteo Italia",
+    "url": "https://www.3bmeteo.com/meteo/italia"
+   }
+  ]
+ }
+}
