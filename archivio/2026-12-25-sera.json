@@ -1,0 +1,647 @@
+{
+ "data": "2026-12-25",
+ "edizione": "sera",
+ "prima": {
+  "apertura": {
+   "occhiello": "Italia · Sicurezza informatica",
+   "titolo": "Nexi, rubati i dati di alcune carte di pagamento: anche codici di sicurezza",
+   "sommario": "L'attacco risale al 10 dicembre, la società lo ha comunicato oggi. Secondo Nexi le carte coinvolte sono pochissime e i dati da soli non bastano per pagare con l'app.",
+   "testo": [
+    "Nel giorno di Natale [[#Nexi|Una delle principali società europee di pagamenti digitali: gestisce carte, pagamenti nei negozi e online per conto di molte banche italiane.||Non è una banca: lavora dietro le quinte, elaborando i pagamenti con carta per conto delle banche e dei negozi. Per questo un problema nei suoi sistemi può toccare clienti di banche diverse, che magari non sanno nemmeno di avere a che fare con Nexi.]] ha scritto sul suo sito di aver scoperto il 10 dicembre un [[accesso non autorizzato|Qualcuno è entrato in un sistema informatico senza averne il permesso, di solito con un attacco hacker.]] a uno dei suoi sistemi e di aver preso subito misure per contenerlo. Le analisi indicano «con un elevato grado di certezza» che sono stati sottratti alcuni dati di [[transazioni|Le singole operazioni di pagamento, cioè ogni volta che una carta viene usata.]], compresi dati delle carte.",
+    "Quante siano le carte coinvolte non è stato reso pubblico. All'ANSA Nexi ha detto che si tratta di un numero «millesimale», cioè una parte molto piccola del totale: è una stima dell'azienda, non un numero preciso. In un numero limitato di casi sono stati presi anche il [[CVV|Il codice di sicurezza di tre cifre scritto sul retro della carta, chiesto nei pagamenti online.]] e, in casi ancora meno numerosi, i dati di contatto dei clienti.",
+    "Secondo l'azienda, conoscere questi dati non basta per pagare dove è richiesta l'[[autenticazione forte|Il controllo in più che la banca chiede per confermare un pagamento, per esempio con l'app o l'impronta digitale.||Dal 2019 una norma europea obbliga a confermare molti pagamenti online con due prove diverse: qualcosa che sai (un codice), che hai (il telefono) o che sei (impronta o volto). Per questo chi ruba numero della carta e CVV spesso non riesce a usarli. Non tutti i pagamenti però la richiedono, ed è lì che restano i rischi.]], cioè la conferma con notifica sull'app o con il riconoscimento biometrico. Nexi ha aumentato i controlli contro le frodi e ha avvisato le autorità, compreso il [[Garante per la protezione dei dati personali|L'autorità indipendente che controlla come aziende ed enti usano i dati delle persone.]], e i circuiti di pagamento, che possono intervenire con le banche. L'azienda consiglia ai clienti di controllare i movimenti delle carte e di diffidare di telefonate, SMS ed email sospette."
+   ],
+   "fonte": [
+    {
+     "nome": "ANSA",
+     "url": "https://www.ansa.it/sito/notizie/cronaca/2026/12/25/nexi-rilevato-un-accesso-non-autorizzato-a-uno-dei-nostri-sistemi_3db81a23-5e27-455f-a1ac-50130164f292.html"
+    },
+    {
+     "nome": "Il Post",
+     "url": "https://www.ilpost.it/2026/12/25/nexi-attacco-informatico/"
+    }
+   ],
+   "foto": {
+    "url": "https://static-prod.cdnilpost.com/wp-content/uploads/2026/12/25/1798213085-ilpost_20261225163134509_894415fb3beeca9731f4c68055a7d411.jpg"
+   }
+  },
+  "spalle": [
+   {
+    "occhiello": "Mondo · Congo",
+    "titolo": "Alluvioni a Kinshasa: almeno 115 morti e 12 dispersi",
+    "testo": [
+     "Le piogge torrenziali degli ultimi giorni hanno provocato inondazioni e crolli di case a [[Kinshasa|La capitale della Repubblica Democratica del Congo, una delle città più grandi dell'Africa.]], capitale della [[Repubblica Democratica del Congo|Grande Paese dell'Africa centrale, ricco di minerali ma con gran parte della popolazione povera.||Non va confuso con la vicina Repubblica del Congo, più piccola, che ha per capitale Brazzaville. È tra i Paesi più grandi del continente, ricco di minerali come il cobalto usato nelle batterie, ma segnato da guerre e povertà.]]. Il portavoce del governo, [[@Patrick Muyaya|Portavoce del governo della Repubblica Democratica del Congo.]], ha parlato su X di almeno 115 morti e 12 dispersi. Secondo il governatore della provincia di Kinshasa, 34 persone sono morte nella notte tra lunedì e martedì e 81 in quella tra mercoledì e giovedì.",
+     "La zona più colpita è la parte occidentale della città, collinare, dove i fiumi sono usciti dagli argini e alcuni edifici sono crollati. Il governo ha promesso di trasferire le persone colpite e lavori urgenti. Spesso i canali di scolo sono intasati dai rifiuti, e nei quartieri poveri e affollati le case di fortuna e le strade sterrate sono le più esposte. Secondo gli esperti il [[riscaldamento globale|L'aumento della temperatura media della Terra causato soprattutto dalle attività umane.]] renderà questi eventi più frequenti e intensi in Africa."
+    ],
+    "fonte": {
+     "nome": "ANSA",
+     "url": "https://www.ansa.it/sito/notizie/mondo/2026/12/25/almeno-115-morti-e-12-dispersi-dopo-le-inondazioni-a-kinshasa_00222f40-5a5c-402f-aee5-379570429fc6.html"
+    },
+    "foto": {
+     "url": "https://www.ansa.it/webimages/img_1280x720/2023/5/9/61f2486fb460aa3dda5fdb686d7d55e1.jpg",
+     "didascalia": "Foto d'archivio (ANSA/EPA)"
+    }
+   }
+  ],
+  "parola": {
+   "termine": "Autenticazione forte",
+   "testo": "È il controllo in più che la banca chiede per confermare un pagamento: non basta il numero della carta, serve anche una seconda prova, come una notifica da approvare sull'app, un codice o l'impronta digitale. In Europa è obbligatoria per molti pagamenti online dal 2019. È il motivo per cui Nexi dice che i dati rubati da soli non bastano per pagare: chi li ha non ha anche il tuo telefono. Resta però utile controllare i movimenti, perché non tutti i pagamenti la chiedono."
+  },
+  "accadde": {
+   "data": "25 dicembre 1990",
+   "testo": "Al CERN di Ginevra Tim Berners-Lee, con l'aiuto di Robert Cailliau, fa funzionare per la prima volta una comunicazione tra un browser e un server web attraverso Internet. È la nascita pratica del World Wide Web: il sistema di pagine collegate da link che usiamo ancora oggi."
+  }
+ },
+ "sezioni": [
+  {
+   "nome": "Lumezzane e Brescia",
+   "notizie": [
+    {
+     "occhiello": "Lumezzane · Solidarietà",
+     "titolo": "Lumezzane, raccolta fondi per Eleonora, malata di tumore al cervello",
+     "testo": [
+      "Eleonora Grassa, donna di Lumezzane, sta combattendo contro un tumore al cervello, descritto nell'appello come di terzo stadio. La malattia le ha tolto gran parte dell'autonomia e pesa anche sulla vita della sua famiglia. Per far fronte alle spese è partita una raccolta fondi su [[GoFundMe|Un sito dove chiunque può aprire una raccolta di denaro online per una causa o una persona.]]: il primo obiettivo è 8mila euro e hanno già risposto decine di donatori."
+     ],
+     "fonte": {
+      "nome": "BsNews",
+      "url": "https://bsnews.it/2026/12/25/lumezzane-eleonora-lotta-contro-un-tumore-al-cervello-raccolta-fondi-per-aiutare-la-sua-famiglia"
+     },
+     "foto": {
+      "url": "https://bsnews.it/wp-content/uploads/2026/12/eleonora.jpg"
+     }
+    },
+    {
+     "occhiello": "Brescia · Lutto",
+     "titolo": "Morta a 103 anni Lina Tridenti Monchieri, partigiana e maestra anche a Gardone",
+     "testo": [
+      "È morta nella notte di Natale, a 103 anni, Lina Tridenti Monchieri. Nata nel 1923 a Pianezze, nel Vicentino, durante la [[Resistenza|La lotta armata contro i nazisti e i fascisti in Italia tra il 1943 e il 1945.]] era stata [[staffetta partigiana|Chi portava messaggi, armi e informazioni tra i gruppi di partigiani, spesso una donna.]] sui monti Berici, dove la chiamavano «la piccola dei Berici».",
+      "Laureata nel 1969 in filosofia e pedagogia alla Cattolica di Brescia, ha insegnato alle medie di Travagliato, di Gardone Valtrompia e di Urago Mella e alla scuola per audiolesi in città. Nel 2023, per i suoi cento anni, gli ex alunni l'avevano accompagnata in Loggia per una festa del Comune. L'ha ricordata [[@Lucio Pedroni|Presidente del comitato provinciale dell'Anpi di Brescia.]] dell'[[#Anpi|L'Associazione nazionale partigiani d'Italia, che tiene viva la memoria della Resistenza.]]."
+     ],
+     "fonte": {
+      "nome": "QuiBrescia",
+      "url": "https://www.quibrescia.it/cronaca/persone/2026/12/25/morta-a-103-anni-lina-tridenti-monchieri-staffetta-partigiana-e-insegnante/857325/"
+     },
+     "foto": {
+      "url": "https://www.quibrescia.it/photogallery_new/images/2026/12/lina-tridenti-monchieri-639487.660x368.jpg"
+     }
+    },
+    {
+     "occhiello": "Brescia · Aziende",
+     "titolo": "Attacco informatico ad A2A: fuori uso sito, area clienti e app",
+     "testo": [
+      "Dalla sera della Vigilia un tentativo di [[attacco informatico|Un'azione di hacker per entrare nei sistemi di un'azienda, rubare dati o bloccarli.]] ha messo fuori uso il sito, l'area clienti e l'app MyA2A di [[#A2A|La multiutility di Brescia e Milano che fornisce luce, gas, acqua e gestisce i rifiuti.||È nata nel 2008 dall'unione delle aziende pubbliche di Brescia (Asm) e Milano (Aem), e i due Comuni ne sono ancora i principali azionisti. Ha milioni di clienti in tutta Italia: per questo un blocco dei suoi servizi online pesa su bollette, letture e pagamenti di tante famiglie.]], usati per bollette, consumi, pagamenti e autolettura. A2A si è scusata e sta lavorando per mettere in sicurezza e ripristinare i servizi, senza tempi certi. Secondo le informazioni ufficiali finora, non risultano confermati furti di dati personali dei clienti."
+     ],
+     "fonte": {
+      "nome": "QuiBrescia",
+      "url": "https://www.quibrescia.it/cronaca/2026/12/25/attacco-hacker-ad-a2a-inaccessibili-sito-area-clienti-e-app-mya2a/857297/"
+     },
+     "foto": {
+      "url": "https://www.quibrescia.it/photogallery_new/images/2025/12/a2a-nuova-621894.660x368.jpg"
+     }
+    },
+    {
+     "occhiello": "Brescia · Città",
+     "titolo": "Fossa Bagni, auto violata tre volte in sette mesi: Brescia Mobilità non risarcisce",
+     "testo": [
+      "Una cliente del parcheggio Fossa Bagni denuncia che la sua auto è stata forzata tre volte in sette mesi: ogni volta sono stati rotti i finestrini, perché estranei potessero dormire dentro, e l'ultima volta si è ferita a una mano con i vetri. [[#Brescia Mobilità|La società del Comune di Brescia che gestisce parcheggi, metro e trasporti in città.]] ammette che le misure prese non sono bastate, ma ricorda che il parcheggio è incustodito e non vede i presupposti per un [[risarcimento|Il denaro che chi ha causato un danno deve pagare a chi lo ha subito.]]. La donna si riserva di andare per vie legali."
+     ],
+     "fonte": {
+      "nome": "QuiBrescia",
+      "url": "https://www.quibrescia.it/cronaca/2026/12/25/parcheggio-fossa-bagni-la-mia-auto-violata-tre-volte-in-sette-mesi-brescia-mobilita-la-struttura-e-incustodita/857308/"
+     },
+     "foto": {
+      "url": "https://www.quibrescia.it/photogallery_new/images/2026/12/parcheggio-fossa-bagni-brescia-639482.660x368.jpg"
+     }
+    },
+    {
+     "occhiello": "Brescia · Economia",
+     "titolo": "Pranzi delle feste, i bresciani spendono 50 milioni: 82 euro a testa",
+     "testo": [
+      "Secondo [[#Confesercenti|Associazione che rappresenta commercianti, ristoratori e piccole imprese.]] Lombardia Orientale, tra Vigilia e Santo Stefano i bresciani spenderanno oltre 50 milioni di euro per la tavola, in casa e al ristorante: in media 81,9 euro a persona. È una stima basata su dati [[Istat|L'Istituto nazionale di statistica, l'ente pubblico che misura popolazione, prezzi ed economia.]] e su un sondaggio. Brescia è ottava su dodici province lombarde, sotto la media regionale (94,8 euro) e nazionale (105,5); prima è Milano con 110,7 euro."
+     ],
+     "fonte": {
+      "nome": "BsNews",
+      "url": "https://bsnews.it/2026/12/25/natale-i-bresciani-spenderanno-50-milioni-per-la-tavola-82-euro-a-testa"
+     },
+     "foto": {
+      "url": "https://bsnews.it/wp-content/uploads/2026/12/pranzo-natale.jpeg"
+     }
+    },
+    {
+     "occhiello": "Brescia · Vallecamonica",
+     "titolo": "Artogne, esce di strada nella notte di Natale: estratto dall'auto",
+     "testo": [
+      "Verso le 4.30 di oggi un'auto è uscita di strada in via Carducci ad Artogne. I vigili del fuoco hanno estratto il conducente dall'abitacolo; è arrivato anche l'elisoccorso e l'uomo è stato portato in ospedale in [[codice giallo|Livello di gravità medio: il ferito è serio ma non in immediato pericolo di vita.]]. Le cause sono in corso di accertamento."
+     ],
+     "fonte": {
+      "nome": "QuiBrescia",
+      "url": "https://www.quibrescia.it/cronaca/2026/12/25/artogne-esce-di-strada-in-via-carducci-ferito-estratto-dallauto-in-ospedale-in-codice-giallo/857301/"
+     },
+     "foto": {
+      "url": "https://www.quibrescia.it/photogallery_new/images/2026/12/auto-esce-di-strada-la-notte-di-natale-ad-artogne-639481.660x368.jpg"
+     }
+    }
+   ]
+  },
+  {
+   "nome": "Italia",
+   "notizie": [
+    {
+     "occhiello": "Italia · Documenti",
+     "titolo": "La carta d'identità cartacea vale un anno in più, fino a fine 2027",
+     "testo": [
+      "Con il [[decreto Milleproroghe|Il decreto che il governo approva ogni fine anno per rinviare scadenze in arrivo.||Si chiama così perché raccoglie tante proroghe diverse in un unico testo: termini per pagare, obblighi, regole che dovrebbero entrare in vigore. Il governo lo approva come decreto-legge, quindi vale subito, e il Parlamento deve confermarlo entro 60 giorni.]] il governo ha spostato dal 31 gennaio al 31 dicembre 2027 la data in cui la carta d'identità di carta smetterà di valere. È la terza proroga: la scadenza era a giugno, poi ad agosto, poi a gennaio. Dal 3 agosto vale solo in Italia, non più per andare all'estero.",
+      "Si può usare negli uffici pubblici, in ospedale, alle poste, in banca e in assicurazione, ma non per nuovi contratti del telefono o della luce, per aprire un conto, chiedere un finanziamento o creare lo [[SPID|L'identità digitale per accedere ai servizi online della pubblica amministrazione.]] (chi ce l'ha lo tiene). Il passaggio alla [[CIE|La carta d'identità elettronica, in formato tessera con microchip.]] è chiesto dalle regole europee: quella di carta non ha la zona a lettura ottica e il microchip."
+     ],
+     "fonte": {
+      "nome": "Il Post",
+      "url": "https://www.ilpost.it/2026/12/25/carta-didentita-cartacea-2027-proroga-scadenza/"
+     },
+     "foto": {
+      "url": "https://static-prod.cdnilpost.com/wp-content/uploads/2026/12/25/1798198186-ilpost_20261225122812357_1c5e86559d195e98af82474048ff4324.jpg"
+     }
+    },
+    {
+     "occhiello": "Italia · Società",
+     "titolo": "Emilia-Romagna, la prima legge regionale per aiutare chi vuole avere figli",
+     "testo": [
+      "L'Emilia-Romagna ha approvato la prima legge regionale italiana su [[natalità|Il numero di bambini che nascono in un anno rispetto alla popolazione.]] e genitorialità: 38 milioni di euro nuovi tra 2027 e 2029, più 53 già stanziati con fondi nazionali ed europei. Nessun voto contrario: i 36 consiglieri di maggioranza e opposizione ci hanno lavorato un anno e mezzo. In regione le nascite sono calate del 36% tra 2009 e 2025, da 42mila a 27mila.",
+      "Tra le misure: un fondo per le aziende che danno ai padri un mese di [[congedo|Il periodo in cui un lavoratore resta a casa per la nascita di un figlio, mantenendo il posto.]] invece dei dieci giorni obbligatori, posti per i bambini sotto i tre anni nelle scuole dell'infanzia, visite dell'ostetrica a casa dopo il parto e più peso al numero di figli nelle tariffe calcolate con l'[[Isee|L'indicatore che misura la situazione economica di una famiglia per avere sconti e aiuti pubblici.||Si calcola mettendo insieme redditi, risparmi e case della famiglia e dividendo per un numero che cresce con i componenti. Più è basso, più si ha diritto a sconti su asili, mense e servizi. La legge dell'Emilia-Romagna vuole che, a parità di Isee, chi ha più figli paghi meno.]]."
+     ],
+     "fonte": {
+      "nome": "Il Post",
+      "url": "https://www.ilpost.it/2026/12/25/prima-legge-regionale-sostegno-natalita-e-genitorialita/"
+     },
+     "foto": {
+      "url": "https://static-prod.cdnilpost.com/wp-content/uploads/2026/12/25/1798184421-GettyImages-1178558617.jpg"
+     }
+    },
+    {
+     "occhiello": "Italia · Cronaca",
+     "titolo": "Scontro frontale nel Trevigiano, due morti nella notte di Natale",
+     "testo": [
+      "Intorno alle 00.25 due auto si sono scontrate frontalmente a Cappella Maggiore, in provincia di Treviso. Sono intervenuti carabinieri, vigili del fuoco e il [[Suem 118|Il servizio di emergenza sanitaria del Veneto che risponde al 118.]]. Le due persone a bordo di una delle auto, descritte come nordafricane, sono morte: non sono ancora state identificate perché senza documenti, e non avevano le cinture allacciate. I due occupanti dell'altra auto hanno ferite di media entità."
+     ],
+     "fonte": {
+      "nome": "ANSA",
+      "url": "https://www.ansa.it/sito/notizie/cronaca/2026/12/25/scontro-tra-due-automobili-nel-trevigiano-due-morti-e-due-feriti_18ebcef1-b53e-45a4-874a-1a9e334c3d78.html"
+     },
+     "foto": {
+      "url": "https://www.ansa.it/webimages/img_1280x720/2026/12/25/7834f7d3d804a74e2756b78223009402.jpg"
+     }
+    },
+    {
+     "occhiello": "Italia · Cronaca",
+     "titolo": "Como, incendio nel centro storico la sera della Vigilia: 22 sfollati",
+     "testo": [
+      "Verso le 19.30 della Vigilia è scoppiato un incendio in un appartamento di via Collegio dei Dottori, nel centro storico di Como. Il fuoco ha distrutto un alloggio di circa 100 metri quadri e danneggiato il tetto del palazzo: i vigili del fuoco hanno fatto uscire 22 persone, 17 delle quali sistemate dal Comune. Non ci sono feriti; le cause sono da accertare."
+     ],
+     "fonte": {
+      "nome": "ANSA",
+      "url": "https://www.ansa.it/sito/notizie/cronaca/2026/12/25/incendio-nel-centro-storico-di-como-22-persone-sfollate_072eb5a7-022c-4ce9-932f-22232597f7fe.html"
+     },
+     "foto": {
+      "url": "https://www.ansa.it/webimages/img_1280x720/2026/12/25/a0e85f857a3274a30fa2da4a6b08d471.jpg"
+     }
+    },
+    {
+     "occhiello": "Italia · Cronaca",
+     "titolo": "Napoli, ancora spari: una decina di colpi a Posillipo",
+     "testo": [
+      "Nella notte sconosciuti hanno sparato circa una decina di colpi in via Tito Lucrezio Caro, a [[Posillipo|Quartiere residenziale ed elegante di Napoli, affacciato sul mare.]], vicino a un locale notturno. Non ci sono feriti, ma due auto parcheggiate sono state danneggiate; indagano i carabinieri. Arriva dopo la [[stesa|A Napoli, raffica di colpi sparati in strada dalla camorra per intimidire e mostrare il controllo di una zona.||Di solito un gruppo passa in moto o in auto e spara in aria o contro muri e saracinesche, senza un bersaglio preciso. È un modo per dire ai clan rivali e agli abitanti chi comanda in quella zona. Anche se spesso non ci sono feriti, a volte i colpi colpiscono passanti.]] della Vigilia nei [[Quartieri Spagnoli|Zona popolare del centro di Napoli, fatta di vicoli stretti.]]."
+     ],
+     "fonte": {
+      "nome": "ANSA",
+      "url": "https://www.ansa.it/sito/notizie/cronaca/2026/12/25/si-spara-ancora-a-napoli-nella-notte-colpi-darma-da-fuoco-anche-a-posillipo_ee03ccd3-1c81-40eb-a90e-fddfe94452f8.html"
+     },
+     "foto": {
+      "url": "https://www.ansa.it/webimages/img_1280x720/2026/12/25/00cb7cdcdbc4d996dc7645272ed718ad.jpg"
+     }
+    },
+    {
+     "occhiello": "Italia · Cronaca · Aggiornamento",
+     "titolo": "Duplice femminicidio, il 30 dicembre l'autopsia su Fatima Lmouden",
+     "testo": [
+      "Ieri sera si era rimasti al racconto del marito, Mohamed El Haouzi, accusato di aver ucciso la moglie nello Spezzino e poi la figlia Fatiha in Abruzzo. L'[[autopsia|L'esame medico sul corpo di una persona morta per capire come e perché è morta.]] su Fatima Lmouden, 40 anni, si farà il 30 dicembre: dalla prima ricognizione sarebbe stata colpita più volte ad addome e torace. Secondo il racconto dell'uomo, è stata uccisa dove è stato trovato il corpo, in un pozzo vicino al torrente Gravegnola, a Rocchetta di Vara. Il 19 dicembre gli era stata notificata la [[richiesta di rinvio a giudizio|La domanda del pm al giudice di mandare una persona a processo.]] per maltrattamenti: per l'ANSA è probabile che sia stato questo a scatenare la sua furia."
+     ],
+     "fonte": {
+      "nome": "ANSA",
+      "url": "https://www.ansa.it/sito/notizie/cronaca/2026/12/25/duplice-femminicidio-il-30-autopsia-su-fatima-lmouden_8e45bd8d-3786-4c0d-b3a9-2bd6005fc74e.html"
+     },
+     "foto": {
+      "url": "https://www.ansa.it/webimages/img_1280x720/2026/12/24/c3c9df20e29b72ea9dd5917e8903d10c.jpg"
+     }
+    }
+   ]
+  },
+  {
+   "nome": "Dal mondo",
+   "notizie": [
+    {
+     "occhiello": "Mondo · Vaticano",
+     "titolo": "Urbi et Orbi, il papa pensa ai bambini di Ucraina, Gaza e Sudan",
+     "testo": [
+      "A mezzogiorno, dalla Loggia centrale della basilica di San Pietro, [[@papa Leone XIV|Robert Francis Prevost, primo papa nato negli Stati Uniti, eletto nel maggio 2025.||È il primo papa agostiniano, cioè dell'ordine religioso fondato sulla regola di sant'Agostino, e prima era stato missionario e vescovo in Perù.]] ha pronunciato il messaggio e la benedizione [[Urbi et Orbi|In latino «alla città e al mondo»: la benedizione solenne che il papa dà a Natale e a Pasqua.||Il papa la pronuncia dalla Loggia centrale della basilica di San Pietro, affacciata sulla piazza. Prima della benedizione legge un messaggio in cui di solito passa in rassegna le guerre e le crisi del mondo: per questo i giornali lo leggono anche come un discorso politico.]]. Ha denunciato troppi conflitti e gravi violazioni del [[diritto umanitario|Le regole internazionali che proteggono civili, feriti e prigionieri durante le guerre.]] e ha ricordato i bambini dell'Ucraina, dove i civili muoiono sempre più spesso, quelli di Gaza, dove mancano aiuti e sono arrivate le piogge, e quelli del Sudan, in guerra da anni con milioni di persone senza cibo e medicine.",
+      "Ha parlato anche di orfani, senzatetto, bambini a cui è negato il diritto di nascere e violenza giovanile nelle città, citando [[@sant'Agostino|Vescovo e filosofo cristiano vissuto tra il IV e il V secolo, uno dei pensatori più importanti della Chiesa.]]: «Ridestati, uomo». Alla fine ha fatto gli auguri di Natale in dieci lingue, tra cui arabo, cinese e latino."
+     ],
+     "fonte": {
+      "nome": "ANSA",
+      "url": "https://www.ansa.it/vaticano/notizie/2026/12/25/il-papa-guerre-ingiustizie-e-tecnologie-disprezzano-il-volto-umano-_58e2e95f-65c4-4d2a-962b-619938cca9a3.html"
+     },
+     "foto": {
+      "url": "https://www.ansa.it/webimages/img_1280x720/2026/12/25/4e288154c112a157dce8dfbbfbe58edb.jpg"
+     }
+    },
+    {
+     "occhiello": "Mondo · Finlandia",
+     "titolo": "Finlandia, l'oggetto abbattuto era probabilmente un missile russo",
+     "testo": [
+      "Il presidente finlandese [[@Alexander Stubb|Presidente della Finlandia dal 2024, in passato primo ministro.]] ha detto che l'oggetto volante abbattuto mercoledì nel centro del Paese era probabilmente un [[missile da crociera|Missile che vola basso e guidato fino al bersaglio, come un piccolo aereo senza pilota.||A differenza dei missili balistici, che salgono molto in alto e ricadono, quelli da crociera volano bassi seguendo il terreno, per sfuggire ai radar. La Russia li usa spesso contro le città ucraine. Se un missile così esce dalla rotta e finisce in un Paese della Nato, il caso diventa delicato anche per l'alleanza.]] russo: sarebbe il primo abbattuto fuori dall'Ucraina dall'inizio della guerra. Stubb ha parlato di episodio «molto grave ed eccezionale», ma ha detto che non c'è motivo di pensare che fosse diretto contro la Finlandia e che il Paese non è sotto minaccia militare diretta; non ci sono stati feriti.",
+      "È in contatto con la [[#Nato|L'alleanza militare tra Stati Uniti, Canada e molti Paesi europei, Finlandia compresa dal 2023.]] e con le autorità di frontiera russe. I vertici dell'Ue, [[@António Costa|Presidente del Consiglio europeo, l'organo che riunisce i capi di governo dell'Ue.]] e [[@Ursula von der Leyen|Presidente della Commissione europea, il «governo» dell'Unione, dal 2019.]], hanno espresso solidarietà a Helsinki: von der Leyen ha definito l'accaduto «del tutto inaccettabile» e ha promesso di proteggere «ogni angolo» dell'Unione."
+     ],
+     "fonte": [
+      {
+       "nome": "Il Post",
+       "url": "https://www.ilpost.it/2026/12/25/finlandia-oggetto-abbattuto-missile-crociera-russo/"
+      },
+      {
+       "nome": "ANSA",
+       "url": "https://www.ansa.it/sito/notizie/mondo/europa/2026/12/25/costa-e-von-der-leyen-solidarieta-a-helsinki-proteggeremo-ogni-angolo-dellunione_0b1ab8cc-259a-4de7-991d-3729f0eaa3fd.html"
+      }
+     ],
+     "foto": {
+      "url": "https://static-prod.cdnilpost.com/wp-content/uploads/2026/12/25/1798200372-AP26323487137385.jpg"
+     }
+    },
+    {
+     "occhiello": "Mondo · Ucraina · Aggiornamento",
+     "titolo": "Tregua di Natale alle ultime ore, Mosca ora parla di 3.556 violazioni",
+     "testo": [
+      "Stamattina si era rimasti alla tregua che reggeva nonostante le accuse reciproche. Il primo dei tre [[cessate il fuoco|L'accordo tra le parti in guerra di smettere di sparare per un certo periodo.]] di 48 ore finisce stasera, a mezzanotte e un minuto di Mosca. Il ministero della Difesa russo ha alzato il conto delle violazioni ucraine a 3.556, dopo averne denunciate 346; l'esercito ucraino parla di decine di soldati russi uccisi in oltre 100 violazioni. Sono cifre delle due parti, non verificate.",
+      "[[@Volodymyr Zelensky|Presidente dell'Ucraina dal 2019, guida il Paese dall'invasione russa del 2022.]] ha scritto che il fronte è calmo nella maggior parte dei settori, ma ci sono stati attacchi con [[droni FPV|Piccoli droni a quattro eliche guidati in diretta con una telecamera, usati come armi.]] e artiglieria, senza missili né bombe aeree. Secondo [[#Reuters|Una delle più grandi agenzie di stampa del mondo, con sede a Londra.]], soldati ucraini nella regione di Zaporizhzhia raccontano che la pausa ha reso la vita più facile. Zelensky ha chiesto di allungarla, ma [[@Vladimir Putin|Presidente della Russia, al potere dal 2000; nel 2022 ha ordinato l'invasione dell'Ucraina.]] ha detto che non sono arrivate nuove proposte."
+     ],
+     "fonte": [
+      {
+       "nome": "Il Post",
+       "url": "https://www.ilpost.it/2026/12/25/tregua-natale-russia-ucraina-regge/"
+      },
+      {
+       "nome": "ANSA",
+       "url": "https://www.ansa.it/sito/notizie/mondo/2026/12/25/trump-ho-sentito-putin-e-zelensky-speriamo-che-laccordo-regga_12ec7d40-7b00-41e9-8cfd-852f03b403bf.html"
+      }
+     ],
+     "foto": {
+      "url": "https://static-prod.cdnilpost.com/wp-content/uploads/2026/12/25/1798183319-AP26358614252467.jpg"
+     }
+    },
+    {
+     "occhiello": "Mondo · Russia",
+     "titolo": "Putin firma la leva 2027: 286mila russi sotto le armi",
+     "testo": [
+      "Il presidente russo [[@Vladimir Putin|Presidente della Russia, al potere dal 2000; nel 2022 ha ordinato l'invasione dell'Ucraina.]] ha firmato il decreto per la [[coscrizione|La chiamata obbligatoria al servizio militare, cioè la leva.||In Russia il servizio militare è obbligatorio per gli uomini giovani, e ogni anno il presidente firma il decreto che stabilisce quanti chiamarne. È diverso dai soldati a contratto, cioè professionisti pagati, e dalla mobilitazione, cioè il richiamo dei riservisti in caso di guerra.]] di 286.000 cittadini nel 2027, scrive l'agenzia russa [[#Ria Novosti|Agenzia di stampa statale russa.]]. Riguarda gli uomini tra i 18 e i 30 anni che non sono nella riserva; vale dal 1° gennaio al 31 dicembre 2027. Chi ha finito il servizio sarà congedato."
+     ],
+     "fonte": {
+      "nome": "ANSA",
+      "url": "https://www.ansa.it/sito/notizie/mondo/europa/2026/12/25/putin-firma-un-decreto-sulla-coscrizione-militare-nel-2027_422ac798-2f31-4820-9b6a-96a376d5f5c2.html"
+     },
+     "foto": {
+      "url": "https://www.ansa.it/webimages/img_1280x720/2026/12/24/1a4da5f4c8b94a36e07f17864a66ef08.jpg"
+     }
+    },
+    {
+     "occhiello": "Mondo · Corea del Nord",
+     "titolo": "La Corea del Nord ha quasi smesso di mandare armi alla Russia via mare",
+     "testo": [
+      "Secondo l'[[#Open Source Centre|Centro di ricerca di Londra che studia immagini satellitari e dati pubblici.]], nel 2026 le navi con armi dalla Corea del Nord alla Russia sono state solo 5, contro 54 nel 2024 e 29 nel 2025. In cambio di munizioni Pyongyang riceveva petrolio, difese antiaeree e aiuto per i missili. Le cause non sono certe: i servizi ucraini dicono che la Corea del Nord avrebbe sospeso alcune forniture, mentre l'analista [[@Lami Kim|Analista dell'Iiss, istituto di studi strategici di Londra.]] pensa che i droni abbiano ridotto il bisogno russo di artiglieria. Le armi potrebbero viaggiare anche in treno, che non viene contato."
+     ],
+     "fonte": {
+      "nome": "Il Post",
+      "url": "https://www.ilpost.it/2026/12/25/spedizioni-armi-nordcoreane-russia-guerra-ucraina/"
+     },
+     "foto": {
+      "url": "https://static-prod.cdnilpost.com/wp-content/uploads/2026/12/25/1798196911-AP24170716535916.jpg"
+     }
+    },
+    {
+     "occhiello": "Mondo · Regno Unito",
+     "titolo": "Il messaggio di re Carlo: la tecnologia non sostituisce la compassione",
+     "testo": [
+      "Nel tradizionale messaggio di Natale, registrato a Highgrove House, [[@re Carlo III|Re del Regno Unito dal 2022, dopo la morte della madre Elisabetta II.]] ha detto che le nuove tecnologie cambiano il mondo sempre più in fretta, ma non possono sostituire la compassione e l'altruismo insegnati dalle grandi religioni. Non ha nominato l'intelligenza artificiale né la sua malattia, un tumore annunciato nel 2024. Alla messa di Sandringham c'erano il figlio [[@William|Principe di Galles, figlio maggiore di Carlo ed erede al trono.]] e la sua famiglia; la regina Camilla era a casa con l'influenza."
+     ],
+     "fonte": {
+      "nome": "ANSA",
+      "url": "https://www.ansa.it/sito/notizie/mondo/2026/12/25/re-carlo-iii-le-nuove-tecnologie-non-devono-eclissare-la-nostra-umanita_5e22eaaa-9622-4f23-95b3-ebe80f1560ed.html"
+     },
+     "foto": {
+      "url": "https://www.ansa.it/webimages/img_1280x720/2026/4/28/af795a37f9bb9867445abe0e85ed69e0.jpg"
+     }
+    }
+   ]
+  },
+  {
+   "nome": "Tecnologia",
+   "notizie": [
+    {
+     "occhiello": "Tecnologia · Spazio",
+     "titolo": "Stazione Spaziale, fallita la riparazione della Vigilia",
+     "testo": [
+      "Giovedì è fallito l'intervento urgente per riparare uno dei due circuiti di raffreddamento della [[ISS|La Stazione Spaziale Internazionale, il laboratorio in orbita attorno alla Terra dove vivono gli astronauti.]], fuori uso da lunedì per una pompa esterna guasta. Durante una [[passeggiata spaziale|Un'uscita degli astronauti fuori dalla stazione, nello spazio, con la tuta.]] di 6 ore e 20 minuti, l'americano [[@Anil Menon|Astronauta della Nasa, statunitense.]] e il canadese [[@Joshua Kutryk|Astronauta dell'agenzia spaziale canadese.]] dovevano staccare quattro tubi dalla pompa, ma il connettore del terzo si è bloccato. L'equipaggio è al sicuro grazie al secondo circuito; il nuovo tentativo non sarà prima di domenica."
+     ],
+     "fonte": {
+      "nome": "Il Post",
+      "url": "https://www.ilpost.it/2026/12/25/riparazione-iss-passeggiata-spaziale-vigilia-di-natale/"
+     },
+     "foto": {
+      "url": "https://static-prod.cdnilpost.com/wp-content/uploads/2026/12/25/1798179826-Screenshot-2026-12-25-alle-07.20.54.png"
+     }
+    },
+    {
+     "occhiello": "Tecnologia · Smartphone",
+     "titolo": "Samsung taglia gli schermi cinesi per i Galaxy A: problemi di qualità",
+     "testo": [
+      "Secondo un report di settore, nel 2027 la cinese [[#TCL CSOT|Grande produttore cinese di schermi per telefoni e televisori.]] fornirà a Samsung solo 2-3 milioni di pannelli [[OLED|Tipo di schermo in cui ogni punto si illumina da solo: neri profondi e colori vivi.||Negli schermi LCD c'è una luce dietro che illumina tutto; negli OLED ogni pixel fa luce da sé e si spegne del tutto per il nero. Sono più belli e sottili ma più difficili da produrre bene in grandi quantità, ed è proprio questo il problema citato per i pannelli cinesi.]] per i Galaxy A57 e A58, contro i circa 15 milioni ordinati a marzo. Il motivo sarebbero problemi di resa e qualità nella produzione in grande quantità. Gli schermi cinesi costavano oltre il 20% in meno di quelli di Samsung Display. Sono indiscrezioni, non dati ufficiali."
+     ],
+     "fonte": {
+      "nome": "HWupgrade",
+      "url": "https://www.hwupgrade.it/news/telefonia/samsung-taglia-gli-ordini-dei-display-oled-cinesi-per-i-galaxy-a-resa-e-qualita-non-soddisfano_164032.html"
+     },
+     "foto": {
+      "url": "https://www.hwupgrade.it/i/n/galaxya57_rev_10_720.jpg"
+     }
+    },
+    {
+     "occhiello": "Tecnologia · Computer",
+     "titolo": "Il primo MacBook Pro con schermo touch vende meno del previsto",
+     "testo": [
+      "Secondo il sito coreano ZDNet Korea, i primi MacBook Pro con schermo OLED touch, in vendita dal 6 novembre, stanno andando sotto le attese. Lo schermo costa 400 euro in più rispetto alla versione base con [[mini-LED|Schermo LCD illuminato da migliaia di piccolissimi LED, più economico dell'OLED.]]; in cambio il portatile è più sottile e ha la Dynamic Island al posto del [[notch|La tacca nera in alto sullo schermo che contiene la fotocamera.]]. Il giornalista [[@Mark Gurman|Giornalista di Bloomberg esperto di Apple, noto per le sue indiscrezioni.]] sostiene che il touch potrebbe diventare standard sui modelli di fascia alta dall'autunno 2027."
+     ],
+     "fonte": {
+      "nome": "HWupgrade",
+      "url": "https://www.hwupgrade.it/news/apple/il-primo-macbook-pro-con-schermo-oled-touch-vende-poco-costa-troppo_164017.html"
+     },
+     "foto": {
+      "url": "https://www.hwupgrade.it/i/n/apple-macbook-pro-proled-1_1_720.jpg"
+     }
+    },
+    {
+     "occhiello": "Tecnologia · Indiscrezioni",
+     "titolo": "Oppo porterebbe in Europa il pieghevole Find N7 a inizio 2027",
+     "testo": [
+      "Secondo il [[leaker|Chi diffonde in anticipo informazioni riservate su prodotti non ancora annunciati.]] cinese Digital Chat Station, Oppo potrebbe presentare il pieghevole Find N7 tra febbraio e marzo 2027, e questa volta anche in Europa. Avrebbe un formato «passaporto», più largo e corto, con schermo esterno da 5,5 pollici e interno da 7,6. Nello stesso periodo arriverebbe un telefono compatto da 6,35 pollici. Oppo non ha confermato nulla."
+     ],
+     "fonte": {
+      "nome": "HWupgrade",
+      "url": "https://www.hwupgrade.it/news/telefonia/il-prossimo-pieghevole-di-oppo-arrivera-anche-in-europa-nel-2027-formato-passport-in-stile-iphone-duo_164021.html"
+     },
+     "foto": {
+      "url": "https://www.hwupgrade.it/i/n/OPPO%20Find%20N6_720.jpg"
+     }
+    }
+   ]
+  },
+  {
+   "nome": "Musica",
+   "notizie": [
+    {
+     "occhiello": "Musica · Rap italiano · Live",
+     "titolo": "Nesli torna con «Dicembre» e annuncia due concerti nei club",
+     "testo": [
+      "[[@Nesli|Francesco Tarducci, rapper e cantautore nato a Senigallia nel 1980.]] ha presentato il nuovo singolo «Dicembre», un brano malinconico sull'assenza di una persona importante, che richiama le atmosfere del suo disco «Ego» del 2003. Ha anche annunciato un [[club tour|Una serie di concerti in locali piccoli, invece che nei palazzetti.]] nel 2027: il 24 marzo al Largo Venue di Roma e il 25 marzo alla Santeria Toscana 31 di Milano, alle 21."
+     ],
+     "fonte": [
+      {
+       "nome": "Hano",
+       "url": "https://www.hano.it/nesli-presenta-il-nuovo-singolo-dicembre-e-annuncia-il-tour-per-il-2027/"
+      },
+      {
+       "nome": "Mentelocale",
+       "url": "https://www.mentelocale.it/milano/148659-nesli-club-tour.htm"
+      }
+     ],
+     "foto": {
+      "url": "https://www.hano.it/wp-content/uploads/2026/12/IMG_6366.jpg"
+     }
+    },
+    {
+     "occhiello": "Musica · Rap italiano",
+     "titolo": "UanmNess torna dopo quattro anni con «La Swan»",
+     "testo": [
+      "[[@UanmNess|Fausto Marino, rapper e produttore di Sala Consilina, nel Salernitano, classe 1990.]] è tornato con il singolo «La Swan», uscito per l'etichetta Old Harlem a quattro anni dall'EP «Gettoni». Ha curato da solo produzione, [[mix|La fase in cui si regolano e si uniscono le varie tracce di una canzone.]] e [[master|L'ultima rifinitura del suono prima che il brano esca.]]. È un pezzo [[lo-fi|Stile con un suono volutamente morbido e «sporco», da ascolto rilassato.]] che usa l'immagine della bomba atomica per parlare dell'instabilità dei rapporti."
+     ],
+     "fonte": {
+      "nome": "La Casa del Rap",
+      "url": "https://www.lacasadelrap.com/2026/12/22/uanmness-torna-dopo-quattro-anni-con-il-singolo-la-swan/"
+     },
+     "foto": {
+      "url": "https://www.lacasadelrap.com/wp-content/uploads/lcdr-social/129350-cf6fd4a538.jpg"
+     }
+    }
+   ],
+   "uscite_titolo": "Rap italiano · venerdì 18 dicembre",
+   "uscite": [
+    {
+     "tipo": "Album live",
+     "artista": "Salmo",
+     "titolo": "Lebonski Park Live26",
+     "foto_riserva": "https://www.newsic.it/wp-content/uploads/2026/12/Salmo-2026-pp-12-1.webp"
+    },
+    {
+     "tipo": "Singolo",
+     "artista": "VillaBanks",
+     "titolo": "A Controcuore",
+     "foto_riserva": "https://www.rapologia.it/wp-content/uploads/2024/05/Villabanks-e1716502169462.jpeg"
+    },
+    {
+     "tipo": "Singolo",
+     "artista": "G.Mineiro",
+     "titolo": "L'amante & il bpolare",
+     "copertina": "https://www.lacasadelrap.com/wp-content/uploads/2026/12/lamante-il-bpolare-g-mineiro-e-il-nuovo-singolo-uscito-venerdi-18-dicembre-2026-copertina.jpg"
+    },
+    {
+     "tipo": "Singolo",
+     "artista": "Kres",
+     "titolo": "392",
+     "copertina": "https://www.lacasadelrap.com/wp-content/uploads/2026/12/392-kres-e-il-nuovo-singolo-fuori-da-venerdi-18-dicembre-2026-copertina.jpg"
+    }
+   ],
+   "classifica": {
+    "titolo": "I più venduti · 11–17 dicembre",
+    "fonte": "Fonte: FIMI/NIQ, settimana 51",
+    "righe": [
+     {
+      "titolo": "felice sì, ma tutto sbagliato",
+      "artista": "Marco Mengoni",
+      "nota": "nuovo",
+      "copertina": "https://media.fimi.it/folder_2/798f6bde30d1b3e8042aa8b31f6acca9.jpg"
+     },
+     {
+      "titolo": "Silk Road",
+      "artista": "Night Skinny",
+      "nota": "nuovo",
+      "copertina": "https://media.fimi.it/folder_1/13bcdcda6d106cc28825e58c28ccc332-small.jpg"
+     },
+     {
+      "titolo": "Purosangue",
+      "artista": "Sfera Ebbasta",
+      "nota": "▼1",
+      "copertina": "https://media.fimi.it/folder_1/17919f592a944ef58e1157e25b6ff032-small.jpg"
+     },
+     {
+      "titolo": "Replay",
+      "artista": "Pinguini Tattici Nucleari",
+      "nota": "▼3",
+      "copertina": "https://media.fimi.it/folder_6/bfa0ac08cc59da32f5394b2fc7d60b57-small.jpg"
+     },
+     {
+      "titolo": "Tutto è possibile - Atto II",
+      "artista": "Geolier",
+      "nota": "▼2",
+      "copertina": "https://media.fimi.it/folder_12/155c67895b5a6ea66ce8a99de83ed469-small.jpg"
+     }
+    ]
+   },
+   "classifica_singoli": {
+    "titolo": "Singoli più ascoltati · 11–17 dicembre",
+    "fonte": "Fonte: FIMI/NIQ, settimana 51",
+    "righe": [
+     {
+      "titolo": "Acqua Santa",
+      "artista": "Shiva",
+      "nota": "=",
+      "copertina": "https://media.fimi.it/folder_7/7ea6146b11abc42d49f18e99aa525ef3-small.png"
+     },
+     {
+      "titolo": "Victory Lap",
+      "artista": "Sfera Ebbasta, Shiva & Geolier",
+      "nota": "▲1",
+      "copertina": "https://media.fimi.it/folder_1/17919f592a944ef58e1157e25b6ff032-small.jpg"
+     },
+     {
+      "titolo": "All I Want for Christmas Is You",
+      "artista": "Mariah Carey",
+      "nota": "▼1",
+      "copertina": "https://media.fimi.it/folder_7/ccfcac65b3e5e81849489f0c0213ecc4.jpeg"
+     },
+     {
+      "titolo": "Last Christmas",
+      "artista": "Wham!",
+      "nota": "=",
+      "copertina": "https://media.fimi.it/folder_10/c9cf84cfeb2f2553605a03a3e43ef9b7.jpg"
+     },
+     {
+      "titolo": "Jingle Bell Rock",
+      "artista": "Bobby Helms",
+      "nota": "=",
+      "copertina": "https://media.fimi.it/folder_2/abe7d48b5f7ad48aad2d46f09fadc4fa.jpg"
+     }
+    ]
+   }
+  }
+ ],
+ "meteo": {
+  "situazione": {
+   "titolo": "Santo Stefano col sole al Nord, nebbie in pianura. Domenica arriva un fronte",
+   "testo": [
+    "L'[[anticiclone|Una zona di alta pressione che porta tempo stabile e sereno.]] tiene il tempo stabile anche domani, Santo Stefano. Al Sud gli ultimi piovaschi su Puglia, Basilicata, Calabria ionica e Sicilia orientale finiscono entro il mattino, poi sole soprattutto al Nord e sul versante tirrenico. In Pianura Padana tornano nebbie e foschie nelle ore più fredde. Al Centro-Sud soffiano venti tesi da nord-est e le temperature calano di qualche grado, mentre sulle Alpi fa insolitamente caldo, fino a 14-16 gradi a 1.500 metri.",
+    "Domenica un [[fronte freddo|Il bordo di una massa d'aria fredda che avanza e porta nuvole, piogge e calo delle temperature.]] dal Nord Atlantico porterà nubi e brevi nevicate sulle Alpi, qualche pioggia tra Liguria e Toscana e un vortice vicino alla Sardegna con [[maestrale|Vento freddo e forte che soffia da nord-ovest, tipico della Sardegna.]] fino a 100 km/h. A Lumezzane domani tra 3 e 10 gradi, cielo poco nuvoloso o sereno."
+   ]
+  },
+  "oggi_etichetta": "Oggi · venerdì 25, Natale",
+  "oggi": [
+   {
+    "luogo": "Lumezzane",
+    "icona": "parz",
+    "cond": "Nubi sparse, niente pioggia",
+    "temp": "5°–12°"
+   },
+   {
+    "luogo": "Brescia",
+    "icona": "parz",
+    "cond": "Poco nuvoloso",
+    "temp": "3°–11°"
+   },
+   {
+    "luogo": "Nord",
+    "icona": "parz",
+    "cond": "Irregolarmente nuvoloso, nebbie in pianura, neve in Alto Adige",
+    "temp": "massime 10°–16°"
+   },
+   {
+    "luogo": "Centro",
+    "icona": "nuvole",
+    "cond": "Nuvoloso su Abruzzo, Molise e Lazio, piovaschi sull'Adriatico",
+    "temp": "massime 9°–14°"
+   },
+   {
+    "luogo": "Sud e Isole",
+    "icona": "pioggia",
+    "cond": "Piogge nel pomeriggio, neve sopra 1.100 m",
+    "temp": "massime 7° (Potenza)–16° (Palermo)"
+   }
+  ],
+  "domani_etichetta": "Domani · sabato 26, Santo Stefano",
+  "domani": [
+   {
+    "luogo": "Lumezzane",
+    "icona": "sole",
+    "cond": "Sereno o poco nuvoloso",
+    "temp": "3°–10°"
+   },
+   {
+    "luogo": "Brescia",
+    "icona": "sole",
+    "cond": "Sereno, foschie e nebbie al mattino",
+    "temp": "4°–12°"
+   },
+   {
+    "luogo": "Nord",
+    "icona": "nebbia",
+    "cond": "Soleggiato, nebbie nelle ore fredde in Val Padana",
+    "temp": "molto mite sulle Alpi"
+   },
+   {
+    "luogo": "Centro",
+    "icona": "sole",
+    "cond": "Sole sul Tirreno, vento da nord-est sull'Adriatico",
+    "temp": "in calo di qualche grado"
+   },
+   {
+    "luogo": "Sud e Isole",
+    "icona": "parz",
+    "cond": "Ultimi piovaschi al mattino, poi più sole e vento",
+    "temp": "in calo di qualche grado"
+   }
+  ],
+  "avvisi": {
+   "domani": [
+    {
+     "icona": "nebbia",
+     "testo": "Nebbie e foschie nelle ore più fredde in Val Padana"
+    },
+    {
+     "icona": "vento",
+     "testo": "Venti forti al Centro-Sud, raffiche fino a 60-70 km/h nell'entroterra pugliese e sull'Appennino meridionale"
+    }
+   ]
+  },
+  "nota": "Righe di oggi dall'edizione del mattino. Domani: Lumezzane da iLMeteo (aggiornato oggi alle 18), Brescia da 3BMeteo (previsione di ieri). Domenica maestrale fino a 100 km/h in Sardegna, mareggiate sulle coste occidentali.",
+  "fonti": [
+   {
+    "nome": "3BMeteo, Santo Stefano e domenica",
+    "url": "https://www.3bmeteo.com/giornale-meteo/santo-stefano-domenica-avvio-anticiclone-poi-nuovo-fronte-arrivo-conseguenze-1000149218"
+   },
+   {
+    "nome": "3BMeteo, venti forti",
+    "url": "https://www.3bmeteo.com/giornale-meteo/venti-forti-domenica-lunedi-vortice-sardegna-maestrale-intenso-raffiche-fino-100km-h-1000149822"
+   },
+   {
+    "nome": "iLMeteo Lumezzane domani",
+    "url": "https://www.ilmeteo.it/meteo/lumezzane/domani"
+   },
+   {
+    "nome": "3BMeteo Brescia",
+    "url": "https://www.3bmeteo.com/meteo/brescia"
+   }
+  ]
+ }
+}
