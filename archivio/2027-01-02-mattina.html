@@ -1,0 +1,983 @@
+<!doctype html>
+<html lang="it">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+<title><span class="gc">I</span>l <span class="gc">C</span>orriere dello <span class="gc">S</span>teruz</title>
+<meta name="robots" content="noindex, nofollow, noimageindex">
+<meta name="apple-mobile-web-app-capable" content="yes">
+<meta name="apple-mobile-web-app-title" content="Corriere Steruz">
+<meta name="theme-color" content="#cfc6b2">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=UnifrakturMaguntia&family=Manufacturing+Consent&family=Playfair+Display:ital,wght@0,700;0,900;1,700&family=Libre+Franklin:wght@500;700;800&family=Source+Serif+4:opsz,wght@8..60,400;8..60,600&display=swap">
+<link rel="apple-touch-icon" href="../icona.png">
+<link rel="manifest" href="../manifest.webmanifest">
+<style>/* Stile misto: il foglio di carta di oggi sulla scrivania, linguette delle sezioni come segnalibri, notizie in schede di carta più chiara con il colore della sezione */
+:root{
+  --desk:#cfc6b2; --paper:#ede6d7; --card:#f6f1e5; --ink:#1c1a16; --muted:#5a5446; --soft:#b9b09c; --rule:#1c1a16;
+  --red:#8e1f17; --term:#1d3f73; --term-bg:#d9d3c2;
+  --loc:#3d6b46; --ita:#8e1f17; --mon:#1d3f73; --tec:#5b3d7a; --mus:#a3521c; --met:#2d6a73;
+  --gothic:"UnifrakturMaguntia","Old English Text MT",Georgia,serif;
+  --head:"Playfair Display",Georgia,"Times New Roman",serif;
+  --body:"Source Serif 4",Georgia,"Times New Roman",serif;
+  --label:"Libre Franklin","Helvetica Neue",Arial,sans-serif;
+  --tab:#e2dac8; --edge:#a89e88; --cardline:#d3cab6; --shadow:rgba(40,30,10,.3); --shadow2:rgba(40,30,10,.09);
+  --dot:rgba(60,50,30,.18); --ph1:#d6ccb6; --ph2:#bdb197; --crumple:multiply;
+  color-scheme:light;
+}
+@media (prefers-color-scheme:dark){:root:not([data-theme="light"]){
+  --desk:#141210; --paper:#211d18; --card:#2a261f; --ink:#ece4d3; --muted:#aaa08c; --soft:#4d463a; --rule:#d9cfbc;
+  --red:#e27a68; --term:#9dc1ff; --term-bg:#3b3a46;
+  --loc:#82c28d; --ita:#e27a68; --mon:#8fb6f0; --tec:#bb9de2; --mus:#e9a46e; --met:#6fc5ce;
+  --tab:#262219; --edge:#3e382d; --cardline:#3a342a; --shadow:rgba(0,0,0,.55); --shadow2:rgba(0,0,0,.3);
+  --dot:rgba(255,240,210,.08); --ph1:#3a342a; --ph2:#2c2821; --crumple:multiply; color-scheme:dark}}
+:root[data-theme="dark"]{
+  --desk:#141210; --paper:#211d18; --card:#2a261f; --ink:#ece4d3; --muted:#aaa08c; --soft:#4d463a; --rule:#d9cfbc;
+  --red:#e27a68; --term:#9dc1ff; --term-bg:#3b3a46;
+  --loc:#82c28d; --ita:#e27a68; --mon:#8fb6f0; --tec:#bb9de2; --mus:#e9a46e; --met:#6fc5ce;
+  --tab:#262219; --edge:#3e382d; --cardline:#3a342a; --shadow:rgba(0,0,0,.55); --shadow2:rgba(0,0,0,.3);
+  --dot:rgba(255,240,210,.08); --ph1:#3a342a; --ph2:#2c2821; --crumple:multiply; color-scheme:dark}
+*{box-sizing:border-box}
+[hidden]{display:none!important}
+html,body{background:var(--desk)}
+html{transition:background-color .2s}
+body{margin:0;color:var(--ink);font-family:var(--body);font-size:17px;line-height:1.55}
+/* Grandezza del testo: ingrandisce tutto il contenuto della pagina (titoli, sommari, testo), non solo il testo */
+:root[data-testo="-1"]{--z:.9}:root[data-testo="1"]{--z:1.12}:root[data-testo="2"]{--z:1.25}
+.in,.pop .box,.sample{zoom:var(--z,1)}
+.loc{--c:var(--loc)}.ita{--c:var(--ita)}.mon{--c:var(--mon)}.tec{--c:var(--tec)}.mus{--c:var(--mus)}.met{--c:var(--met)}.pri{--c:var(--ink)}
+
+/* Il giornale: una pila di fogli sulla scrivania; ogni foglio scorre per conto suo */
+html,body{height:100%;overflow:hidden;overscroll-behavior:none}
+.book{position:fixed;z-index:1;top:calc(env(safe-area-inset-top,0px) + 8px);bottom:calc(64px + env(safe-area-inset-bottom,0px));
+  left:max(6px,env(safe-area-inset-left,0px));right:max(6px,env(safe-area-inset-right,0px));max-width:1400px;margin:0 auto}
+.book::before,.book::after{content:"";position:absolute;inset:0;border:1px solid var(--edge);border-radius:4px;background:var(--paper);box-shadow:0 2px 10px var(--shadow)}
+.book::before{transform:translate(3px,4px)}.book::after{transform:translate(1.5px,2px)}
+.page{position:absolute;inset:0;z-index:2;overflow-x:hidden;overflow-y:auto;overscroll-behavior:contain;-webkit-overflow-scrolling:touch;touch-action:pan-y;
+  border:1px solid var(--edge);border-radius:4px;background-color:var(--paper);background-image:var(--grain),var(--crump),var(--spine);
+  background-size:220px 220px,700px 900px,auto;background-blend-mode:normal,var(--crumple),normal}
+:root{--grain:url("data:image/svg+xml;utf8,<svg xmlns='http://www.w3.org/2000/svg' width='220' height='220'><filter id='n'><feTurbulence type='fractalNoise' baseFrequency='.85' numOctaves='3' stitchTiles='stitch'/><feColorMatrix values='0 0 0 0 .35  0 0 0 0 .3  0 0 0 0 .22  0 0 0 .16 0'/></filter><rect width='100%' height='100%' filter='url(%23n)'/></svg>");
+  --crump:url("data:image/svg+xml;utf8,<svg xmlns='http://www.w3.org/2000/svg' width='700' height='900'><filter id='c' x='0' y='0' width='100%' height='100%'><feTurbulence type='turbulence' baseFrequency='.0065' numOctaves='4' seed='11' stitchTiles='stitch'/><feDiffuseLighting lighting-color='white' surfaceScale='3.2' diffuseConstant='1.2'><feDistantLight azimuth='225' elevation='38'/></feDiffuseLighting><feComponentTransfer><feFuncR type='linear' slope='.6' intercept='.4'/><feFuncG type='linear' slope='.6' intercept='.4'/><feFuncB type='linear' slope='.6' intercept='.4'/></feComponentTransfer></filter><rect width='100%' height='100%' filter='url(%23c)'/></svg>");
+  --spine:linear-gradient(90deg,rgba(80,60,20,.12),transparent 4%,transparent 96%,rgba(80,60,20,.08))}
+.page::-webkit-scrollbar{width:0}
+.in{padding:16px 14px 12px;display:flex;flex-direction:column;gap:14px;min-height:100%}
+/* la carta scorre insieme al testo; sotto resta la stessa carta, così il rimbalzo non mostra mai un blocco vuoto */
+.in{background-color:var(--paper);background-image:var(--grain),var(--crump),var(--spine);background-size:220px 220px,700px 900px,auto;background-blend-mode:normal,var(--crumple),normal}
+.page{background-position:0 0,0 -300px,0 0}
+/* Pagina che si gira: il foglio sopra viene ritagliato lungo la piega, il lembo piegato mostra il retro della carta */
+.page.top{z-index:4}.page.under{z-index:2}
+.ush,.flapw{position:absolute;inset:0;pointer-events:none}
+.ush{z-index:3}.flapw{z-index:5}
+.flap{position:absolute;inset:0;overflow:hidden;border-radius:4px;background-color:var(--paper);background-image:var(--grain),var(--crump);background-blend-mode:normal,var(--crumple);background-size:220px 220px,700px 900px}
+/* la stampa dell'altra faccia che traspare al contrario, poi la luce della curva sopra */
+.ghost{position:absolute;left:0;top:0;transform-origin:0 0;opacity:.2;filter:blur(.5px) grayscale(1);pointer-events:none}
+.ghost img{opacity:.6}
+.flap::after{content:"";position:absolute;inset:0;background-image:var(--curva)}
+:root[data-retro="forte"] .ghost{opacity:.3;filter:blur(.35px) grayscale(1)}
+:root[data-retro="forte"] .flap{background-color:#e3d5b8}
+.book.turning{-webkit-user-select:none;user-select:none}
+.book.turning .page{overflow:hidden}
+/* Testata (come oggi) */
+.mast{text-align:center}
+.mast h1{font-family:var(--gothic);font-weight:400;font-size:clamp(38px,11.5vw,78px);line-height:1;margin:4px 0 8px;text-wrap:balance}
+.line,.line2{display:flex;justify-content:space-between;gap:8px;flex-wrap:wrap;font:700 11px var(--label);letter-spacing:.08em;text-transform:uppercase;padding:5px 0}
+.line{border-top:1px solid var(--rule);border-bottom:1px solid var(--rule)}
+.line2{font-weight:500;color:var(--muted);border-bottom:4px double var(--rule);text-transform:none;letter-spacing:.02em;font-size:12px}
+.arch{color:var(--red);font-weight:700}
+.pghead{display:flex;justify-content:space-between;align-items:baseline;gap:8px;border-bottom:4px double var(--rule);padding-bottom:6px}
+.pghead h2{font-family:var(--head);font-weight:900;font-size:30px;margin:0;color:var(--c)}
+.pghead span{font-family:var(--gothic);font-size:17px;color:var(--muted)}
+
+/* Schede */
+.card{background:var(--card);border:1px solid var(--cardline);border-top:3px solid var(--c,var(--ink));border-radius:10px;padding:12px 14px 10px;box-shadow:0 1px 0 var(--shadow2),0 6px 16px var(--shadow2);min-width:0}
+.card p{margin:0 0 .55em}
+.kick{font:800 11px var(--label);letter-spacing:.12em;text-transform:uppercase;color:var(--c,var(--red));margin-top:2px}
+h2,h3{font-family:var(--head);text-wrap:balance;margin:4px 0 8px}
+.hero h2{font-weight:900;font-size:clamp(28px,7.5vw,42px);line-height:1.05}
+h3{font-weight:700;font-size:22px;line-height:1.15}
+.spalla h3,.lead h3{font-weight:900;font-size:25px}
+.deck{font-family:var(--head);font-style:italic;font-weight:700;font-size:18px;line-height:1.35;color:var(--muted)}
+.drop::first-letter{font-family:var(--head);font-weight:900;float:left;font-size:58px;line-height:.82;padding:6px 8px 0 0}
+.src{font-style:italic;font-size:13px;color:var(--muted);margin:2px 0 0!important}
+.ph{aspect-ratio:16/9;max-width:100%;border-radius:6px;margin:0 0 10px;border:1px solid var(--cardline);display:flex;align-items:flex-end;padding:8px 10px;
+  background:radial-gradient(circle at 1px 1px,var(--dot) 1px,transparent 1.4px) 0 0/5px 5px,linear-gradient(135deg,var(--ph1),var(--ph2))}
+.ph span{font:700 10px var(--label);letter-spacing:.12em;text-transform:uppercase;color:var(--muted);background:var(--card);padding:2px 6px;border-radius:3px}
+.grid .card:not(.lead) .ph{aspect-ratio:2.3/1}
+img.ph{display:block;width:100%;object-fit:cover;padding:0;filter:grayscale(.3) sepia(.15) contrast(1.05)}
+.ph.sq{aspect-ratio:16/9}
+.rest{display:grid;gap:14px}
+.term{color:var(--term);font-weight:600;cursor:pointer;text-decoration:underline dashed;text-decoration-thickness:1.5px;text-underline-offset:4px}
+.term[aria-expanded="true"]{background:var(--term-bg)}
+
+/* Prima pagina */
+.prima{display:grid;gap:14px}
+.boxes{display:block;min-width:0}
+.mini{--c:var(--red);padding:10px 12px}
+.mini h5{font:800 10.5px var(--label);letter-spacing:.12em;text-transform:uppercase;color:var(--red);margin:0 0 4px}
+.mini .t{font-family:var(--head);font-weight:900;font-size:19px;line-height:1.1;margin:0 0 4px}
+.mini p{font-size:15px;line-height:1.45}
+.inside h4{font:800 11px var(--label);letter-spacing:.12em;text-transform:uppercase;color:var(--red);margin:0 0 8px;padding-top:8px;border-top:3px double var(--rule)}
+.tzs{display:grid;gap:8px}
+.tz{display:grid;grid-template-columns:auto 1fr;gap:2px 10px;text-align:left;background:var(--card);border:1px solid var(--cardline);border-left:4px solid var(--c);border-radius:8px;padding:10px 12px;cursor:pointer;color:var(--ink);font:inherit;width:100%}
+.tz b{grid-row:span 2;align-self:start;font:700 11px var(--label);border:1px solid var(--rule);padding:0 5px;margin-top:3px}
+.tz span{font:700 17px/1.25 var(--head)}
+.tz span i{display:block;font:800 10.5px var(--label);font-style:normal;letter-spacing:.12em;text-transform:uppercase;color:var(--c);margin-bottom:2px}
+.tz em{font:500 12px var(--label);font-style:normal;color:var(--muted)}
+.tz em::after{content:" →"}
+
+/* Sezioni */
+.grid{display:grid;gap:14px}
+.folio{margin-top:auto;display:flex;flex-direction:column;align-items:center;gap:3px;text-align:center;border-top:4px double var(--rule);padding:10px 0 6px}
+.folio .fn{font-family:var(--gothic);font-size:20px;line-height:1.1}
+.folio .fm{font:500 11px var(--label);letter-spacing:.02em;line-height:1.5;color:var(--muted)}
+.fine{display:flex;flex-direction:column;align-items:center;gap:10px;text-align:center;padding-top:6px}
+.fine .h{font-family:var(--gothic);font-size:24px;margin:0}
+.fine .prec{display:flex;flex-direction:column;gap:2px;border:1px solid var(--cardline);border-top:3px solid var(--red);background:var(--card);border-radius:10px;padding:10px 18px;width:100%;max-width:340px;text-decoration:none;color:var(--ink)}
+.fine .prec span{font:800 11px var(--label);letter-spacing:.1em;text-transform:uppercase;color:var(--red)}
+.fine .prec b{font-family:var(--head);font-size:18px}
+.fine .tutte{font:700 12px var(--label);color:var(--red);text-decoration:none}
+/* Caroselli con i pallini */
+.car{min-width:0}
+.track{display:flex;gap:12px;overflow-x:auto;scroll-snap-type:x mandatory;scrollbar-width:none;overscroll-behavior-x:contain;align-items:stretch;padding-bottom:2px}
+.track::-webkit-scrollbar{display:none}
+.track>*{flex:0 0 100%;scroll-snap-align:start;min-width:0}
+.dots{display:flex;justify-content:center;gap:7px;padding-top:9px}
+.dots span{width:7px;height:7px;border-radius:50%;background:var(--soft);transition:background .2s,transform .2s}
+.dots span.on{background:var(--ink);transform:scale(1.2)}
+/* Indice in basso: pagine del giornale e impostazioni di lettura */
+.menu,.guide{position:fixed;inset:0;z-index:20;background:rgba(20,14,4,.38);display:flex;align-items:flex-end;justify-content:center;
+  padding:calc(env(safe-area-inset-top,0px) + 30px) max(8px,env(safe-area-inset-right,0px)) calc(64px + env(safe-area-inset-bottom,0px)) max(8px,env(safe-area-inset-left,0px))}
+.guide{align-items:center;padding-bottom:calc(20px + env(safe-area-inset-bottom,0px))}
+.menu .box,.guide .box{position:relative;width:100%;max-width:520px;max-height:100%;overflow-y:auto;overscroll-behavior:contain;background:var(--card);border:1px solid var(--rule);border-top:4px double var(--rule);
+  border-radius:14px;padding:14px 16px 16px;box-shadow:0 -8px 30px var(--shadow)}
+@media (prefers-reduced-motion:no-preference){.menu:not([hidden]) .box{animation:su .22s ease-out}@keyframes su{from{transform:translateY(24px);opacity:0}to{transform:none;opacity:1}}}
+.menu .row{display:flex;flex-direction:column;gap:7px;margin-bottom:12px}
+.menu .lab{font:700 13px var(--label)}
+.seg{display:flex;border:1px solid var(--rule);border-radius:9px;overflow:hidden}
+.seg button{flex:1;display:flex;align-items:center;justify-content:center;gap:5px;min-height:40px;background:none;border:0;border-left:1px solid var(--rule);color:var(--ink);font:600 13px var(--label);cursor:pointer;padding:6px 4px}
+.seg button:first-child{border-left:0}
+.seg button svg{width:16px;height:16px}
+.seg button[aria-pressed="true"]{background:var(--ink);color:var(--paper)}
+.seg.sz button{font-family:var(--head);font-weight:900}
+.sample{border:1px solid var(--cardline);border-top:3px solid var(--ita);border-radius:10px;background:var(--paper);padding:9px 12px 8px;--c:var(--ita)}
+.sample h3{font-size:20px;margin:2px 0 4px}
+.sample p{margin:0;font-size:15px;line-height:1.45}
+.lnk{display:flex;align-items:center;gap:12px;width:100%;text-align:left;background:none;border:0;border-top:1px dotted var(--soft);padding:9px 2px;color:var(--ink);text-decoration:none;cursor:pointer;font:inherit}
+h4+.lnk{border-top:0}
+.lnk img{border-radius:9px;flex:none;box-shadow:0 1px 4px var(--shadow2)}
+.lnk .ar{flex:none;width:36px;height:36px;display:grid;place-items:center;border:1px solid var(--cardline);border-radius:9px;font:700 17px var(--head)}
+.lnk span{flex:1;min-width:0}
+.lnk b{display:block;font:700 14px var(--label)}
+.lnk small{font-size:13px;color:var(--muted)}
+.lnk::after{content:"›";font:400 24px var(--head);color:var(--muted)}
+/* Istruzioni per la schermata Home */
+.gh{display:flex;align-items:center;gap:12px;padding:2px 34px 12px 0}
+.gh img{border-radius:14px;box-shadow:0 2px 8px var(--shadow2);flex:none}
+.gh b{display:block;font:900 20px/1.15 var(--head)}
+.gh small{display:block;font-size:14px;line-height:1.35;color:var(--muted);margin-top:3px}
+.steps{list-style:none;margin:12px 0 0;padding:0;counter-reset:s}
+.steps li{display:grid;grid-template-columns:30px 1fr;gap:10px;align-items:start;padding:10px 0;border-top:1px dotted var(--soft);font-size:16px;line-height:1.4}
+.steps li:first-child{border-top:0}
+.steps li::before{counter-increment:s;content:counter(s);width:28px;height:28px;border-radius:50%;background:var(--ink);color:var(--paper);display:grid;place-items:center;font:700 13px var(--label)}
+.steps .k{display:inline-flex;align-items:center;gap:4px;vertical-align:middle;border:1px solid var(--rule);border-radius:7px;padding:1px 7px;font:700 13px var(--label);white-space:nowrap;background:var(--paper)}
+.steps .k svg{width:16px;height:16px}
+.gok{margin:12px 0 0;padding:10px 12px;border-radius:10px;background:var(--paper);border:1px solid var(--loc);color:var(--loc);font:700 14px var(--label)}
+.inst{margin-top:12px;width:100%;min-height:44px;border-radius:10px;border:0;background:var(--ink);color:var(--paper);font:700 15px var(--label);cursor:pointer}
+/* Avviso */
+.toast{position:fixed;left:12px;right:12px;margin:0 auto;width:fit-content;bottom:calc(72px + env(safe-area-inset-bottom,0px));z-index:15;display:flex;align-items:center;gap:10px;max-width:calc(100% - 24px);background:var(--ink);color:var(--paper);border-radius:10px;padding:9px 10px 9px 14px;font:600 13px var(--label);box-shadow:0 8px 24px var(--shadow)}
+.toast button{background:var(--paper);color:var(--ink);border:0;border-radius:7px;font:700 12px var(--label);padding:6px 10px;white-space:nowrap;cursor:pointer}
+
+/* Meteo */
+.wxl{list-style:none;margin:6px 0 0;padding:0}
+.wxl li{display:grid;grid-template-columns:30px minmax(0,1fr) auto;gap:10px;align-items:center;padding:8px 0;border-top:1px dotted var(--soft)}
+.wxl li:first-child{border-top:0}
+.wx svg{width:26px;height:26px;color:var(--ink);display:block}
+.wx .wxl svg{--paper:var(--card)}
+.lu{font:700 16px/1.2 var(--head)}
+.lu small{display:block;font:400 14px/1.35 var(--body);color:var(--muted)}
+.wxl b{font:700 14px var(--label);font-variant-numeric:tabular-nums;white-space:nowrap}
+.note{font-size:15px;color:var(--muted);margin:0}
+
+/* Barra in basso: frecce per sfogliare, al centro l'indice (tocca per tutte le pagine e le impostazioni) */
+.bar{position:fixed;left:0;right:0;bottom:0;z-index:21;display:flex;align-items:center;justify-content:space-between;gap:8px;background:var(--desk);border-top:1px solid var(--edge);
+  height:calc(56px + env(safe-area-inset-bottom,0px));padding:0 max(10px,env(safe-area-inset-right,0px)) env(safe-area-inset-bottom,0px) max(10px,env(safe-area-inset-left,0px))}
+.bar .nav{flex:none;width:46px;height:40px;font:700 18px var(--label);background:var(--paper);border:1px solid var(--rule);color:var(--ink);cursor:pointer;border-radius:8px;padding:0}
+.bar .nav:disabled{opacity:.3;cursor:default}
+.where{flex:1;min-width:0;max-width:340px;height:44px;display:flex;flex-direction:column;align-items:center;justify-content:center;gap:1px;background:var(--paper);border:1px solid var(--edge);border-top:3px solid var(--c,var(--ink));border-radius:8px;color:var(--ink);cursor:pointer;padding:0 8px}
+.where .name{font:800 12px var(--label);letter-spacing:.1em;text-transform:uppercase;white-space:nowrap;overflow:hidden;text-overflow:ellipsis;max-width:100%;color:var(--c,var(--ink))}
+.where .name::after{content:" ▾";color:var(--muted)}
+.where[aria-expanded="true"] .name::after{content:" ▴"}
+.where .num{font:500 11px var(--label);color:var(--muted)}
+/* Spiegazione delle parole (come oggi) */
+.pop{position:fixed;left:0;right:0;bottom:calc(60px + env(safe-area-inset-bottom,0px));z-index:9;display:flex;justify-content:center;padding:0 max(12px,env(safe-area-inset-right,0px)) 10px max(12px,env(safe-area-inset-left,0px))}
+.pop .box{max-width:620px;width:100%;background:var(--card);border:1px solid var(--rule);border-top:4px double var(--rule);border-radius:10px;padding:12px 44px 12px 14px;box-shadow:0 8px 24px var(--shadow);position:relative;max-height:60vh;overflow-y:auto}
+.pop .w{font-family:var(--head);font-weight:900;font-size:20px;color:var(--term);margin:0 0 4px}
+.pop .d{margin:0;font-size:16px;line-height:1.45}
+.pop .long{margin-top:6px;font-size:15px}
+.pop .x{position:absolute;top:8px;right:8px;width:30px;height:30px;border-radius:50%;border:1px solid var(--rule);background:none;color:var(--ink);font:700 16px var(--label);cursor:pointer}
+.pop .more{margin-top:8px;background:none;border:0;border-top:1px dotted var(--soft);width:100%;text-align:left;padding:8px 0 0;font:700 12px var(--label);letter-spacing:.08em;text-transform:uppercase;color:var(--term);cursor:pointer}
+
+/* Tablet */
+@media (min-width:700px){
+  body{font-size:18px}
+  .book{top:calc(env(safe-area-inset-top,0px) + 14px);left:max(16px,env(safe-area-inset-left,0px));right:max(16px,env(safe-area-inset-right,0px))}
+  .in{padding:22px 26px 16px;gap:18px}
+  .menu .box{max-width:460px}
+  .prima{grid-template-columns:1.6fr 1fr;align-items:start;gap:18px}
+  .hero{grid-row:span 2}
+  .boxes .track{display:grid;grid-template-columns:1fr;gap:14px;overflow:visible}
+  .car .dots{display:none}
+  .wxcar{grid-column:1/-1}
+  .wxcar .track{display:grid;grid-template-columns:1fr 1fr;gap:18px;overflow:visible}
+  .inside{grid-column:1/-1}
+  .tzs{grid-template-columns:repeat(3,1fr);gap:12px}
+  .grid{gap:18px}
+  .grid .lead .lp .ph{aspect-ratio:2.4/1;margin:0 0 12px}
+  .grid .lead .lt{column-count:2;column-gap:24px}
+  .grid .lead .lt .kick,.grid .lead .lt h3{column-span:all}
+  .grid .lead h3{font-size:30px}
+  .rest{display:block;column-count:2;column-gap:18px}
+  .rest .card{break-inside:avoid;display:block;margin-bottom:18px}
+  .wx{grid-template-columns:1fr 1fr;align-items:start}
+  .wx .lead{grid-column:1/-1}
+}
+
+/* Tablet in orizzontale e schermi larghi */
+@media (min-width:1080px){
+  .in{padding:24px 32px 18px}
+  .prima{grid-template-columns:1.5fr 1fr 1fr}
+  .hero{grid-row:span 2}
+  .spalla{grid-column:2}
+  .boxes{grid-column:3;grid-row:1/span 2}
+  .tzs{grid-template-columns:repeat(3,1fr)}
+  .rest{column-count:3}
+  .grid .lead .lp .ph{aspect-ratio:3.6/1}
+}
+
+/* Telefono: più spazio al testo, titoli su una riga, schede compatte */
+@media (max-width:699px){
+  .in{padding:14px 10px 10px;gap:12px}
+  .card{padding:11px 12px 8px}
+  .pghead{flex-direction:column-reverse;align-items:flex-start;gap:2px}
+  .pghead span{font-size:15px;line-height:1}
+  .pghead h2{font-size:27px;line-height:1.15;white-space:nowrap;overflow:hidden;text-overflow:ellipsis;max-width:100%}
+  .mini p{font-size:15.5px}
+
+  .mini h5{margin-bottom:6px}
+  .tzs{gap:0;background:var(--card);border:1px solid var(--cardline);border-radius:10px;padding:2px 12px;box-shadow:0 1px 0 var(--shadow2),0 6px 16px var(--shadow2)}
+  .tz{background:none;border:0;border-top:1px dotted var(--soft);border-radius:0;padding:9px 0;grid-template-columns:auto 1fr;align-items:baseline}
+  .tz:first-child{border-top:0}
+  .tz b{grid-row:auto;margin-top:0;border-color:var(--c);color:var(--c)}
+  .tz span{font-size:16px}
+  .tz em{display:none}
+}
+
+/* Pannelli come ritagli di carta: Sommario e Impostazioni sono le due facce della stessa scheda */
+.menu .box,.guide .box{border:0;border-radius:2px;padding:0 16px 14px;background-color:var(--paper);background-image:var(--grain);box-shadow:0 1px 0 var(--edge),0 14px 34px rgba(20,12,0,.38);overflow-x:hidden}
+.menu .box{padding:0;max-width:440px}
+.menu .x,.guide .x{position:absolute;width:34px;height:34px;border-radius:50%;border:0;background:none;color:var(--ink);font:700 20px var(--label);cursor:pointer;top:6px;right:6px;z-index:2}
+.views{display:flex;width:300%;transition:transform .3s ease}
+@media (prefers-reduced-motion:reduce){.views{transition:none}}
+.view{width:33.3333%;padding:0 16px 14px;display:flex;flex-direction:column}
+.mh{text-align:center;padding:12px 30px 8px;border-bottom:4px double var(--rule);margin:0 0 4px}
+.mh .g{display:block;font:400 30px/1.05 var(--gothic)}
+.mh small{font:700 10.5px var(--label);letter-spacing:.08em;text-transform:uppercase;color:var(--muted)}
+.idx{list-style:none;margin:0;padding:0}
+.idx button{display:grid;grid-template-columns:auto 1fr auto;align-items:baseline;gap:8px;width:100%;background:none;border:0;border-bottom:1px dotted var(--soft);padding:10px 2px 9px;color:var(--ink);font:inherit;text-align:left;cursor:pointer}
+.idx .t{font:700 18px var(--head)}
+.idx .dl{border-bottom:2px dotted var(--soft);align-self:end;margin-bottom:6px}
+.idx b{font:700 11px var(--label);border:1px solid var(--c);color:var(--c);padding:1px 6px;font-variant-numeric:tabular-nums}
+.idx button[aria-current="page"]{background:linear-gradient(90deg,transparent,var(--card) 8%,var(--card) 92%,transparent)}
+.idx button[aria-current="page"] b{background:var(--c);color:var(--paper)}
+.mfoot{display:flex;gap:10px;margin-top:auto;padding-top:14px}
+.mbtn{flex:1;display:flex;align-items:center;justify-content:center;gap:7px;min-height:44px;border:1px solid var(--rule);background:var(--card);color:var(--ink);font:700 13px var(--label);border-radius:4px;text-decoration:none;cursor:pointer}
+.mbtn svg{width:18px;height:18px}
+.back{background:none;border:0;padding:6px 0;font:700 13px var(--label);color:var(--red);cursor:pointer}
+.menu .row{margin:10px 0 0}
+.sample{margin-top:8px;padding:7px 12px 6px}
+.sample h3{font-size:18px}
+.view .lnk{margin-top:12px;border-top:1px dotted var(--soft)}
+/* Nota sulla parola: ferma in basso sopra la barra, cresce verso l'alto e non salta mai */
+.pop{left:max(10px,env(safe-area-inset-left,0px));right:max(10px,env(safe-area-inset-right,0px));top:auto;bottom:calc(64px + env(safe-area-inset-bottom,0px));padding:0;display:flex;justify-content:center}
+.pop .box{width:100%;max-width:560px;max-height:55vh;overflow-y:auto;border:0;border-top:3px solid var(--term);border-radius:2px;padding:10px 40px 12px 14px}
+.pop .w{font-size:22px;font-style:italic;color:var(--ink);margin:0 0 6px}
+.pop .w::after{content:"";display:block;width:36px;height:3px;background:var(--term);margin-top:5px}
+.pop .x{border:0;top:4px;right:4px;font-size:19px;background:none}
+.pop .more{border-top:1px solid var(--rule);text-align:right;color:var(--red)}
+.pop .long{border-left:3px solid var(--soft);padding-left:10px}
+/* Pannelli di carta stropicciata, come il foglio, con il giornale dietro un po' sfocato */
+.menu .box,.guide .box,.pop .box{background-color:var(--paper);background-image:var(--grain),var(--crump);background-size:220px 220px,700px 900px;background-blend-mode:normal,var(--crumple);
+  box-shadow:0 1px 0 var(--edge),0 3px 6px rgba(20,12,0,.18),0 18px 40px rgba(20,12,0,.38)}
+/* Archivio */
+.arcl{list-style:none;margin:0;padding:0}
+.arcl a{display:grid;grid-template-columns:1fr auto;align-items:baseline;gap:8px;padding:9px 2px;border-bottom:1px dotted var(--soft);color:var(--ink);text-decoration:none}
+.arcl b{font:700 17px var(--head)}
+.arcl small{font:600 11px var(--label);letter-spacing:.08em;text-transform:uppercase;color:var(--muted)}
+.arcl a.on small{color:var(--loc)}
+.arcl .day{font:800 10.5px var(--label);letter-spacing:.12em;text-transform:uppercase;color:var(--red);padding:12px 0 2px}
+.mfoot .tutte{margin-left:auto;text-decoration:none}
+/* Numeri quadrati a destra anche in "Nelle altre pagine" */
+.tz{grid-template-columns:minmax(0,1fr) auto}
+.tz b{grid-column:2;grid-row:1;border-radius:0}
+.tz span{grid-column:1;grid-row:1}
+.tz em{grid-column:1}
+@media (min-width:700px){.tz b{grid-row:1/span 2}}
+/* Testata un po' più giù, fuori dalla sfumatura di Safari sotto l'ora */
+.book{top:calc(env(safe-area-inset-top,0px) + 16px)}
+
+/* Prova: carta stropicciata anche nelle schede, più leggera del foglio */
+:root{--velo:rgba(246,241,229,.55)}
+@media (prefers-color-scheme:dark){:root:not([data-theme="light"]){--velo:rgba(42,38,31,.55)}}
+:root[data-theme="dark"]{--velo:rgba(42,38,31,.55)}
+[data-schede="carta"] .card,[data-schede="carta"] .tzs{background-image:linear-gradient(var(--velo),var(--velo)),var(--crump);background-size:auto,700px 900px;background-blend-mode:normal,var(--crumple)}
+/* carta: sta sul testo e scorre con lui; sopra e sotto (rimbalzo) la continua il foglio, con la stessa trama allineata */
+:root{--velo2:linear-gradient(transparent,transparent)}
+@media (prefers-color-scheme:dark){:root:not([data-theme="light"]){--crumple:soft-light;--velo2:linear-gradient(rgba(36,32,26,.5),rgba(36,32,26,.5))}}
+:root[data-theme="dark"]{--crumple:soft-light;--velo2:linear-gradient(rgba(36,32,26,.5),rgba(36,32,26,.5))}
+.page{background-image:var(--grain),var(--velo2),var(--crump),var(--crump),var(--spine);background-size:220px 220px,auto,700px 900px,700px 900px,auto;background-blend-mode:normal,normal,var(--crumple),var(--crumple),normal;background-position:0 0,0 0,0 0,350px 450px,0 0}
+.in{position:relative;z-index:0;background-image:var(--grain),var(--velo2),var(--crump),var(--crump),var(--spine);background-size:220px 220px,auto,700px 900px,700px 900px,auto;background-blend-mode:normal,normal,var(--crumple),var(--crumple),normal;background-position:0 0,0 0,0 0,350px 450px,0 0}
+.in::before{content:"";position:absolute;left:0;right:0;bottom:100%;height:100vh;pointer-events:none;background-color:var(--paper);background-image:var(--grain),var(--velo2),var(--crump),var(--crump),var(--spine);background-size:220px 220px,auto,700px 900px,700px 900px,auto;background-blend-mode:normal,normal,var(--crumple),var(--crumple),normal;background-position:0 100%,0 0,0 100%,350px calc(100% + 450px),0 0}
+/* schede: stessa carta del foglio, che traspare */
+.card,.tzs{background-color:color-mix(in srgb,var(--card) 50%,transparent)}
+[data-schede="liscia"] .card,[data-schede="liscia"] .tzs{background-color:var(--card)}
+[data-schede="carta"] .card,[data-schede="carta"] .tzs{background-image:none}
+/* retro: carta vera che gira insieme al foglio, stampa più leggibile */
+.ghost{opacity:1;filter:none}
+.gpaper{position:absolute;inset:0;background-color:var(--paper);background-image:var(--grain),var(--velo2),var(--crump),var(--crump),var(--spine);background-size:220px 220px,auto,700px 900px,700px 900px,auto;background-blend-mode:normal,normal,var(--crumple),var(--crumple),normal;background-position:0 0,0 0,0 0,350px 450px,0 0}
+.ghost{will-change:transform}.gink{position:relative;opacity:.34}.gink img{filter:grayscale(1)}
+:root[data-retro="forte"] .ghost{opacity:1;filter:none}
+:root[data-retro="forte"] .gink{opacity:.42}
+/* === carta in immagine (leggera da disegnare) e girata fatta solo di spostamenti === */
+:root{--carta:url(../carta-chiara.jpg)}
+@media (prefers-color-scheme:dark){:root:not([data-theme="light"]){--carta:url(../carta-scura.jpg)}}
+:root[data-theme="dark"]{--carta:url(../carta-scura.jpg)}
+.page,.in,.t-keep{background-color:var(--paper);background-image:var(--carta),var(--spine);background-size:700px 900px,auto;background-position:0 0,0 0;background-blend-mode:normal}
+.in::before{background-image:var(--carta),var(--spine);background-size:700px 900px,auto;background-position:0 100%,0 0;background-blend-mode:normal}
+.gpaper,.menu .box,.guide .box,.pop .box{background-image:var(--carta);background-size:700px 900px;background-blend-mode:normal}
+.gpaper{background-position:0 0}
+.book.turning .page{overflow-y:auto}
+.flapw{overflow:hidden;border-radius:4px}
+.t-clip,.t-wrl,.t-flap,.t-curva,.t-ush{position:absolute;left:0;top:0;transform-origin:0 0;will-change:transform;pointer-events:none}
+.t-clip{overflow:hidden}
+.t-keep{position:absolute;inset:0;overflow:hidden;border-radius:4px}
+.t-keep>.in{min-height:100%}
+.t-flap{width:100%;height:100%;overflow:hidden;border-radius:4px;background:var(--paper);box-shadow:0 0 12px rgba(20,12,0,.25)}
+.t-flap .gpaper{position:absolute;inset:0}
+.t-flap .gink{position:absolute;left:0;top:0;right:0;opacity:.34}
+.t-curva{width:100px;background:linear-gradient(90deg,rgba(30,20,5,.22),rgba(30,20,5,.10) 6%,rgba(30,20,5,.04) 22%,rgba(30,20,5,0) 55%,rgba(30,20,5,.10))}
+.t-ush{width:100px;background:linear-gradient(90deg,rgba(20,12,0,.55),rgba(20,12,0,.2) 25%,rgba(20,12,0,0))}
+.gink .in{background:none}.gink .in::before{display:none}
+.t-copia{position:absolute;left:0;top:0}.t-keep .t-copia>.in{min-height:0}
+/* freccetta disegnata: gira su se stessa senza cambiare misura, la scritta resta ferma */
+.where .name::after{content:"";display:inline-block;vertical-align:middle;margin:-2px 0 0 .5em;width:0;height:0;border-left:4px solid transparent;border-right:4px solid transparent;border-top:5px solid var(--muted);transition:transform .2s}
+.where[aria-expanded="true"] .name::after{content:"";transform:rotate(180deg)}
+/* retro: le foto della pagina girata si intravedono appena, come l'inchiostro */
+.gink img{opacity:.3;filter:grayscale(1)}
+.gink .ph,.gink figure{background:none!important}
+:root[data-theme="dark"] .gink{opacity:.26}
+@media (prefers-color-scheme:dark){:root:not([data-theme="light"]) .gink{opacity:.26}}
+/* === effetto carta regolabile: la trama è al doppio, un velo del colore medio la attenua (--ca: 0 = piena, 1 = liscia) === */
+:root{--ca:.5;--cm:200 193 180;--carta:url(../carta-chiara.jpg)}
+@media (prefers-color-scheme:dark){:root:not([data-theme="light"]){--cm:33 29 24;--carta:url(../carta-scura.jpg)}}
+:root[data-theme="dark"]{--cm:33 29 24;--carta:url(../carta-scura.jpg)}
+.in,.t-keep{background-color:rgb(var(--cm));background-image:linear-gradient(rgb(var(--cm) / var(--ca)),rgb(var(--cm) / var(--ca))),var(--carta),var(--spine);background-size:auto,700px 900px,auto;background-position:0 0,0 0,0 0}
+/* in fondo la trama sfuma nel colore del foglio: nel rimbalzo non si vede lo stacco */
+.in{background-image:linear-gradient(rgb(var(--cm) / 0) calc(100% - 110px),rgb(var(--cm))),linear-gradient(rgb(var(--cm) / var(--ca)),rgb(var(--cm) / var(--ca))),var(--carta),var(--spine);background-size:auto,auto,700px 900px,auto;background-position:0 0,0 0,0 0,0 0}
+.in::before{background-color:rgb(var(--cm));background-image:linear-gradient(rgb(var(--cm) / var(--ca)),rgb(var(--cm) / var(--ca))),var(--carta),var(--spine);background-size:auto,700px 900px,auto;background-position:0 0,0 100%,0 0}
+.page{background-color:rgb(var(--cm));background-image:var(--spine);background-size:auto;background-position:0 0}
+.gpaper,.menu .box,.guide .box,.pop .box{background-color:rgb(var(--cm));background-image:linear-gradient(rgb(var(--cm) / var(--ca)),rgb(var(--cm) / var(--ca))),var(--carta);background-size:auto,700px 900px}
+.fine .prec{background-color:color-mix(in srgb,var(--card) 50%,transparent)}
+.cartar{display:flex;align-items:center;gap:10px}
+.cartar small{font:600 11px var(--label);color:var(--muted);text-transform:uppercase;letter-spacing:.06em}
+.cartar input{flex:1;accent-color:var(--ink);height:28px}
+/* ombra della curva: copre tutto il lembo, anche oltre la parte sfumata (prima restava una fascia più chiara) */
+.t-curva{background:linear-gradient(90deg,rgba(30,20,5,.22),rgba(30,20,5,.10) 3%,rgba(30,20,5,.04) 11%,rgba(30,20,5,0) 27.5%,rgba(30,20,5,.10) 50%,rgba(30,20,5,.10))}
+/* filetti e puntini: un solo colore, più deciso quanto più la carta è stropicciata */
+:root{--filo:color-mix(in srgb,var(--muted) calc(45% + (1 - var(--ca)) * 45%),transparent)}
+.lnk,.view .lnk,.steps li,.wxl li,.tz{border-top-color:var(--filo)}
+.idx button,.arcl a,.idx .dl{border-bottom-color:var(--filo)}
+.dots span:not(.on){background:var(--filo)}
+/* === una sola "scheda" in tutto il giornale: carta più chiara che lascia vedere la trama del foglio === */
+:root{--scheda:color-mix(in srgb,var(--card) 50%,transparent)}
+.card,.tz,.tzs,.fine .prec,.sample,.mbtn,.gok,.steps .k{background-color:var(--scheda)}
+[data-schede="liscia"] .card,[data-schede="liscia"] .tzs{background-color:var(--card)}
+.idx button[aria-current="page"]{background:linear-gradient(90deg,transparent,var(--scheda) 8%,var(--scheda) 92%,transparent)}
+/* sulla barra in basso sotto non c'è il foglio: la carta la portano i tasti stessi */
+.where,.bar .nav{background-color:rgb(var(--cm));background-image:linear-gradient(var(--scheda),var(--scheda)),linear-gradient(rgb(var(--cm) / var(--ca)),rgb(var(--cm) / var(--ca))),var(--carta);background-size:auto,auto,700px 900px}
+@media (max-width:699px){.tzs .tz{background:none}}
+@media (min-width:700px){.tzs{background:none}}
+/* === prova "stampato sul foglio": niente riquadri, le notizie separate da filetti come in un quotidiano === */
+[data-schede="stampa"] .card,[data-schede="stampa"] .tzs,[data-schede="stampa"] .tz,[data-schede="stampa"] .fine .prec{background:none!important;border:0;border-radius:0;box-shadow:none;padding-left:0;padding-right:0}
+[data-schede="stampa"] .card{border-top:1px solid var(--rule);padding-top:12px;padding-bottom:4px}
+[data-schede="stampa"] .card.hero,[data-schede="stampa"] .grid>.card:first-child,[data-schede="stampa"] .prima>.card:first-child{border-top:0;padding-top:4px}
+[data-schede="stampa"] .card.mini{border-top:3px double var(--rule)}
+[data-schede="stampa"] .ph{border-radius:2px}
+[data-schede="stampa"] .tzs{padding:0}
+[data-schede="stampa"] .tz{border-top:1px dotted var(--filo);padding:9px 0}
+[data-schede="stampa"] .tz:first-child{border-top:0}
+[data-schede="stampa"] .fine .prec{border-top:1px solid var(--rule);border-bottom:1px solid var(--rule);padding:8px 0}
+@media (min-width:700px){[data-schede="stampa"] .rest{column-rule:1px solid var(--filo)}[data-schede="stampa"] .rest .card:first-child{border-top:0}}
+/* foto come stampate: il bianco prende il colore della carta invece di accendersi */
+img.ph{mix-blend-mode:multiply}
+:root[data-theme="dark"] img.ph{mix-blend-mode:normal;filter:grayscale(.3) sepia(.15) brightness(.72) contrast(1.05)}
+@media (prefers-color-scheme:dark){:root:not([data-theme="light"]) img.ph{mix-blend-mode:normal;filter:grayscale(.3) sepia(.15) brightness(.72) contrast(1.05)}}
+/* caroselli: si vede l'inizio del pezzo dopo, così si capisce che si scorre di lato */
+@media (max-width:699px){
+  .track>*{flex-basis:86%}
+  [data-schede="stampa"] .track{gap:0}
+  [data-schede="stampa"] .track>*{padding-right:14px}
+  [data-schede="stampa"] .track>*+*{border-left:1px solid var(--filo);padding-left:14px}
+}
+/* foto: più vive, con la trama della carta sopra in tutti e due i temi */
+img.ph{filter:grayscale(.08) sepia(.06) contrast(1.03)}
+.phw{position:relative;display:block;margin:0 0 10px;cursor:zoom-in}
+.phw>img.ph{margin:0}
+.phw::after{content:"";position:absolute;inset:0;border-radius:inherit;pointer-events:none;background:url(../carta-chiara.jpg) 0 0/700px 900px;mix-blend-mode:soft-light;opacity:calc(1 - var(--ca))}
+:root[data-theme="dark"] img.ph{mix-blend-mode:normal;filter:grayscale(.08) sepia(.06) brightness(.88) contrast(1.03)}
+@media (prefers-color-scheme:dark){:root:not([data-theme="light"]) img.ph{mix-blend-mode:normal;filter:grayscale(.08) sepia(.06) brightness(.88) contrast(1.03)}}
+/* foto ingrandita al tocco */
+.zoom{position:fixed;inset:0;z-index:60;display:flex;align-items:center;justify-content:center;padding:16px;background:rgba(10,8,5,.86);cursor:zoom-out;animation:zf .18s ease-out}
+.zoom img{max-width:100%;max-height:100%;border-radius:3px;box-shadow:0 10px 40px rgba(0,0,0,.5)}
+.zoom small{position:absolute;left:16px;right:16px;bottom:calc(16px + env(safe-area-inset-bottom,0px));text-align:center;font:600 12px var(--label);color:#e9e2d2}
+@keyframes zf{from{opacity:0}to{opacity:1}}
+.phw:empty{display:none}
+/* tema scuro: la foto è "stampata" su un ritaglio di carta chiara un po' in ombra, così il bianco non abbaglia */
+:root[data-theme="dark"] .phw{isolation:isolate;background:url(../carta-chiara.jpg) 0 0/700px 900px;filter:brightness(.8)}
+:root[data-theme="dark"] .phw img.ph{mix-blend-mode:multiply;filter:grayscale(.08) sepia(.06) contrast(1.03)}
+@media (prefers-color-scheme:dark){:root:not([data-theme="light"]) .phw{isolation:isolate;background:url(../carta-chiara.jpg) 0 0/700px 900px;filter:brightness(.8)}
+:root:not([data-theme="light"]) .phw img.ph{mix-blend-mode:multiply;filter:grayscale(.08) sepia(.06) contrast(1.03)}}
+/* parola aperta: evidenziata nel colore delle parole spiegate, si vede anche sulla carta */
+.term[aria-expanded="true"]{background:color-mix(in srgb,var(--term) 26%,transparent);box-shadow:0 0 0 3px color-mix(in srgb,var(--term) 26%,transparent);border-radius:3px;text-decoration-style:solid;text-decoration-thickness:2px}
+:root[data-theme="dark"] .term[aria-expanded="true"]{background:color-mix(in srgb,var(--term) 32%,transparent);box-shadow:0 0 0 3px color-mix(in srgb,var(--term) 32%,transparent)}
+@media (prefers-color-scheme:dark){:root:not([data-theme="light"]) .term[aria-expanded="true"]{background:color-mix(in srgb,var(--term) 32%,transparent);box-shadow:0 0 0 3px color-mix(in srgb,var(--term) 32%,transparent)}}
+/* meteo su telefono: il carosello chiuso da due filetti doppi, come quello della prima pagina */
+@media (max-width:699px){
+  [data-schede="stampa"] .wxcar{border-top:3px double var(--rule);border-bottom:3px double var(--rule);padding-bottom:10px;margin-top:4px}
+  [data-schede="stampa"] .wxcar .card{border-top:0}
+  [data-schede="stampa"] .wx .note{margin-top:12px}
+}
+/* === meteo con la mappa: Nord, Centro e Sud su una cartina, Oggi/Domani con due tasti === */
+.wxm{display:block}
+.wxmap{padding-top:12px}
+[data-schede="stampa"] .wxmap{border-top:3px double var(--rule);border-bottom:3px double var(--rule);padding-bottom:10px;margin-top:4px}
+.wxtab{margin:0 0 6px}
+.wxtab button{font-size:12.5px}
+.mapbox{position:relative;max-width:330px;margin:0 auto}
+.wx svg.itmap{display:block;width:100%;height:auto;color:inherit}
+.itmap .land{fill:color-mix(in srgb,var(--ink) 7%,transparent);stroke:var(--ink);stroke-width:1.1;stroke-linejoin:round}
+.itmap .conf{stroke:var(--muted);stroke-width:1.2;stroke-dasharray:4 4;fill:none}
+.itmap .casa{fill:var(--red)}
+.itmap .casat{font:700 9.5px var(--label);fill:var(--red);text-anchor:start;paint-order:stroke;stroke:rgb(var(--cm));stroke-width:3px;letter-spacing:.02em}
+.zl{position:absolute;inset:0;pointer-events:none}
+.zch{position:absolute;display:grid;grid-template-columns:auto auto;grid-template-rows:auto auto;column-gap:7px;align-items:center;padding:5px 9px 6px 7px;border:1px solid var(--rule);border-radius:9px;background-color:rgb(var(--cm));background-image:linear-gradient(var(--scheda),var(--scheda)),linear-gradient(rgb(var(--cm) / var(--ca)),rgb(var(--cm) / var(--ca))),var(--carta);background-size:auto,auto,700px 900px;box-shadow:0 2px 6px var(--shadow)}
+.zch i{grid-column:1/-1;font:800 10px var(--label);font-style:normal;letter-spacing:.12em;text-transform:uppercase;color:var(--muted)}
+.zch .zi svg{width:26px;height:26px}
+.zch b{font:800 16px var(--label);font-variant-numeric:tabular-nums;white-space:nowrap;line-height:1.1}
+.zch b small{display:block;font:600 9.5px var(--label);color:var(--muted);letter-spacing:.06em;text-transform:uppercase}
+.zn{left:56%;top:4%}
+.zc{left:0;top:37%}
+.zs{left:58%;top:60%}
+.avv{list-style:none;margin:10px 0 0;padding:0}
+.avv li{display:grid;grid-template-columns:30px 1fr;gap:10px;align-items:center;padding:7px 0;border-top:1px dotted var(--filo);font:600 14px var(--label)}
+.avv li:first-child{border-top:3px double var(--rule)}
+.avv .ic svg{width:24px;height:24px;color:var(--ink);display:block}
+.avv0{margin:10px 0 0;padding-top:8px;border-top:3px double var(--rule);font:italic 14px var(--body,inherit);color:var(--muted)}
+.wxmap .casa.kick{margin-top:12px}
+/* mappa v2: icone sui capoluoghi, le tre zone in fila sotto la cartina */
+.wxmap .zch{position:static;box-shadow:none;justify-items:center;grid-template-columns:auto;padding:7px 4px 8px;text-align:center;row-gap:2px}
+.zrow{display:grid;grid-template-columns:repeat(3,1fr);gap:8px;margin-top:8px}
+.zch i{grid-column:auto}
+.zch b{font-size:15.5px}
+.itmap .cap circle{fill:var(--muted)}
+.itmap .cap circle.bg{fill:rgb(var(--cm));stroke:var(--rule);stroke-width:.8}
+.itmap .cap svg{color:var(--ink);overflow:visible}
+.itmap .cap.lum circle.bg{stroke:var(--red);stroke-width:2}
+.itmap .cap{cursor:pointer}
+.ctip{position:absolute;z-index:2;padding:6px 10px;border:1px solid var(--rule);border-radius:8px;background:rgb(var(--cm));box-shadow:0 4px 12px var(--shadow);font:700 13px var(--label);white-space:nowrap;pointer-events:none}
+.ctip small{display:block;font-weight:500;color:var(--muted);font-size:11.5px}
+.mapnota{margin:8px 0 0;font:italic 12.5px var(--body,inherit);color:var(--muted);text-align:center}
+.omsrc{margin:10px 0 0;font:600 11px var(--label);color:var(--muted);text-align:right}
+.omsrc a{color:inherit}
+.wxmap[data-vivo="1"] .riserva{display:none}
+.wxmap:not([data-vivo="1"]) .casa-l,.wxmap:not([data-vivo="1"]) .zrow,.wxmap:not([data-vivo="1"]) .mapnota,.wxmap[data-vivo="0"] .omsrc{display:none}
+.wxmap[data-vivo="0"] .itmap .cap{display:none}
+.wxm:has(.wxmap[data-vivo="1"])+.note{display:none}
+.src a{color:inherit;text-decoration:none}
+.src a:hover{text-decoration:underline}
+.mast .old{color:var(--red);font-weight:700;text-decoration:none}
+
+.segn{margin-top:18px;border-top-style:double;border-top-width:4px}
+.segn .segn-n{font:italic 14px var(--body,inherit);color:var(--muted);margin:2px 0 6px}
+.segn ul{list-style:none;margin:0;padding:0}
+.segn li{border-top:1px dotted var(--filo)}
+.segn li a{display:block;padding:9px 0 8px;color:inherit;text-decoration:none}
+.segn li b{display:block;font:700 16px/1.3 var(--head)}
+.segn li small{display:block;margin-top:3px;font:600 12px var(--label);color:var(--muted);letter-spacing:.02em}
+.segn li b::after{content:" ↗";color:var(--c);font-weight:400}
+
+/* nomi */
+.term.nome{color:var(--ink);text-decoration:underline dotted;text-decoration-color:var(--term);text-decoration-thickness:2.5px;text-underline-offset:4px}
+.pop .k{margin:0 0 2px;font:700 11px var(--label);letter-spacing:.1em;text-transform:uppercase;color:var(--red)}
+/* testata compatta */
+.mast h1{font-size:clamp(30px,8.6vw,64px);margin:0 0 6px;white-space:nowrap}
+.mast .line{border-bottom:4px double var(--rule);font-size:11px}
+.prima .hero .ph.big{margin-top:2px}
+/* meteo, prima le tue città */
+
+
+.wxmap .casa.kick{margin-top:4px}
+.wxmap .casa-l li .lu{font-size:19px}
+/* musica */
+.muscar{margin:6px 0 16px}.box-mus{margin:0;padding-bottom:6px}
+.usc,.clas{list-style:none;margin:6px 0 0;padding:0}
+.usc li{display:grid;grid-template-columns:62px 1fr;column-gap:10px;padding:7px 0;border-bottom:1.5px dotted var(--muted)}
+.usc li i{grid-row:span 2;font:700 10px var(--label);letter-spacing:.08em;text-transform:uppercase;color:var(--muted);align-self:center}
+.usc li b{font-family:var(--head);font-size:17px}.usc li span{font-style:italic}
+.clas{counter-reset:c}.clas li{counter-increment:c;display:grid;grid-template-columns:30px 1fr auto;column-gap:8px;padding:6px 0;border-bottom:1.5px dotted var(--muted)}
+.clas li::before{content:counter(c);grid-row:span 2;font:900 22px var(--head);align-self:center}
+.clas li b{font-family:var(--head);font-size:16px}.clas li span{grid-column:2;color:var(--muted);font-size:14px}.clas li em{grid-row:1/span 2;grid-column:3;align-self:center;font:700 10px var(--label);color:var(--red);text-transform:uppercase}
+
+.muscar .dots{display:flex!important}
+.muscar .track{align-items:start}
+
+.wxmap .gday .casa,.wxmap .gday .casa-l{display:none!important}
+.wxmap:not([data-vivo="1"]) .casa2{display:none}
+.casa2{margin:0 0 12px}.casa2 .kick{margin:0 0 6px}
+.c2row{display:grid;grid-template-columns:1fr 1fr;gap:10px}
+.c2{display:grid;grid-template-columns:auto 1fr;column-gap:8px;align-items:center;border:1px solid var(--rule);border-radius:10px;padding:8px 10px}
+.c2 i{grid-column:1/-1;font:700 10.5px var(--label);font-style:normal;letter-spacing:.08em;text-transform:uppercase;color:var(--muted);margin-bottom:4px}
+.c2 .ic{grid-row:span 2}.c2 .ic svg{width:30px;height:30px}
+.c2 b{font:800 19px var(--label)}.c2 small{grid-column:2;font-size:13px;color:var(--muted);line-height:1.2}
+.wxmap .gday .avv{margin-top:10px}
+.muscar{margin:16px 0 6px}
+
+/* meteo in uno schermo: mappa a sinistra, Nord/Centro/Sud in colonna a destra */
+.wxmap{display:grid;grid-template-columns:minmax(0,1fr) 96px;column-gap:10px;align-items:start}
+.wxmap>*{grid-column:1/-1}
+.wxmap .casa2{grid-row:1}.wxmap .wxtab{grid-row:2;margin-bottom:4px}
+.wxmap .mapbox{grid-column:1;grid-row:3;margin:0;max-width:none}
+.wxmap .zrow{grid-column:2;grid-row:3;grid-template-columns:1fr;gap:8px;margin:0;align-self:center}
+.wxmap .mapnota{grid-row:4;text-align:left;margin-top:4px}
+.wxmap .gday{grid-row:5}.wxmap .omsrc{grid-row:6}
+.wxmap .zch b{font-size:15px}
+.muscar{border-top:3px double var(--rule);border-bottom:3px double var(--rule);padding:4px 0 10px;margin:16px 0 6px}
+/* carosello musica come quello della prima pagina, zone meteo senza riquadro in rilievo */
+.muscar{border-top:0;border-bottom:0;margin-bottom:0}
+[data-schede="stampa"] .muscar .card{border-top:3px double var(--rule)}
+.wxmap .zch{background:none;box-shadow:none}
+
+/* copertine */
+.usc li{grid-template-columns:46px 62px 1fr}.usc li .cov{grid-row:span 2}
+.usc li i{grid-column:2}.usc li b,.usc li span:not(.cov){grid-column:3}
+.clas li{grid-template-columns:26px 46px 1fr auto}.clas li .cov{grid-row:span 2;grid-column:2}
+.clas li b{grid-column:3}.clas li span:not(.cov){grid-column:3}.clas li em{grid-column:4}
+.cov{width:46px;height:46px;border-radius:4px;border:1px solid var(--rule);background:var(--soft) center/cover no-repeat;display:grid;place-items:center;font:400 22px var(--gothic);color:var(--paper);align-self:center}
+.cov.on{color:transparent}
+/* meteo: i giorni di Lumezzane sono i tasti */
+.wxmap[data-vivo="1"] .wxtab{display:none}
+.c2{font:inherit;color:var(--ink);background:none;text-align:left;cursor:pointer}
+.c2[aria-pressed="true"]{background:var(--ink);color:var(--paper);border-color:var(--ink)}
+.c2[aria-pressed="true"] i,.c2[aria-pressed="true"] small{color:var(--paper);opacity:.8}
+.casa2 .kick::after{content:" · tocca un giorno per la mappa";color:var(--muted);letter-spacing:.04em;text-transform:none;font-weight:500}
+.wxmap .mapbox{margin-top:8px}
+/* testata: S e C nuove, un po' piu marcata */
+.gc{font-family:"Manufacturing Consent",var(--gothic);font-size:1.02em}
+.mast h1{-webkit-text-stroke:.7px currentColor}
+.pghead span,.folio .fn,.fine .h,.mh .g{-webkit-text-stroke:.35px currentColor}
+.c2[aria-pressed="true"] .ic{color:var(--paper)}.c2[aria-pressed="true"] .ic svg *{fill:none}
+
+/* musica: sottotitolo sotto l'occhiello */
+.box-mus .sotto{margin:2px 0 4px;font-family:var(--head);font-weight:700;font-size:17px}
+/* testata: piu grande, I nuova */
+.mast h1{font-size:calc((min(100vw,620px) - 44px) / 9.6);letter-spacing:-.01em}
+
+/* gerenza */
+.gerenza{margin-top:4px;padding-top:4px}
+.gerenza .kick{color:var(--red)}
+.gz-row{display:grid;grid-template-columns:1fr 1fr;gap:0;margin-top:6px;border-bottom:1px solid var(--rule)}
+.gz-b{display:flex;flex-direction:column;gap:2px;padding:8px 0 10px;text-decoration:none;color:var(--ink)}
+.gz-b+.gz-b{border-left:1px solid var(--rule);padding-left:12px}
+.gz-b i{font:800 10.5px var(--label);font-style:normal;letter-spacing:.1em;text-transform:uppercase;color:var(--muted)}
+.gz-b b{font-family:var(--head);font-size:17px;line-height:1.2}
+.gz-link{display:flex;justify-content:space-between;align-items:center;padding:9px 0 14px}
+.gz-link a,.gz-link button{font:700 12.5px var(--label);color:var(--red);text-decoration:none;background:none;border:0;padding:0;cursor:pointer}
+.gz-link button{color:var(--ink)}
+
+.mast .ult{color:var(--red);font-weight:700}
+@media (max-width:699px){.pghead{flex-direction:row;align-items:baseline;gap:8px}.pghead h2{font-size:24px}.pghead span{font-size:13px;line-height:1;white-space:nowrap;flex:none}}
+</style>
+<script>try{var t=localStorage.getItem("corriere-tema");if(t)document.documentElement.setAttribute("data-theme",t);var z=localStorage.getItem("corriere-testo");if(z)document.documentElement.setAttribute("data-testo",z)}catch(e){}</script>
+</head>
+<body>
+<main class="book" id="book" data-ed="2027-01-02-mattina" data-edl="mattina di sabato 2 gennaio" data-arch="1"><section class="page pri" data-name="Prima pagina"><div class="in"><header class="mast"><h1><span class="gc">I</span>l <span class="gc">C</span>orriere dello <span class="gc">S</span>teruz</h1><div class="line"><span>Sabato 2 gennaio 2027 · Mattina</span><a class="old" href="../index.html">Edizione passata · vai all'ultima →</a></div></header><div class="prima"><article class="card hero mon"><img class="ph big" src="https://www.aljazeera.com/wp-content/uploads/2027/01/ap_6b3861dcb92c0-1798857180.jpg?resize=1920%2C1440" alt="L&#x27;attacco all&#x27;Iran nella notte (foto AP via Al Jazeera)" loading="lazy" referrerpolicy="no-referrer" onerror="var c=this.closest('.lead');if(c)c.classList.remove('wf');(this.closest('.lp')||this).remove()"><div class="kick">Mondo · Guerra in Iran</div><h2>Usa e Israele attaccano di nuovo l&#x27;Iran: colpito l&#x27;edificio dove si cercava la Guida Suprema</h2><p class="deck">Raid nella notte su almeno 11 città. Trump: «L&#x27;operazione è tutt&#x27;altro che conclusa». Non c&#x27;è conferma della morte di Mojtaba Khamenei.</p><p class="drop">Poco prima della mezzanotte italiana tra venerdì e sabato gli Stati Uniti e Israele hanno lanciato un attacco su larga scala contro l&#x27;Iran, con missili, aerei e droni. Secondo la tv di Stato iraniana ci sono state esplosioni in circa 11 città, tra cui Teheran, Qom, Karaj e Mashhad; Israele ha chiamato l&#x27;operazione «True Alliance». L&#x27;esercito israeliano dice di aver colpito «centinaia di obiettivi militari»: rampe di lancio, depositi di armi, <span class="term" role="button" tabindex="0" data-d="Radar e missili che servono ad abbattere aerei, droni e missili nemici.">difese aeree</span> e comandanti. Secondo ANSA sarebbe stato colpito di nuovo anche il sito nucleare di <span class="term" role="button" tabindex="0" data-d="Un impianto nucleare iraniano costruito dentro una montagna, vicino a Qom." data-x="Fordow serve ad arricchire l&#x27;uranio, cioè a renderlo adatto alle centrali o, a livelli più alti, a una bomba. È scavato sotto decine di metri di roccia proprio per resistere ai bombardamenti. Era già stato bombardato dagli Stati Uniti nel giugno 2025.">Fordow</span>.</p><p>Secondo i siti americani Fox News e Axios, che citano funzionari senza nome, Israele ha cercato di uccidere a Mashhad la <span class="term" role="button" tabindex="0" data-d="La massima carica dell&#x27;Iran, sopra il presidente: comanda le forze armate e ha l&#x27;ultima parola sulle scelte importanti." data-x="In Iran il presidente viene eletto, ma il vero potere è della Guida Suprema, un religioso che resta in carica a vita. Controlla esercito, Pasdaran, giustizia e tv di Stato, e decide sulla politica estera e sul nucleare. Per questo colpirla significa provare a decapitare il regime.">Guida Suprema</span> <span class="term nome" role="button" tabindex="0" data-d="Guida Suprema dell&#x27;Iran, figlio di Ali Khamenei, che secondo Al Jazeera è stato ucciso il 28 febbraio 2026, all&#x27;inizio della guerra.">Mojtaba Khamenei</span>: l&#x27;edificio è stato abbattuto, ma non c&#x27;è nessuna conferma ufficiale della sua morte. Il presidente americano <span class="term nome" role="button" tabindex="0" data-d="Presidente degli Stati Uniti, del Partito repubblicano.">Donald Trump</span> ha detto al New York Times che le probabilità che siano morti Khamenei e il capo dei <span class="term" role="button" tabindex="0" data-d="Le Guardie della rivoluzione, il corpo militare più potente dell&#x27;Iran, fedele alla Guida Suprema.">Pasdaran</span> <span class="term nome" role="button" tabindex="0" data-d="Comandante dei Pasdaran, le Guardie della rivoluzione iraniane.">Ahmad Vahidi</span> sono «50-50 o forse 70-30». Secondo l&#x27;agenzia iraniana Tasnim è stato ucciso <span class="term nome" role="button" tabindex="0" data-d="Politico iraniano, ex capo dei negoziatori sul nucleare e membro del Consiglio supremo di sicurezza nazionale.">Saeed Jalili</span>, con la moglie e il figlio; a Mashhad l&#x27;agenzia Fars parla di 2 morti e 20 feriti, tra cui un bimbo di 2 anni.</p><p>Trump ha scritto sul suo social Truth di aver avuto il «dovere assoluto» di agire e a Fox News ha detto che l&#x27;operazione è «tutt&#x27;altro che conclusa». Il primo ministro israeliano <span class="term nome" role="button" tabindex="0" data-d="Primo ministro di Israele, alla guida di un nuovo governo secondo Sky TG24 e Al Jazeera.">Gadi Eisenkot</span> ha detto che la via diplomatica con Teheran «ha esaurito le sue possibilità» e che lo sforzo «potrebbe essere prolungato». Dall&#x27;Iran il presidente del Parlamento <span class="term nome" role="button" tabindex="0" data-d="Presidente del Parlamento iraniano e capo dei negoziatori di Teheran.">Mohammad Bagher Ghalibaf</span> ha promesso di difendersi «fino all&#x27;ultimo respiro». Negli Stati Uniti il leader democratico alla Camera <span class="term nome" role="button" tabindex="0" data-d="Capo dei deputati del Partito democratico alla Camera degli Stati Uniti.">Hakeem Jeffries</span> presenterà una legge per fermare la guerra, e il deputato democratico <span class="term nome" role="button" tabindex="0" data-d="Deputato del Partito democratico alla Camera degli Stati Uniti.">Ro Khanna</span> prepara una richiesta di <span class="term" role="button" tabindex="0" data-d="La procedura con cui il Congresso americano può mettere sotto accusa il presidente e, alla fine, rimuoverlo.">impeachment</span> contro Trump. La guerra era cominciata il 28 febbraio 2026; la tregua di aprile era saltata l&#x27;8 luglio.</p><p class="src"><a href="https://ansa.it/sito/notizie/mondo/2027/01/02/trump-abbiamo-attaccato-liran.-nel-mirino-la-guida-suprema-mojtaba-khamenei._2b47a11f-84c8-426a-a446-0a3c81645f10.html" target="_blank" rel="noopener">Fonte: ANSA</a></p></article><article class="card spalla mon"><img class="ph" src="https://tg24.sky.it/assets/images/280498434bad4f36009ae1cdf869ae7671ebb3e4/skytg24/it/mondo/2027/01/02/guerra-iran-usa-trump-news-diretta/GettyImages-2263537228.jpg?im=Resize,width=1218" alt="L&#x27;Iran risponde con missili su Israele e sul Golfo. I Pasdaran: «Petroliere bersaglio legittimo da oggi»" loading="lazy" referrerpolicy="no-referrer" onerror="var c=this.closest('.lead');if(c)c.classList.remove('wf');(this.closest('.lp')||this).remove()"><div class="kick">Mondo · Guerra in Iran</div><h3>L&#x27;Iran risponde con missili su Israele e sul Golfo. I Pasdaran: «Petroliere bersaglio legittimo da oggi»</h3><p>Nella notte l&#x27;Iran ha lanciato <span class="term" role="button" tabindex="0" data-d="Missili a lungo raggio che salgono molto in alto e poi ricadono sul bersaglio a grandissima velocità.">missili balistici</span> contro Israele: sirene in tutto il Paese, stato d&#x27;emergenza e attività non essenziali sospese. Il soccorso israeliano <span class="term nome org" role="button" tabindex="0" data-d="Il servizio di soccorso e ambulanze di Israele, l&#x27;equivalente della Croce Rossa.">Magen David Adom</span> ha curato 40 persone, 17 portate in ospedale con ferite lievi. I Pasdaran rivendicano attacchi anche contro Kuwait, Emirati, Qatar e Arabia Saudita, che dice di aver abbattuto 5 missili; Siria e Iraq hanno chiuso lo spazio aereo.</p><p>I Pasdaran hanno annunciato che dalle 17 di oggi ora di Teheran (le 14:30 in Italia) ogni petroliera che attracca ai terminal del Golfo Persico e del Mar d&#x27;Oman sarà considerata un «bersaglio legittimo». Secondo Al Jazeera giovedì il petrolio <span class="term" role="button" tabindex="0" data-d="Il petrolio estratto nel Mare del Nord, il cui prezzo fa da riferimento per i mercati di tutto il mondo." data-x="Quando i giornali dicono «il prezzo del petrolio» di solito intendono il Brent, in dollari al barile (circa 159 litri). Se sale il Brent, dopo qualche settimana salgono anche benzina, gasolio e bollette. Nel 2026, con la guerra e lo Stretto di Hormuz chiuso, è salito di circa il 48%.">Brent</span> ha chiuso a 90,33 dollari al barile, e dallo <span class="term" role="button" tabindex="0" data-d="Il braccio di mare tra Iran e Oman da cui escono le petroliere del Golfo Persico.">Stretto di Hormuz</span> passa circa un quinto del petrolio e del gas liquefatto del mondo. L&#x27;Arabia Saudita chiede a Qatar e Pakistan di riprendere la mediazione; il Regno Unito ha ritirato per ora il personale dall&#x27;Iran.</p><p class="src"><a href="https://www.ansa.it/sito/notizie/mondo/mediooriente/2027/01/02/pasdaran-bersaglio-legittimo-ogni-petroliera-che-si-rifornisce-nel-golfo_9805a4ae-1a69-4cdd-bb50-937c20d9416f.html" target="_blank" rel="noopener">Fonte: ANSA</a></p></article><div class="car boxes"><div class="track"><aside class="card mini"><h5>La parola del giorno</h5><p class="t">Pasdaran</p><p>In persiano vuol dire «guardiani»: sono le Guardie della rivoluzione islamica, un corpo militare nato nel 1979 accanto all&#x27;esercito normale per difendere il regime degli ayatollah. Rispondono direttamente alla Guida Suprema, hanno missili, marina e forze speciali e controllano anche pezzi importanti dell&#x27;economia iraniana. Oggi sono loro a minacciare le petroliere nel Golfo e a rivendicare i missili su Israele.</p></aside><aside class="card mini"><h5>Accadde oggi</h5><p class="t">2 gennaio 1959</p><p>L&#x27;Unione Sovietica lancia Luna 1, la prima sonda costruita dall&#x27;uomo a vincere la gravità terrestre. Doveva colpire la Luna, ma un errore nel puntamento la fece passare a qualche migliaio di chilometri di distanza. Finì in orbita attorno al Sole: per questo fu chiamata il «primo pianeta artificiale».</p></aside></div><div class="dots" aria-hidden="true"></div></div><section class="inside"><h4>Nelle altre pagine</h4><div class="tzs"><button type="button" class="tz loc" data-go="1"><b>2</b><span><i>Lumezzane e Brescia</i>I comuni più giovani del Bresciano: Lumezzane è al 117° posto su 205</span><em>6 notizie</em></button><button type="button" class="tz ita" data-go="2"><b>3</b><span><i>Italia</i>Attacco all&#x27;Iran, Tajani: «Evitare l&#x27;escalation». Stamattina vertice alla Farnesina</span><em>7 notizie</em></button><button type="button" class="tz mon" data-go="3"><b>4</b><span><i>Dal mondo</i>Cuba, gli Usa preparano una possibile seconda ondata di raid</span><em>6 notizie</em></button><button type="button" class="tz tec" data-go="4"><b>5</b><span><i>Tecnologia</i>Nel 2026 quasi 9mila attacchi hacker alle infrastrutture italiane</span><em>4 notizie</em></button><button type="button" class="tz mus" data-go="5"><b>6</b><span><i>Musica</i>«20» di Capo Plaza arriva al settimo disco di platino. Platino anche per «Miria» di 22simba</span><em>1 notizie</em></button><button type="button" class="tz met" data-go="6"><b>7</b><span><i>Meteo</i>Sabato nuvoloso e ventoso, piogge soprattutto al Centro. Domenica più freddo</span><em>Lumezzane domani 1°–5°</em></button></div></section></div><footer class="folio"><span class="fm">Il Corriere dello Steruz · Anno I · N. 129 · Sabato 2 gennaio 2027 · edizione del mattino · Lumezzane (BS)</span></footer></div></section><section class="page loc" data-name="Lumezzane e Brescia" hidden><div class="in"><header class="pghead"><h2>Lumezzane e Brescia</h2><span><span class="gc">C</span>orriere dello <span class="gc">S</span>teruz</span></header><div class="grid"><article class="card lead wf"><div class="lp"><img class="ph" src="https://bsnews.it/wp-content/uploads/2026/12/GIOVANI.jpeg" alt="I comuni più giovani del Bresciano: Lumezzane è al 117° posto su 205" loading="lazy" referrerpolicy="no-referrer" onerror="var c=this.closest('.lead');if(c)c.classList.remove('wf');(this.closest('.lp')||this).remove()"></div><div class="lt"><div class="kick">Lumezzane · Popolazione</div><h3>I comuni più giovani del Bresciano: Lumezzane è al 117° posto su 205</h3><p>BsNews ha messo in classifica i 205 comuni della provincia in base all&#x27;età media dei residenti, con i dati <span class="term" role="button" tabindex="0" data-d="L&#x27;Istituto nazionale di statistica, l&#x27;ente pubblico che conta la popolazione e misura economia e società.">Istat</span> al 1° gennaio 2026. Lumezzane è 117ª: 21.750 abitanti, età media 46,6 anni e 14,9% di minorenni. In valle va meglio Sarezzo (59ª, 44,9 anni), poi Gardone Val Trompia (83ª, 45,6) e Villa Carcina (90ª, 45,8).</p><p>Il comune più giovane è Comezzano-Cizzago, con un&#x27;età media di 40,9 anni, seguito da Castrezzato e Castelcovati (41,3). Brescia città è 106ª con 46,3 anni; la media della provincia, che ha 1.270.594 abitanti, è 45,7 anni con il 15,4% di minorenni.</p><p class="src"><a href="https://bsnews.it/2027/01/02/i-10-comuni-piu-giovani-della-provincia-di-brescia-ecco-la-classifica-completa" target="_blank" rel="noopener">Fonte: BsNews</a></p></div></article><div class="rest"><article class="card "><img class="ph" src="https://www.ilgiorno.it/image-service/view/acePublic/alias/contentid/YmZhNjVhNjEtNzFhOS00/0/dalla-tav-al-mortirolo-cinque-miliardi-su-strade-e-ferrovie.jpg?f=16:9&amp;w=1200&amp;h=675" alt="Raccordo della Valtrompia oltre il 27%: nel Bresciano cantieri per più di 5 miliardi" loading="lazy" referrerpolicy="no-referrer" onerror="var c=this.closest('.lead');if(c)c.classList.remove('wf');(this.closest('.lp')||this).remove()"><div class="kick">Valtrompia · Raccordo autostradale · Storia aperta</div><h3>Raccordo della Valtrompia oltre il 27%: nel Bresciano cantieri per più di 5 miliardi</h3><p>Il Giorno fa il punto sulle grandi opere in provincia, che valgono oltre 5,3 miliardi di euro contando anche i lavori di <span class="term nome org" role="button" tabindex="0" data-d="Rete ferroviaria italiana, la società pubblica che gestisce i binari e le stazioni.">Rfi</span> e <span class="term nome org" role="button" tabindex="0" data-d="La società pubblica che gestisce le strade statali e parte delle autostrade.">Anas</span>. I lavori del <span class="term" role="button" tabindex="0" data-d="Una strada a scorrimento veloce che collega una zona all&#x27;autostrada." data-x="Serve a portare il traffico pesante delle aziende della valle verso l&#x27;autostrada senza passare dai paesi. In Valtrompia è in costruzione il tratto da Concesio a Lumezzane; per arrivare fino a Rodengo, come avevamo scritto, si guarda al 2031 e servono 450 milioni.">raccordo autostradale</span> della Valtrompia hanno superato il 27%.</p><p>L&#x27;alta velocità Brescia Est–Verona dovrebbe entrare in servizio nel primo trimestre del 2027, mentre la variante di Edolo non sarà finita prima del 2029. Il presidente della Provincia <span class="term nome" role="button" tabindex="0" data-d="Presidente della Provincia di Brescia.">Emanuele Moraschini</span> spera nel tunnel del Mortirolo verso la Valtellina, che costerebbe 850 milioni; la Provincia, che gestisce oltre 1.400 km di strade, secondo l&#x27;articolo può investire meno per i tagli legati alla <span class="term" role="button" tabindex="0" data-d="La legge del 2014 che ha ridotto poteri e fondi delle Province.">riforma Delrio</span>.</p><p class="src"><a href="https://www.ilgiorno.it/brescia/cronaca/dalla-tav-al-mortirolo-cinque-709cc871" target="_blank" rel="noopener">Fonte: Il Giorno</a></p></article><article class="card "><img class="ph" src="https://api.gdb.atexcloud.io/image-service/view/acePublic/alias/contentid/1w5s48e3rz9ild9wx7u/0/un-petardo-esploso-foto-d-archivio.webp?f=16%3A9&amp;w=1200" alt="Foto d&#x27;archivio" loading="lazy" referrerpolicy="no-referrer" onerror="var c=this.closest('.lead');if(c)c.classList.remove('wf');(this.closest('.lp')||this).remove()"><div class="kick">Brescia · Capodanno</div><h3>Ragazzo di 12 anni ferito da un petardo a Brescia</h3><p>Nella notte di Capodanno, in città, un ragazzino di 12 anni è rimasto ferito dopo aver acceso un petardo: lo scoppio gli avrebbe provocato una lacerazione all&#x27;inguine ed è stato ricoverato subito. Secondo QuiBrescia le sue condizioni sono gravi; il Giornale di Brescia parla solo del ricovero. In tutta Italia il <span class="term" role="button" tabindex="0" data-d="L&#x27;ufficio del ministero dell&#x27;Interno che guida la Polizia di Stato e coordina le forze dell&#x27;ordine.">Dipartimento della pubblica sicurezza</span> conta un morto e 294 feriti, contro i 283 dell&#x27;anno prima.</p><p class="src"><a href="https://www.quibrescia.it/cronaca/2027/01/01/capodanno-grave-un-12enne-di-brescia-ferito-da-un-petardo/858114/" target="_blank" rel="noopener">Fonte: QuiBrescia</a></p></article><article class="card "><img class="ph" src="https://www.quibrescia.it/photogallery_new/images/2027/01/alessandro-ferrari-morto-a-16-anni-a-passirano-639683.660x368.jpg" alt="Passirano, morto a 16 anni per una leucemia: oggi i funerali di Alessandro Ferrari" loading="lazy" referrerpolicy="no-referrer" onerror="var c=this.closest('.lead');if(c)c.classList.remove('wf');(this.closest('.lp')||this).remove()"><div class="kick">Brescia · Passirano</div><h3>Passirano, morto a 16 anni per una leucemia: oggi i funerali di Alessandro Ferrari</h3><p>Alessandro Ferrari, 16 anni, di Passirano, è morto il 31 dicembre per una <span class="term" role="button" tabindex="0" data-d="Un tumore del sangue che peggiora in pochissimi giorni.">leucemia fulminante</span>. Pochi giorni prima era al mare con la famiglia e aveva notato delle macchie sulla pelle; gli esami fatti al rientro hanno portato alla diagnosi. Studiava all&#x27;istituto professionale Euroscuola di Brescia e praticava arti marziali.</p><p>I funerali sono oggi alle 15: il corteo parte dalla sala del commiato La Franciacorta e arriva alla chiesa parrocchiale di Passirano, dove concelebra <span class="term nome" role="button" tabindex="0" data-d="Il sacerdote che concelebra il funerale.">don Fabio Corazzina</span>.</p><p class="src"><a href="https://www.quibrescia.it/senza-categoria/2027/01/01/passirano-in-lutto-addio-ad-alessandro-ferrari-aveva-solo-16-anni/858129/" target="_blank" rel="noopener">Fonte: QuiBrescia</a></p></article><article class="card "><img class="ph" src="https://www.quibrescia.it/photogallery_new/images/2027/01/generico-dicembre-2026-639682.660x368.jpg" alt="Ponte di Legno, a fuoco la facciata di legno di un condominio" loading="lazy" referrerpolicy="no-referrer" onerror="var c=this.closest('.lead');if(c)c.classList.remove('wf');(this.closest('.lp')||this).remove()"><div class="kick">Brescia · Ponte di Legno</div><h3>Ponte di Legno, a fuoco la facciata di legno di un condominio</h3><p>Ieri verso le 15:15 ha preso fuoco il rivestimento esterno in legno di un complesso di case in via degli Alpini, a Ponte di Legno: circa 20 metri quadrati di facciata. Le fiamme non hanno raggiunto il tetto e non ci sono feriti; sono intervenute quattro squadre dei vigili del fuoco di Brescia, aiutate da quelli di Trento. La causa non è ancora nota.</p><p class="src"><a href="https://www.quibrescia.it/cronaca/2027/01/01/fiamme-a-ponte-di-legno-a-fuoco-un-condominio/858110/" target="_blank" rel="noopener">Fonte: QuiBrescia</a></p></article><article class="card "><div class="kick">Brescia · Chiari</div><h3>Chiari, spara in aria durante la festa di Capodanno: era una pistola giocattolo</h3><p>Pochi minuti dopo la mezzanotte, al «Capodanno Clarense», un uomo di 25 anni di Chiari ha sparato diversi colpi in aria vicino a una gelateria, non lontano dal palco. L&#x27;hanno segnalato i volontari della Croce Bianca e due pattuglie della Polizia locale lo hanno disarmato: la pistola era un giocattolo, ma per il comandante <span class="term nome" role="button" tabindex="0" data-d="Comandante della Polizia locale di Chiari; l&#x27;articolo non dà il nome di battesimo.">Amatruda</span> era «difficilmente distinguibile da una autentica». Sarà segnalato all&#x27;<span class="term" role="button" tabindex="0" data-d="I magistrati (pm e giudici) che decidono se un fatto è reato.">autorità giudiziaria</span>.</p><p class="src"><a href="https://www.quibrescia.it/cronaca/2027/01/01/chiari-spara-in-aria-con-una-pistola-ma-e-un-giocattolo/858096/" target="_blank" rel="noopener">Fonte: QuiBrescia</a></p></article></div></div><footer class="folio"><span class="fm">Il Corriere dello Steruz · Anno I · N. 129 · Sabato 2 gennaio 2027 · edizione del mattino · Lumezzane (BS)</span></footer></div></section><section class="page ita" data-name="Italia" hidden><div class="in"><header class="pghead"><h2>Italia</h2><span><span class="gc">C</span>orriere dello <span class="gc">S</span>teruz</span></header><div class="grid"><article class="card lead wf"><div class="lp"><img class="ph" src="https://tg24.sky.it/assets/images/c26d8acb3387e0af5c68d04baf39704693004e2f/skytg24/it/politica/video/2026/12/28/1150078_1798448369386_thumb_494.0000001_1798449222802.jpg?im=Resize,width=1218" alt="Attacco all&#x27;Iran, Tajani: «Evitare l&#x27;escalation». Stamattina vertice alla Farnesina" loading="lazy" referrerpolicy="no-referrer" onerror="var c=this.closest('.lead');if(c)c.classList.remove('wf');(this.closest('.lp')||this).remove()"></div><div class="lt"><div class="kick">Italia · Esteri</div><h3>Attacco all&#x27;Iran, Tajani: «Evitare l&#x27;escalation». Stamattina vertice alla Farnesina</h3><p>Dopo l&#x27;attacco di Usa e Israele, il ministro degli Esteri <span class="term nome" role="button" tabindex="0" data-d="Vicepremier e ministro degli Esteri, segretario di Forza Italia." data-x="Guida Forza Italia dopo la morte di Silvio Berlusconi nel 2023 ed è uno dei due vicepresidenti del Consiglio del governo Meloni. Come ministro degli Esteri segue i rapporti con gli altri Paesi e la sicurezza degli italiani all&#x27;estero.">Antonio Tajani</span> ha invitato «tutte le parti a evitare ulteriori escalation». L&#x27;ambasciata italiana a Teheran conferma forti esplosioni in città ed è in contatto con gli italiani registrati in Iran; l&#x27;<span class="term" role="button" tabindex="0" data-d="L&#x27;ufficio della Farnesina che segue gli italiani all&#x27;estero durante guerre, disastri e attentati.">Unità di crisi</span> segue la situazione.</p><p>Ieri sera Tajani ha sentito la presidente del Consiglio <span class="term nome" role="button" tabindex="0" data-d="Presidente del Consiglio, leader di Fratelli d&#x27;Italia.">Giorgia Meloni</span>. Secondo una nota della <span class="term" role="button" tabindex="0" data-d="Il ministero degli Esteri, chiamato così dal palazzo di Roma dove ha sede.">Farnesina</span>, stamattina alle 9.30 c&#x27;è una videoconferenza con tutti gli ambasciatori italiani in Medio Oriente.</p><p class="src"><a href="https://www.adnkronos.com/internazionale/esteri/tajani-meloni-attacco-iran_2iFd6SvBlVq4Rt5BthKmFF" target="_blank" rel="noopener">Fonte: Adnkronos</a></p></div></article><div class="rest"><article class="card "><img class="ph" src="https://www.ansa.it/webimages/img_1280x720/2026/12/21/c28369e47a22969275ea740e2c4daab3.jpg" alt="Primarie del centrosinistra, Pd e M5s vanno avanti qualunque cosa decida la Consulta" loading="lazy" referrerpolicy="no-referrer" onerror="var c=this.closest('.lead');if(c)c.classList.remove('wf');(this.closest('.lp')||this).remove()"><div class="kick">Italia · Politica</div><h3>Primarie del centrosinistra, Pd e M5s vanno avanti qualunque cosa decida la Consulta</h3><p>Pd e M5s terranno le <span class="term" role="button" tabindex="0" data-d="Votazioni aperte agli elettori per scegliere il candidato di un partito o di una coalizione." data-x="Si vota ai gazebo o online, di solito pagando un piccolo contributo. Il centrosinistra le usa da anni: stavolta servirebbero a scegliere chi sfiderà Giorgia Meloni per Palazzo Chigi alle prossime elezioni politiche.">primarie</span> del centrosinistra anche se la <span class="term" role="button" tabindex="0" data-d="La Corte costituzionale, che controlla se le leggi rispettano la Costituzione.">Consulta</span> cambierà la legge elettorale: se cancellerà l&#x27;obbligo di indicare il candidato premier, vogliono comunque far scegliere agli elettori chi sfiderà <span class="term nome" role="button" tabindex="0" data-d="Presidente del Consiglio, leader di Fratelli d&#x27;Italia.">Giorgia Meloni</span>. Secondo Repubblica il presidente della Corte <span class="term nome" role="button" tabindex="0" data-d="Presidente della Corte costituzionale.">Francesco Viganò</span> ha fatto capire che la decisione arriverà a metà febbraio.</p><p>Il primo turno sarebbe probabilmente il 28 febbraio o il 7 marzo, con l&#x27;eventuale <span class="term" role="button" tabindex="0" data-d="Il secondo turno tra i due più votati, quando nessuno ha vinto al primo.">ballottaggio</span> due settimane dopo; le regole si discutono dopo l&#x27;Epifania. <span class="term nome org" role="button" tabindex="0" data-d="Alleanza Verdi e Sinistra, partito di sinistra ed ecologista.">Avs</span> e <span class="term nome org" role="button" tabindex="0" data-d="Partito liberale ed europeista.">Più Europa</span> sono contrari alle primarie e aspettano le regole. Secondo ANSA un duello finale tra <span class="term nome" role="button" tabindex="0" data-d="Segretaria del Partito democratico.">Elly Schlein</span> e <span class="term nome" role="button" tabindex="0" data-d="Presidente del Movimento 5 Stelle, ex presidente del Consiglio.">Giuseppe Conte</span> è ormai improbabile; <span class="term nome" role="button" tabindex="0" data-d="Leader di Italia Viva, ex presidente del Consiglio.">Matteo Renzi</span> dice: «Se serve, ci sono».</p><p class="src"><a href="https://ansa.it/sito/notizie/politica/2027/01/01/verso-le-primarie-pd-e-5s-avanti-al-di-la-della-consulta_0ee8943f-d48d-40f2-bd53-aa76e29f2670.html" target="_blank" rel="noopener">Fonte: ANSA</a></p></article><article class="card "><div class="kick">Italia · Politica</div><h3>È morto Ettore Salvini, il padre del leader della Lega</h3><p>Ieri è morto a 81 anni, al Policlinico di Milano, Ettore Salvini, padre del vicepremier e leader della <span class="term nome org" role="button" tabindex="0" data-d="Partito della destra nato nel Nord, al governo con Fratelli d&#x27;Italia e Forza Italia.">Lega</span> <span class="term nome" role="button" tabindex="0" data-d="Vicepresidente del Consiglio, ministro delle Infrastrutture e segretario della Lega.">Matteo Salvini</span>. Sui social il figlio lo ha salutato con un messaggio che comincia con «Ciao papà» e finisce con «A Dio, papà». La presidente del Consiglio <span class="term nome" role="button" tabindex="0" data-d="Presidente del Consiglio, leader di Fratelli d&#x27;Italia.">Giorgia Meloni</span> si è detta vicina al suo «amico» Salvini, e sono arrivati messaggi di cordoglio da tutta la politica.</p><p class="src"><a href="https://www.agi.it/politica/news/2027-01-01/matteo-salvini-morte-padre-40775588/" target="_blank" rel="noopener">Fonte: AGI</a></p></article><article class="card "><img class="ph" src="https://www.ansa.it/webimages/img_1280x720/2026/12/31/8bac6be861a0830759225f2e7b5c5ad2.jpg" alt="Rave di Capodanno a Bologna, 26 agenti feriti. Il sindaco Lepore attacca il Viminale" loading="lazy" referrerpolicy="no-referrer" onerror="var c=this.closest('.lead');if(c)c.classList.remove('wf');(this.closest('.lp')||this).remove()"><div class="kick">Italia · Cronaca</div><h3>Rave di Capodanno a Bologna, 26 agenti feriti. Il sindaco Lepore attacca il Viminale</h3><p>Dalla notte tra il 30 e il 31 dicembre centinaia di persone occupano l&#x27;ex area militare Stamoto, nella periferia di Bologna, per un <span class="term" role="button" tabindex="0" data-d="Una festa abusiva con musica elettronica, spesso in capannoni o terreni occupati, che dura giorni.">rave</span> abusivo ancora in corso ieri sera. La polizia ha provato a sgomberare con una ruspa e gli idranti, ma è stata respinta con bombe carta e barricate: 26 agenti feriti e oltre 200 persone identificate.</p><p>Il sindaco <span class="term nome" role="button" tabindex="0" data-d="Sindaco di Bologna, del Pd.">Matteo Lepore</span> accusa il <span class="term" role="button" tabindex="0" data-d="Il ministero dell&#x27;Interno, che guida la polizia.">Viminale</span>: «Se lo Stato non riesce neanche a difendere le proprie caserme c&#x27;è da preoccuparsi». Il ministro dell&#x27;Interno <span class="term nome" role="button" tabindex="0" data-d="Ministro dell&#x27;Interno del governo Meloni.">Matteo Piantedosi</span> ha espresso solidarietà ai feriti, mentre <span class="term nome" role="button" tabindex="0" data-d="Capogruppo di Fratelli d&#x27;Italia alla Camera.">Galeazzo Bignami</span> chiede al Comune di smettere di tollerare le occupazioni.</p><p class="src"><a href="https://www.ansa.it/sito/notizie/cronaca/2027/01/01/rave-con-scontri-e-polemiche-lepore-attacca-il-viminale_7c5964aa-f2d9-406f-9ed6-7a04db3afcc4.html" target="_blank" rel="noopener">Fonte: ANSA</a></p></article><article class="card "><div class="kick">Italia · Capodanno</div><h3>Botti, in tutta Italia 294 feriti e due morti. Armi sequestrate: circa 450 contro 15</h3><p>Secondo il <span class="term" role="button" tabindex="0" data-d="L&#x27;ufficio del ministero dell&#x27;Interno che guida la Polizia di Stato e coordina le forze dell&#x27;ordine.">Dipartimento della pubblica sicurezza</span>, a Capodanno i feriti in Italia sono stati 294 (283 l&#x27;anno prima): 31 gravi, 54 ricoverati, 57 minorenni e 9 colpiti da armi da fuoco. Ad Acquaviva delle Fonti (Bari) un 17enne colpito alla testa da un proiettile è in terapia intensiva; a Macerata un 48enne ha perso una mano.</p><p>Ci sono due morti: a Pompei un uomo di 28 anni ucciso da un petardo che, secondo una prima ricostruzione, gli è esploso tra le mani, e un 49enne caduto dal balcone del terzo piano a Marzocca di Senigallia, dopo i festeggiamenti. Le armi sequestrate, comprese quelle a salve o a gas, sono circa 450 contro le 15 dell&#x27;anno prima; 338 denunciati e 36 arrestati.</p><p class="src"><a href="https://www.ansa.it/sito/notizie/cronaca/2027/01/01/trecento-i-feriti-nella-notte-di-capodanno.-boom-di-armi-da-sparo-sequestrate_04db9ebf-42a9-42cb-9514-2fbe500033f4.html" target="_blank" rel="noopener">Fonte: ANSA</a></p></article><article class="card "><img class="ph" src="https://www.ansa.it/webimages/img_1280x720/2027/1/1/c17bf47aac46a5bf8412efd851e67226.jpg" alt="Cagliari, chiama il 112 e dice di aver ucciso la moglie" loading="lazy" referrerpolicy="no-referrer" onerror="var c=this.closest('.lead');if(c)c.classList.remove('wf');(this.closest('.lp')||this).remove()"><div class="kick">Italia · Cronaca</div><h3>Cagliari, chiama il 112 e dice di aver ucciso la moglie</h3><p>Ieri sera alle 20:30 un uomo di 48 anni ha chiamato il 112 dicendo di aver ucciso la moglie, anche lei di 48 anni, nella loro casa di via Madre Anna di Gesù, nel quartiere Genneruxi, «al culmine di una lite». Secondo una prima ricostruzione la donna sarebbe stata strangolata. L&#x27;uomo è stato <span class="term" role="button" tabindex="0" data-d="Trattenuto dalla polizia perché sospettato di un reato grave; poi un giudice decide se resta in carcere.">fermato</span> e portato in questura; l&#x27;autopsia è prevista nei prossimi giorni. Secondo quanto si sa, non risultano denunce precedenti sulla coppia.</p><p class="src"><a href="https://ansa.it/sito/notizie/cronaca/2027/01/01/uomo-chiama-il-112-e-confessa-di-aver-ucciso-la-moglie-a-cagliari_5c1e1f13-3337-4b2c-9746-ad8ca76480f6.html" target="_blank" rel="noopener">Fonte: ANSA</a></p></article><article class="card "><img class="ph" src="https://www.ansa.it/webimages/img_1280x720/2026/1/6/ccad4664c12a38cf508f8f8a45b57086.jpg" alt="Maltempo, allerta arancione oggi in cinque regioni" loading="lazy" referrerpolicy="no-referrer" onerror="var c=this.closest('.lead');if(c)c.classList.remove('wf');(this.closest('.lp')||this).remove()"><div class="kick">Italia · Maltempo</div><h3>Maltempo, allerta arancione oggi in cinque regioni</h3><p>Una perturbazione atlantica arrivata ieri sera al Nord-Ovest raggiunge oggi il Centro e parte del Sud, con piogge insistenti sul lato occidentale dell&#x27;<span class="term" role="button" tabindex="0" data-d="La catena di montagne che attraversa l&#x27;Italia da nord a sud.">Appennino</span> e venti fortissimi, fino a tempesta sui crinali. La Protezione civile ha dato l&#x27;<span class="term" role="button" tabindex="0" data-d="Il secondo livello di allarme su tre: fenomeni forti, con possibili danni e pericoli per le persone.">allerta arancione</span> in parte di Emilia-Romagna, Toscana, Lazio, Abruzzo e Molise, e quella gialla in altre dieci regioni, tra cui Campania, Umbria e Marche.</p><p class="src"><a href="https://www.ansa.it/sito/notizie/cronaca/2027/01/01/in-arrivo-perturbazione-su-gran-parte-del-paese-allerta-arancione-in-5-regioni_2b221595-49fd-4c92-a872-4c48a8205627.html" target="_blank" rel="noopener">Fonte: ANSA</a></p></article></div></div><footer class="folio"><span class="fm">Il Corriere dello Steruz · Anno I · N. 129 · Sabato 2 gennaio 2027 · edizione del mattino · Lumezzane (BS)</span></footer></div></section><section class="page mon" data-name="Dal mondo" hidden><div class="in"><header class="pghead"><h2>Dal mondo</h2><span><span class="gc">C</span>orriere dello <span class="gc">S</span>teruz</span></header><div class="grid"><article class="card lead wf"><div class="lp"><img class="ph" src="https://tg24.sky.it/assets/images/907b9d61b8c05a19ea0a678b1f869b0ae27da72b/skytg24/it/mondo/2027/01/02/cuba-attacco-usa-news-diretta/cuba-raid-usa-ansa.jpg?im=Resize,width=1218" alt="Cuba, gli Usa preparano una possibile seconda ondata di raid" loading="lazy" referrerpolicy="no-referrer" onerror="var c=this.closest('.lead');if(c)c.classList.remove('wf');(this.closest('.lp')||this).remove()"></div><div class="lt"><div class="kick">Mondo · Cuba</div><h3>Cuba, gli Usa preparano una possibile seconda ondata di raid</h3><p>Ieri si era rimasti a Trump che parlava di trattative con Cuba, smentite dall&#x27;Avana. Secondo il Wall Street Journal, che cita funzionari americani, gli Stati Uniti stanno schierando mezzi militari per una possibile seconda ondata di raid, se <span class="term nome" role="button" tabindex="0" data-d="Presidente degli Stati Uniti.">Donald Trump</span> la ordinerà; per ora preferirebbe la diplomazia. Il primo raid, il 28 dicembre, ha colpito un impianto del porto dell&#x27;Avana dove, hanno ammesso le autorità cubane, si facevano droni «a scopo difensivo».</p><p>Trump ha detto di aver incaricato il segretario di Stato <span class="term nome" role="button" tabindex="0" data-d="Segretario di Stato degli Stati Uniti, cioè il ministro degli Esteri.">Marco Rubio</span> di «presentare le nostre condizioni»: secondo una fonte, Rubio ha parlato con il nipote di <span class="term nome" role="button" tabindex="0" data-d="Ex presidente di Cuba, fratello di Fidel Castro.">Raúl Castro</span>, ma la telefonata è stata breve e senza risultati. Secondo Il Post, Trump ha anche chiesto al procuratore generale <span class="term nome" role="button" tabindex="0" data-d="Procuratore generale degli Stati Uniti, cioè il ministro della Giustizia.">Todd Blanche</span> di cercare chi sostiene il regime cubano usando il <span class="term" role="button" tabindex="0" data-d="Una legge americana del 1954 che metteva fuori legge il Partito comunista." data-x="Fu firmata dal presidente Dwight Eisenhower negli anni della paura del comunismo e prevedeva fino a 5 anni di carcere. Non è quasi mai stata usata e, secondo molti esperti, viola il Primo emendamento, la parte della Costituzione americana che protegge la libertà di espressione.">Communist Control Act</span>.</p><p class="src"><a href="https://tg24.sky.it/mondo/2027/01/02/cuba-attacco-usa-news-diretta" target="_blank" rel="noopener">Fonte: Sky TG24</a></p></div></article><div class="rest"><article class="card "><img class="ph" src="https://www.ansa.it/webimages/img_1280x720/2026/12/7/4d7d4e367ce40a9f072a18ac9c1a8b5e.jpg" alt="Lula attacca Putin e Trump: «Falsi pretesti per le guerre»" loading="lazy" referrerpolicy="no-referrer" onerror="var c=this.closest('.lead');if(c)c.classList.remove('wf');(this.closest('.lp')||this).remove()"><div class="kick">Mondo · Brasile</div><h3>Lula attacca Putin e Trump: «Falsi pretesti per le guerre»</h3><p>Il presidente del Brasile <span class="term nome" role="button" tabindex="0" data-d="Presidente del Brasile, leader della sinistra brasiliana.">Luiz Inácio Lula da Silva</span> ha accusato <span class="term nome" role="button" tabindex="0" data-d="Presidente della Russia.">Vladimir Putin</span> e <span class="term nome" role="button" tabindex="0" data-d="Presidente degli Stati Uniti.">Donald Trump</span> di usare falsi pretesti per fare le guerre: la «menzogna di Trump e Israele per invadere l&#x27;Iran» sarebbe uguale a quella di Putin sull&#x27;Ucraina. Ha ricordato l&#x27;invasione dell&#x27;Iraq del 2003 e ha detto che la chiusura di Hormuz e il caro carburanti colpiscono i più poveri.</p><p>Lula ha chiesto risultati al <span class="term" role="button" tabindex="0" data-d="L&#x27;organo delle Nazioni Unite che decide su guerre e sanzioni; Usa, Russia, Cina, Francia e Regno Unito hanno il diritto di veto.">Consiglio di sicurezza dell&#x27;Onu</span> e ha raccontato una telefonata di circa 40 minuti, il 29 dicembre, con il presidente cubano <span class="term nome" role="button" tabindex="0" data-d="Presidente di Cuba.">Miguel Díaz-Canel</span>. Ha parlato in una diretta online pubblicata poco dopo la mezzanotte: dal testo non è chiaro se si riferisse già all&#x27;attacco di stanotte.</p><p class="src"><a href="https://www.ansa.it/sito/notizie/mondo/americalatina/2027/01/02/lula-attacca-putin-e-trump-falsi-pretesti-per-le-guerre_d1177b94-b5f6-45c6-8344-2d06b3b4ca55.html" target="_blank" rel="noopener">Fonte: ANSA</a></p></article><article class="card "><img class="ph" src="https://tg24.sky.it/assets/images/38aeb60894d93da8eb53daed9c052f3697e5f2e5/skytg24/it/mondo/2027/01/01/papa-angelus-mozambico/GettyImages-2311848958.jpg?im=Resize,width=1218" alt="Il papa: «Profondo dolore» per i cristiani uccisi in Mozambico" loading="lazy" referrerpolicy="no-referrer" onerror="var c=this.closest('.lead');if(c)c.classList.remove('wf');(this.closest('.lp')||this).remove()"><div class="kick">Mondo · Mozambico</div><h3>Il papa: «Profondo dolore» per i cristiani uccisi in Mozambico</h3><p>All&#x27;<span class="term" role="button" tabindex="0" data-d="La preghiera che il papa recita con i fedeli a mezzogiorno la domenica e nei giorni di festa, affacciato su piazza San Pietro.">Angelus</span> di Capodanno <span class="term nome" role="button" tabindex="0" data-d="Robert Francis Prevost, papa dal maggio 2025, il primo nato negli Stati Uniti.">papa Leone XIV</span> ha espresso «profondo dolore» per gli attacchi contro le comunità cristiane del nord del Mozambico, che hanno causato decine di morti e molti <span class="term" role="button" tabindex="0" data-d="Persone costrette a lasciare la propria casa per guerre o disastri, restando però nel loro Paese.">sfollati</span>. Ha pregato per i morti e per la liberazione di chi è ancora sotto sequestro, e ha chiesto alle autorità di tutelare «il diritto di tutti alla vita e alla libertà religiosa».</p><p class="src"><a href="https://tg24.sky.it/mondo/2027/01/01/papa-angelus-mozambico" target="_blank" rel="noopener">Fonte: Sky TG24</a></p></article><article class="card "><div class="kick">Mondo · Giappone</div><h3>Giappone, ai turisti chiederanno: «Intendi rispettare le leggi giapponesi?»</h3><p>Il governo giapponese introdurrà entro l&#x27;anno fiscale 2028 Jesta, un controllo dei visitatori stranieri prima della partenza: nel bilancio 2027 ha 33,9 miliardi di yen, quasi 200 milioni di euro. Sulla scheda d&#x27;arrivo comparirà anche una domanda obbligatoria: «Intendi rispettare le leggi giapponesi?». Chi risponde no avrà altri controlli; chi mente rischia la revoca del visto e fino a 3 anni di carcere.</p><p>La premier <span class="term nome" role="button" tabindex="0" data-d="Prima ministra del Giappone, del Partito liberaldemocratico.">Sanae Takaichi</span> vuole «bloccare gli ingressi indesiderati». Per il sociologo <span class="term nome" role="button" tabindex="0" data-d="Sociologo giapponese.">Shunsuke Tanabe</span> fare la domanda solo agli stranieri non ha base legale e rischia di allontanare i lavoratori qualificati.</p><p class="src"><a href="https://tg24.sky.it/mondo/2027/01/01/visti-giappone-sistema-jesta" target="_blank" rel="noopener">Fonte: Sky TG24</a></p></article><article class="card "><img class="ph" src="https://www.ansa.it/webimages/img_1280x720/2027/1/1/a179670f783cc9b8f59ce31a7e8cae13.jpg" alt="Francia, esplode un falò di Capodanno: una ventina di feriti, sei gravi" loading="lazy" referrerpolicy="no-referrer" onerror="var c=this.closest('.lead');if(c)c.classList.remove('wf');(this.closest('.lp')||this).remove()"><div class="kick">Mondo · Francia</div><h3>Francia, esplode un falò di Capodanno: una ventina di feriti, sei gravi</h3><p>Poco prima della mezzanotte del 31 dicembre è esploso un falò che si stava accendendo a Montataire, circa 40 km a nord di Parigi. Secondo il bilancio provvisorio della <span class="term" role="button" tabindex="0" data-d="L&#x27;ufficio dello Stato che in ogni territorio si occupa di ordine pubblico e sicurezza.">prefettura</span> ci sono circa 20 feriti, 6 gravi e curati negli ospedali di Lille e Parigi per ustioni e traumi; nessuno è in pericolo di vita immediato. Il politico locale <span class="term nome" role="button" tabindex="0" data-d="Politico locale di Montataire.">Oualid Ouabel</span> ha visto persone «avvolte dalle fiamme». La causa potrebbe essere troppo carburante, ma non è confermato; in città i falò a Capodanno sono vietati dal 2022.</p><p class="src"><a href="https://www.ansa.it/sito/notizie/topnews/2027/01/01/francia-esplosione-durante-un-falo-causa-una-ventina-di-feriti_2dd85f0d-379d-4a4c-9a2b-4cc9835f1a20.html" target="_blank" rel="noopener">Fonte: ANSA</a></p></article><article class="card "><img class="ph" src="https://tg24.sky.it/assets/images/03f0e0596cf646107d86a8c5dc7ab1c7102e42bc/skytg24/it/mondo/2027/01/01/germania-morti-botti-capodanno/GettyImages-2312459715.jpg?im=Resize,width=1218" alt="Germania, due morti per i botti di Capodanno" loading="lazy" referrerpolicy="no-referrer" onerror="var c=this.closest('.lead');if(c)c.classList.remove('wf');(this.closest('.lp')||this).remove()"><div class="kick">Mondo · Germania</div><h3>Germania, due morti per i botti di Capodanno</h3><p>Secondo media locali che citano la polizia, un uomo di 39 anni è morto a Saterland, nel nord della Germania, per ferite alla testa, e un giovane di 31 anni è morto a Karstaedt, nel nord-est. A Berlino, secondo il quotidiano <span class="term nome org" role="button" tabindex="0" data-d="Quotidiano popolare tedesco, tra i più diffusi del Paese.">Bild</span>, un appartamento dove si sospetta ci fossero fuochi d&#x27;artificio è stato distrutto dalle esplosioni: chi ci abitava è ferito gravemente e altre 9 persone sono state messe in salvo. La polizia conferma le esplosioni, ma le cause sono da accertare.</p><p class="src"><a href="https://tg24.sky.it/mondo/2027/01/01/germania-morti-botti-capodanno" target="_blank" rel="noopener">Fonte: Sky TG24</a></p></article></div></div><footer class="folio"><span class="fm">Il Corriere dello Steruz · Anno I · N. 129 · Sabato 2 gennaio 2027 · edizione del mattino · Lumezzane (BS)</span></footer></div></section><section class="page tec" data-name="Tecnologia" hidden><div class="in"><header class="pghead"><h2>Tecnologia</h2><span><span class="gc">C</span>orriere dello <span class="gc">S</span>teruz</span></header><div class="grid"><article class="card lead wf"><div class="lp"><img class="ph" src="https://www.ansa.it/webimages/img_1280x720/2026/9/11/f16e4b5084ecc56f6d8d9500a5b57fb5.jpg" alt="Foto d&#x27;archivio" loading="lazy" referrerpolicy="no-referrer" onerror="var c=this.closest('.lead');if(c)c.classList.remove('wf');(this.closest('.lp')||this).remove()"></div><div class="lt"><div class="kick">Tecnologia · Sicurezza informatica</div><h3>Nel 2026 quasi 9mila attacchi hacker alle infrastrutture italiane</h3><p>Secondo il bilancio 2026 della <span class="term" role="button" tabindex="0" data-d="La parte della Polizia di Stato che si occupa di reati informatici e su internet.">Polizia postale</span>, il <span class="term nome org" role="button" tabindex="0" data-d="Centro nazionale anticrimine informatico per la protezione delle infrastrutture critiche, un reparto della Polizia postale.">Cnaipic</span> ha gestito 8.916 attacchi informatici contro le <span class="term" role="button" tabindex="0" data-d="Servizi essenziali per il Paese, come energia, trasporti, ospedali, banche e telecomunicazioni." data-x="Sono i sistemi che, se si fermano, bloccano la vita di tutti: la rete elettrica, gli acquedotti, i treni, i pagamenti. Per questo sono un bersaglio di hacker criminali e di Stati stranieri, anche come arma nella cosiddetta «guerra ibrida». L&#x27;attacco ad A2A di questi giorni è un esempio di colpo a un&#x27;azienda di servizi essenziali.">infrastrutture critiche</span> e diramato 50.445 avvisi. Per questi attacchi ci sono stati 139 denunciati, 4 arresti e 51 perquisizioni. In tutto la Polizia postale ha trattato 47.534 casi, con 261 arresti.</p><p class="src"><a href="https://www.ansa.it/sito/notizie/cronaca/2027/01/02/in-12-mesi-9mila-attacchi-hacker-a-infrastrutture-in-italia-50mila-alert_0ee9fbf7-1fa8-44aa-ab95-072e4bd74980.html" target="_blank" rel="noopener">Fonte: ANSA</a></p></div></article><div class="rest"><article class="card "><div class="kick">Tecnologia · Viaggi</div><h3>Power bank in aereo, dal 1° gennaio non si va oltre i 100 Wh</h3><p>Dal 1° gennaio valgono le nuove regole della <span class="term nome org" role="button" tabindex="0" data-d="L&#x27;associazione internazionale delle compagnie aeree.">Iata</span> sulle merci pericolose: ogni power bank può avere al massimo 100 <span class="term" role="button" tabindex="0" data-d="Wattora, l&#x27;unità che misura quanta energia contiene una batteria." data-x="Si calcola moltiplicando i mAh per la tensione: un power bank da 20.000 mAh a 3,7 volt contiene 74 Wh e si può portare; uno da 30.000 mAh arriva a 111 Wh e non si può più. Il valore in Wh di solito è stampato sulla batteria.">Wh</span>, e non sono più ammessi quelli tra 100 e 160 Wh, che prima passavano con il permesso della compagnia. Se ne possono portare al massimo 2, solo nel bagaglio a mano.</p><p>Non si possono ricaricare a bordo dalle prese del sedile, e durante rullaggio, decollo e atterraggio è vietato usarli per caricare altri dispositivi; le compagnie possono estendere il divieto a tutto il volo, come fa Singapore Airlines.</p><p class="src"><a href="https://www.tomshw.it/smartphone/power-bank-in-aereo-restano-ammessi-entro-100-wh" target="_blank" rel="noopener">Fonte: Tom&#x27;s Hardware</a></p></article><article class="card "><img class="ph" src="https://cdn.tomshw.it/storage/media/2026/12/132505/01-regole-usa-ia-2027.jpg" alt="New York, in vigore la legge che obbliga i giganti dell&#x27;IA a segnalare gli incidenti" loading="lazy" referrerpolicy="no-referrer" onerror="var c=this.closest('.lead');if(c)c.classList.remove('wf');(this.closest('.lp')||this).remove()"><div class="kick">Tecnologia · Intelligenza artificiale</div><h3>New York, in vigore la legge che obbliga i giganti dell&#x27;IA a segnalare gli incidenti</h3><p>Dal 1° gennaio è in vigore nello Stato di New York il RAISE Act, firmato nel dicembre 2025 dalla governatrice <span class="term nome" role="button" tabindex="0" data-d="Governatrice dello Stato di New York, del Partito democratico.">Kathy Hochul</span>. Riguarda gli <span class="term" role="button" tabindex="0" data-d="Le aziende che creano i modelli di intelligenza artificiale più grandi e potenti, come OpenAI, Google o Anthropic.">sviluppatori di frontiera</span>, che devono segnalare allo Stato gli incidenti gravi entro 72 ore e pubblicare una relazione a ogni nuovo modello.</p><p>Le aziende con più di 500 milioni di dollari di ricavi devono anche pubblicare un piano di gestione dei rischi. Le multe vanno da 1 milione di dollari per la prima violazione fino a 3 milioni per le successive.</p><p class="src"><a href="https://www.tomshw.it/business/le-regole-di-new-york-sullia-scattano-il-1-gennaio-ecco-a-chi-si-applicano" target="_blank" rel="noopener">Fonte: Tom&#x27;s Hardware</a></p></article><article class="card "><img class="ph" src="https://www.hwupgrade.it/i/n/Qualcomm-MWC2025_720_1_720_4_720.jpg" alt="Qualcomm, stime di forte calo per i chip degli smartphone" loading="lazy" referrerpolicy="no-referrer" onerror="var c=this.closest('.lead');if(c)c.classList.remove('wf');(this.closest('.lp')||this).remove()"><div class="kick">Tecnologia · Smartphone</div><h3>Qualcomm, stime di forte calo per i chip degli smartphone</h3><p>Secondo le stime dell&#x27;analista <span class="term nome" role="button" tabindex="0" data-d="Analista della società di ricerca SemiAnalysis, esperto di chip.">Sravan Kundojjala</span>, nel 2026 i ricavi di Qualcomm dai <span class="term" role="button" tabindex="0" data-d="I processori che fanno funzionare uno smartphone o un computer.">chip</span> per telefoni Android sarebbero calati del 24% e quelli da Apple del 21%, e nel 2027 andrebbe peggio. Pesano la carenza di memorie, che alza i prezzi dei telefoni, e il passaggio di Apple al suo <span class="term" role="button" tabindex="0" data-d="Il componente che collega il telefono alla rete cellulare.">modem</span> fatto in casa: tra gli iPhone usciti in autunno solo l&#x27;iPhone 18 Pro Max venduto negli Usa usa ancora Qualcomm. L&#x27;amministratore delegato <span class="term nome" role="button" tabindex="0" data-d="Amministratore delegato di Qualcomm.">Cristiano Amon</span> punta ora sui <span class="term" role="button" tabindex="0" data-d="Enormi capannoni pieni di server che fanno funzionare internet e l&#x27;intelligenza artificiale.">data center</span>.</p><p class="src"><a href="https://www.hwupgrade.it/news/web/doppio-colpo-per-qualcomm-ricavi-in-forte-calo-dai-chip-android-e-da-apple_164266.html" target="_blank" rel="noopener">Fonte: HWupgrade</a></p></article></div></div><footer class="folio"><span class="fm">Il Corriere dello Steruz · Anno I · N. 129 · Sabato 2 gennaio 2027 · edizione del mattino · Lumezzane (BS)</span></footer></div></section><section class="page mus" data-name="Musica" hidden><div class="in"><header class="pghead"><h2>Musica</h2><span><span class="gc">C</span>orriere dello <span class="gc">S</span>teruz</span></header><div class="grid"><article class="card lead wf"><div class="lp"><img class="ph" src="https://tvblog.fsn1.your-objectstorage.com/2027/01/4a1e0b50164349418b0c5b9f626bfa0f.webp" alt="«20» di Capo Plaza arriva al settimo disco di platino. Platino anche per «Miria» di 22simba" loading="lazy" referrerpolicy="no-referrer" onerror="var c=this.closest('.lead');if(c)c.classList.remove('wf');(this.closest('.lp')||this).remove()"></div><div class="lt"><div class="kick">Musica · Certificazioni</div><h3>«20» di Capo Plaza arriva al settimo disco di platino. Platino anche per «Miria» di 22simba</h3><p>Nelle ultime <span class="term" role="button" tabindex="0" data-d="I dischi d&#x27;oro e di platino assegnati dalla FIMI in base a vendite e ascolti in streaming." data-x="La FIMI è la federazione delle case discografiche italiane. Dal 2025 un album è d&#x27;oro a 25.000 unità e di platino a 50.000; per i singoli servono 100.000 e 200.000 unità. Un ascolto in streaming vale una piccola frazione di una copia venduta.">certificazioni FIMI</span> del 2026, pubblicate il 29 dicembre, «20» di <span class="term nome" role="button" tabindex="0" data-d="Luca D&#x27;Orso, rapper di Salerno.">Capo Plaza</span>, album uscito nel 2018, arriva al settimo platino: oltre 350.000 unità. Disco di platino anche per «Miria», l&#x27;album di <span class="term nome" role="button" tabindex="0" data-d="Rapper italiano; «Miria» è uscito a settembre 2026.">22simba</span>, e disco d&#x27;oro per il suo singolo «Old Fashion» con <span class="term nome" role="button" tabindex="0" data-d="Rapper italiano.">Promessa</span> e <span class="term nome" role="button" tabindex="0" data-d="Rapper italiano.">Flaco G</span>.</p><p>Nella stessa settimana è d&#x27;oro anche «MMH», il singolo di <span class="term nome" role="button" tabindex="0" data-d="Federico Palana, rapper e cantante torinese.">Fred De Palma</span> con <span class="term nome" role="button" tabindex="0" data-d="Rosa Luini, rapper e cantante milanese.">Rose Villain</span>.</p><p class="src"><a href="https://www.soundsblog.it/post/certificazioni-fimi-settimana-52" target="_blank" rel="noopener">Fonte: Soundsblog</a></p></div></article><div class="rest"></div></div><div class="car muscar"><div class="track"><section class="card box-mus"><div class="kick">Musica · Uscite</div><p class="sotto">Rap italiano · venerdì 18 dicembre</p><ul class="usc"><li><span class="cov" data-img="https://i.scdn.co/image/ab67616d0000b273cf37f734ed26a96b4b7674a8">S</span><i>Album live</i><b>Salmo</b><span>Lebonski Park Live26</span></li><li><span class="cov" data-q="VillaBanks A Controcuore" data-e="song" data-alt="https://www.rapologia.it/wp-content/uploads/2024/05/Villabanks-e1716502169462.jpeg">V</span><i>Singolo</i><b>VillaBanks</b><span>A Controcuore</span></li><li><span class="cov" data-img="https://www.lacasadelrap.com/wp-content/uploads/2026/12/lamante-il-bpolare-g-mineiro-e-il-nuovo-singolo-uscito-venerdi-18-dicembre-2026-copertina.jpg">G</span><i>Singolo</i><b>G.Mineiro</b><span>L&#x27;amante &amp; il bpolare</span></li><li><span class="cov" data-img="https://www.lacasadelrap.com/wp-content/uploads/2026/12/392-kres-e-il-nuovo-singolo-fuori-da-venerdi-18-dicembre-2026-copertina.jpg">K</span><i>Singolo</i><b>Kres</b><span>392</span></li></ul></section><section class="card box-mus"><div class="kick">Musica · Album FIMI</div><p class="sotto">I più venduti · 18–24 dicembre</p><ol class="clas"><li><span class="cov" data-img="https://media.fimi.it/folder_1/17919f592a944ef58e1157e25b6ff032-small.jpg">S</span><b>Purosangue</b><span>Sfera Ebbasta</span><em>▲2</em></li><li><span class="cov" data-img="https://media.fimi.it/folder_10/02417a4fe12198c152f8b965afa05d69.jpg">M</span><b>Christmas</b><span>Michael Bublé</span><em>▲6</em></li><li><span class="cov" data-img="https://media.fimi.it/folder_12/155c67895b5a6ea66ce8a99de83ed469-small.jpg">G</span><b>Tutto è possibile - Atto II</b><span>Geolier</span><em>▲2</em></li><li><span class="cov" data-img="https://media.fimi.it/folder_6/bfa0ac08cc59da32f5394b2fc7d60b57-small.jpg">P</span><b>Replay</b><span>Pinguini Tattici Nucleari</span><em>=</em></li><li><span class="cov" data-img="https://media.fimi.it/folder_1/13bcdcda6d106cc28825e58c28ccc332-small.jpg">N</span><b>Silk Road</b><span>Night Skinny</span><em>▼3</em></li></ol><p class="src">Fonte: FIMI/NIQ, settimana 52</p></section><section class="card box-mus"><div class="kick">Musica · Singoli FIMI</div><p class="sotto">Singoli più ascoltati · 18–24 dicembre</p><ol class="clas"><li><span class="cov" data-img="https://media.fimi.it/folder_10/c9cf84cfeb2f2553605a03a3e43ef9b7.jpg">W</span><b>Last Christmas</b><span>Wham!</span><em>▲3</em></li><li><span class="cov" data-img="https://media.fimi.it/folder_7/ccfcac65b3e5e81849489f0c0213ecc4.jpeg">M</span><b>All I Want for Christmas Is You</b><span>Mariah Carey</span><em>▲1</em></li><li><span class="cov" data-img="https://media.fimi.it/folder_2/abe7d48b5f7ad48aad2d46f09fadc4fa.jpg">B</span><b>Jingle Bell Rock</b><span>Bobby Helms</span><em>▲2</em></li><li><span class="cov" data-img="https://media.fimi.it/folder_14/32d377c8f7d7344d16034203ae87274e.jpg">B</span><b>Rockin&#x27; Around the Christmas Tree</b><span>Brenda Lee</span><em>▲2</em></li><li><span class="cov" data-img="https://media.fimi.it/folder_8/fc10b3a6820861dbaa5f5e84612e39f0.jpg">S</span><b>Snowman</b><span>Sia</span><em>▲2</em></li></ol><p class="src">Fonte: FIMI/NIQ, settimana 52</p></section></div><div class="dots" aria-hidden="true"></div></div><footer class="folio"><span class="fm">Il Corriere dello Steruz · Anno I · N. 129 · Sabato 2 gennaio 2027 · edizione del mattino · Lumezzane (BS)</span></footer></div></section><section class="page met" data-name="Meteo" hidden><div class="in"><header class="pghead"><h2>Meteo</h2><span><span class="gc">C</span>orriere dello <span class="gc">S</span>teruz</span></header><div class="grid wx wxm"><article class="card lead"><div class="kick">La situazione</div><h3>Sabato nuvoloso e ventoso, piogge soprattutto al Centro. Domenica più freddo</h3><p>Oggi una perturbazione porta cielo nuvoloso su gran parte d&#x27;Italia e forti venti di Libeccio, soprattutto sui mari. Piove soprattutto sul lato tirrenico, tra Toscana, Lazio e Campania, con rovesci più forti in serata; neve qua e là sulle Alpi. A Lumezzane e Brescia 3BMeteo prevede pioviggine; in serata peggiora tra la Lombardia orientale e il Nord-Est, con neve sulle Alpi dai 700 metri.</p><p>Domani il tempo resta perturbato e ventoso al Sud, soprattutto in Campania e Sicilia occidentale, mentre al Nord-Ovest arrivano schiarite. Con la Bora sull&#x27;alto Adriatico entra aria più fredda: secondo 3BMeteo può nevicare a quote molto basse tra Emilia-Romagna e Triveneto. Lunedì a Brescia torna il sereno, con la minima sotto zero.</p></article><div class="car wxcar"><div class="track"><article class="card"><div class="kick">Oggi · sabato 2</div><ul class="wxl"><li><span class="ic"><svg class="wx" viewBox="0 0 32 32" aria-hidden="true"><path d="M9 20h14a5 5 0 0 0 0-10 7 7 0 0 0-13 2 4 4 0 0 0-1 8z" fill="none" stroke="currentColor" stroke-width="2" stroke-linejoin="round"/><path d="M11 24l-1.5 4M17 24l-1.5 4M23 24l-1.5 4" stroke="currentColor" stroke-width="2" stroke-linecap="round"/></svg></span><span class="lu">Lumezzane<small>Coperto, pioviggine</small></span><b>2°–8°</b></li><li><span class="ic"><svg class="wx" viewBox="0 0 32 32" aria-hidden="true"><path d="M9 20h14a5 5 0 0 0 0-10 7 7 0 0 0-13 2 4 4 0 0 0-1 8z" fill="none" stroke="currentColor" stroke-width="2" stroke-linejoin="round"/><path d="M11 24l-1.5 4M17 24l-1.5 4M23 24l-1.5 4" stroke="currentColor" stroke-width="2" stroke-linecap="round"/></svg></span><span class="lu">Brescia<small>Coperto, pioviggine</small></span><b>4°–7°</b></li><li><span class="ic"><svg class="wx" viewBox="0 0 32 32" aria-hidden="true"><path d="M8 24h16a6 6 0 0 0 0-12 8 8 0 0 0-15 2.5A5 5 0 0 0 8 24z" fill="none" stroke="currentColor" stroke-width="2" stroke-linejoin="round"/></svg></span><span class="lu">Milano<small>Nubi sparse, vento al mattino</small></span><b>3°–7°</b></li><li><span class="ic"><svg class="wx" viewBox="0 0 32 32" aria-hidden="true"><path d="M9 20h14a5 5 0 0 0 0-10 7 7 0 0 0-13 2 4 4 0 0 0-1 8z" fill="none" stroke="currentColor" stroke-width="2" stroke-linejoin="round"/><path d="M11 24l-1.5 4M17 24l-1.5 4M23 24l-1.5 4" stroke="currentColor" stroke-width="2" stroke-linecap="round"/></svg></span><span class="lu">Roma<small>Rovesci</small></span><b>12°–14°</b></li><li><span class="ic"><svg class="wx" viewBox="0 0 32 32" aria-hidden="true"><path d="M9 19h14a5 5 0 0 0 0-10 7 7 0 0 0-13 2 4 4 0 0 0-1 8z" fill="none" stroke="currentColor" stroke-width="2" stroke-linejoin="round"/><path d="M17 20l-4 6h4l-2 5" fill="none" stroke="currentColor" stroke-width="2" stroke-linejoin="round" stroke-linecap="round"/></svg></span><span class="lu">Napoli<small>Pioggia, forte in serata anche con temporali</small></span><b>13°–15°</b></li><li><span class="ic"><svg class="wx" viewBox="0 0 32 32" aria-hidden="true"><circle cx="12" cy="12" r="5" fill="none" stroke="currentColor" stroke-width="2"/><path d="M12 3v2M3 12h2M5.5 5.5l1.4 1.4M18.5 5.5l-1.4 1.4" stroke="currentColor" stroke-width="2" stroke-linecap="round"/><path d="M11 26h13a5 5 0 0 0 0-10 7 7 0 0 0-13 2 4 4 0 0 0 0 8z" fill="var(--paper)" stroke="currentColor" stroke-width="2" stroke-linejoin="round"/></svg></span><span class="lu">Palermo<small>Poco nuvoloso, deboli piogge in serata</small></span><b>13°–18°</b></li></ul></article><article class="card"><div class="kick">Domani · domenica 3</div><ul class="wxl"><li><span class="ic"><svg class="wx" viewBox="0 0 32 32" aria-hidden="true"><circle cx="12" cy="12" r="5" fill="none" stroke="currentColor" stroke-width="2"/><path d="M12 3v2M3 12h2M5.5 5.5l1.4 1.4M18.5 5.5l-1.4 1.4" stroke="currentColor" stroke-width="2" stroke-linecap="round"/><path d="M11 26h13a5 5 0 0 0 0-10 7 7 0 0 0-13 2 4 4 0 0 0 0 8z" fill="var(--paper)" stroke="currentColor" stroke-width="2" stroke-linejoin="round"/></svg></span><span class="lu">Lumezzane<small>Velature, niente pioggia</small></span><b>1°–5°</b></li><li><span class="ic"><svg class="wx" viewBox="0 0 32 32" aria-hidden="true"><circle cx="12" cy="12" r="5" fill="none" stroke="currentColor" stroke-width="2"/><path d="M12 3v2M3 12h2M5.5 5.5l1.4 1.4M18.5 5.5l-1.4 1.4" stroke="currentColor" stroke-width="2" stroke-linecap="round"/><path d="M11 26h13a5 5 0 0 0 0-10 7 7 0 0 0-13 2 4 4 0 0 0 0 8z" fill="var(--paper)" stroke="currentColor" stroke-width="2" stroke-linejoin="round"/></svg></span><span class="lu">Brescia<small>Velature, in parte nuvoloso</small></span><b>2°–7°</b></li><li><span class="ic"><svg class="wx" viewBox="0 0 32 32" aria-hidden="true"><circle cx="12" cy="12" r="5" fill="none" stroke="currentColor" stroke-width="2"/><path d="M12 3v2M3 12h2M5.5 5.5l1.4 1.4M18.5 5.5l-1.4 1.4" stroke="currentColor" stroke-width="2" stroke-linecap="round"/><path d="M11 26h13a5 5 0 0 0 0-10 7 7 0 0 0-13 2 4 4 0 0 0 0 8z" fill="var(--paper)" stroke="currentColor" stroke-width="2" stroke-linejoin="round"/></svg></span><span class="lu">Milano<small>Velature</small></span><b>3°–9°</b></li><li><span class="ic"><svg class="wx" viewBox="0 0 32 32" aria-hidden="true"><path d="M9 20h14a5 5 0 0 0 0-10 7 7 0 0 0-13 2 4 4 0 0 0-1 8z" fill="none" stroke="currentColor" stroke-width="2" stroke-linejoin="round"/><path d="M11 24l-1.5 4M17 24l-1.5 4M23 24l-1.5 4" stroke="currentColor" stroke-width="2" stroke-linecap="round"/></svg></span><span class="lu">Roma<small>Rovesci al mattino</small></span><b>5°–14°</b></li><li><span class="ic"><svg class="wx" viewBox="0 0 32 32" aria-hidden="true"><path d="M9 20h14a5 5 0 0 0 0-10 7 7 0 0 0-13 2 4 4 0 0 0-1 8z" fill="none" stroke="currentColor" stroke-width="2" stroke-linejoin="round"/><path d="M11 24l-1.5 4M17 24l-1.5 4M23 24l-1.5 4" stroke="currentColor" stroke-width="2" stroke-linecap="round"/></svg></span><span class="lu">Napoli<small>Pioggia e schiarite</small></span><b>10°–15°</b></li><li><span class="ic"><svg class="wx" viewBox="0 0 32 32" aria-hidden="true"><path d="M9 20h14a5 5 0 0 0 0-10 7 7 0 0 0-13 2 4 4 0 0 0-1 8z" fill="none" stroke="currentColor" stroke-width="2" stroke-linejoin="round"/><path d="M11 24l-1.5 4M17 24l-1.5 4M23 24l-1.5 4" stroke="currentColor" stroke-width="2" stroke-linecap="round"/></svg></span><span class="lu">Palermo<small>Pioggia</small></span><b>11°–16°</b></li></ul></article></div><div class="dots" aria-hidden="true"></div></div></div><section class="wxav"><div class="kick">Avvisi · Oggi · sabato 2</div><ul class="avv"><li><span class="ic"><svg class="wx" viewBox="0 0 32 32" fill="none" stroke="currentColor" stroke-width="2" stroke-linejoin="round" stroke-linecap="round" aria-hidden="true"><path d="M16 4L29 27H3z"/><path d="M16 12v7M16 23v.5"/></svg></span>Allerta arancione della Protezione civile in parte di Emilia-Romagna, Toscana, Lazio, Abruzzo e Molise; gialla in altre 10 regioni</li><li><span class="ic"><svg class="wx" viewBox="0 0 32 32" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" aria-hidden="true"><path d="M4 12h15a4 4 0 1 0-4-4"/><path d="M4 18h21a4 4 0 1 1-4 4"/><path d="M4 24h9"/></svg></span>Forte vento di Libeccio sui mari e sulle coste tirreniche, raffiche in serata a Napoli e Palermo</li><li><span class="ic"><svg class="wx" viewBox="0 0 32 32" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" aria-hidden="true"><path d="M3 14c3 0 3-3 6-3s3 3 6 3 3-3 6-3 3 3 6 3"/><path d="M3 21c3 0 3-3 6-3s3 3 6 3 3-3 6-3 3 3 6 3"/></svg></span>Mare molto mosso, agitato in serata, al largo della Campania</li></ul><div class="kick">Avvisi · Domani · domenica 3</div><ul class="avv"><li><span class="ic"><svg class="wx" viewBox="0 0 32 32" aria-hidden="true"><path d="M9 19h14a5 5 0 0 0 0-10 7 7 0 0 0-13 2 4 4 0 0 0-1 8z" fill="none" stroke="currentColor" stroke-width="2" stroke-linejoin="round"/><path d="M11 24v4M9 26h4M21 24v4M19 26h4M16 27v4M14 29h4" stroke="currentColor" stroke-width="1.6" stroke-linecap="round"/></svg></span>Neve a quote molto basse tra Emilia-Romagna e Triveneto, in collina sull&#x27;Appennino adriatico</li><li><span class="ic"><svg class="wx" viewBox="0 0 32 32" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" aria-hidden="true"><path d="M4 12h15a4 4 0 1 0-4-4"/><path d="M4 18h21a4 4 0 1 1-4 4"/><path d="M4 24h9"/></svg></span>Bora sull&#x27;alto Adriatico e calo delle temperature al Centro-Nord</li></ul></section><p class="src">Fonti: <a href="https://www.3bmeteo.com/meteo/lumezzane/1" target="_blank" rel="noopener">3BMeteo</a> · <a href="https://www.meteo.it/notizie/meteo-primo-weekend-di-gennaio-2027-con-freddo-e-piogge-d2d712f8" target="_blank" rel="noopener">Meteo.it</a> · <a href="https://www.ansa.it/sito/notizie/cronaca/2027/01/01/in-arrivo-perturbazione-su-gran-parte-del-paese-allerta-arancione-in-5-regioni_2b221595-49fd-4c92-a872-4c48a8205627.html" target="_blank" rel="noopener">ANSA</a></p><footer class="gerenza"><div class="kick">Fine dell'edizione</div><div class="gz-row"><a class="gz-b" href="2027-01-01-sera.html"><i>← Edizione precedente</i><b>Venerdì 1 gennaio · sera</b></a></div><div class="gz-link"><a href="../archivio.html">Tutte le edizioni nell'Archivio →</a><button type="button" data-go="0">↑ Prima pagina</button></div></footer><footer class="folio"><span class="fm">Il Corriere dello Steruz · Anno I · N. 129 · Sabato 2 gennaio 2027 · edizione del mattino · Lumezzane (BS)</span></footer></div></section><div class="ush" id="ush" hidden></div><div class="flapw" id="flapw" hidden><div class="flap" id="flap"></div></div></main>
+<nav class="bar" aria-label="Sfoglia"><button type="button" class="nav" id="prev" aria-label="Pagina precedente">←</button><button type="button" class="where" id="where" aria-expanded="false" aria-haspopup="dialog"><span class="name" id="pname">Prima pagina</span><span class="num" id="pnum">Pagina 1 di 7</span></button><button type="button" class="nav" id="next" aria-label="Pagina successiva">→</button></nav>
+<div class="menu" id="menu" hidden><div class="box" role="dialog" aria-label="Sommario e impostazioni"><button class="x" id="mx" type="button" aria-label="Chiudi">×</button><div class="views" id="views"><section class="view" id="vSom"><div class="mh"><span class="g">Sommario</span><small>Edizione del mattino · sabato 2 gennaio</small></div><ol class="idx"><li><button type="button" class="pri" data-go="0"><span class="t">Prima pagina</span><span class="dl"></span><b>1</b></button></li><li><button type="button" class="loc" data-go="1"><span class="t">Lumezzane e Brescia</span><span class="dl"></span><b>2</b></button></li><li><button type="button" class="ita" data-go="2"><span class="t">Italia</span><span class="dl"></span><b>3</b></button></li><li><button type="button" class="mon" data-go="3"><span class="t">Dal mondo</span><span class="dl"></span><b>4</b></button></li><li><button type="button" class="tec" data-go="4"><span class="t">Tecnologia</span><span class="dl"></span><b>5</b></button></li><li><button type="button" class="mus" data-go="5"><span class="t">Musica</span><span class="dl"></span><b>6</b></button></li><li><button type="button" class="met" data-go="6"><span class="t">Meteo</span><span class="dl"></span><b>7</b></button></li></ol><div class="mfoot"><button type="button" class="mbtn" id="toSet"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><circle cx="12" cy="12" r="3"/><path d="M19.4 15a1.65 1.65 0 0 0 .33 1.82l.06.06a2 2 0 1 1-2.83 2.83l-.06-.06a1.65 1.65 0 0 0-1.82-.33 1.65 1.65 0 0 0-1 1.51V21a2 2 0 1 1-4 0v-.09A1.65 1.65 0 0 0 9 19.4a1.65 1.65 0 0 0-1.82.33l-.06.06a2 2 0 1 1-2.83-2.83l.06-.06A1.65 1.65 0 0 0 4.68 15a1.65 1.65 0 0 0-1.51-1H3a2 2 0 1 1 0-4h.09A1.65 1.65 0 0 0 4.6 9a1.65 1.65 0 0 0-.33-1.82l-.06-.06a2 2 0 1 1 2.83-2.83l.06.06A1.65 1.65 0 0 0 9 4.68a1.65 1.65 0 0 0 1-1.51V3a2 2 0 1 1 4 0v.09a1.65 1.65 0 0 0 1 1.51 1.65 1.65 0 0 0 1.82-.33l.06-.06a2 2 0 1 1 2.83 2.83l-.06.06A1.65 1.65 0 0 0 19.4 9a1.65 1.65 0 0 0 1.51 1H21a2 2 0 1 1 0 4h-.09a1.65 1.65 0 0 0-1.51 1z"/></svg> Impostazioni</button><button type="button" class="mbtn" id="toArc">≡ Archivio</button></div></section><section class="view" id="vSet" inert><div class="mh"><span class="g">Impostazioni</span><small>Come vuoi leggere il giornale</small></div><div class="row"><span class="lab">Tema</span><div class="seg" id="segTema"><button type="button" data-v="auto">Automatico</button><button type="button" data-v="light"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" aria-hidden="true"><circle cx="12" cy="12" r="4.5"/><path d="M12 2v2.5M12 19.5V22M2 12h2.5M19.5 12H22M4.9 4.9l1.8 1.8M17.3 17.3l1.8 1.8M4.9 19.1l1.8-1.8M17.3 6.7l1.8-1.8"/></svg>Chiaro</button><button type="button" data-v="dark"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linejoin="round" aria-hidden="true"><path d="M20 14.5A8 8 0 0 1 9.5 4a8 8 0 1 0 10.5 10.5z"/></svg>Scuro</button></div></div><div class="row"><span class="lab">Grandezza del testo</span><div class="seg sz" id="segTesto"><button type="button" data-v="-1" style="font-size:13px" aria-label="Piccolo">A</button><button type="button" data-v="0" style="font-size:16px" aria-label="Normale">A</button><button type="button" data-v="1" style="font-size:19px" aria-label="Grande">A</button><button type="button" data-v="2" style="font-size:22px" aria-label="Molto grande">A</button></div><div class="sample"><div class="kick">Così si legge</div><h3>Titoli e testo crescono insieme</h3><p>Vale per tutto il giornale.</p></div></div><div class="row"><span class="lab">Notizie</span><div class="seg" id="segSchede"><button type="button" data-v="stampa">Stampate sul foglio</button><button type="button" data-v="schede">In schede</button></div></div><div class="row"><span class="lab">Effetto carta</span><div class="cartar"><small>Liscia</small><input type="range" id="cartaR" min="0" max="100" step="5" value="50" aria-label="Effetto carta"><small>Stropicciata</small></div></div><button type="button" class="lnk" id="homebtn"><img src="../icona.png" alt="" width="36" height="36"><span><b>Aggiungi alla schermata Home</b><small>Istruzioni per iPhone e Android</small></span></button><div class="mfoot"><button type="button" class="back" data-som>← Torna al sommario</button></div></section><section class="view" id="vArc" inert><div class="mh"><span class="g">Archivio</span><small>Le ultime edizioni</small></div><ol class="arcl"><li class="day">Sabato 2 gennaio</li><li><a class="on" aria-current="page"><b>Mattina</b><small>Stai leggendo</small></a></li><li class="day">Venerdì 1 gennaio</li><li><a href="2027-01-01-sera.html"><b>Sera</b><small>Apri ›</small></a></li><li><a href="2027-01-01-mattina.html"><b>Mattina</b><small>Apri ›</small></a></li><li class="day">Giovedì 31 dicembre</li><li><a href="2026-12-31-sera.html"><b>Sera</b><small>Apri ›</small></a></li><li><a href="2026-12-31-mattina.html"><b>Mattina</b><small>Apri ›</small></a></li><li class="day">Mercoledì 30 dicembre</li><li><a href="2026-12-30-sera.html"><b>Sera</b><small>Apri ›</small></a></li><li><a href="2026-12-30-mattina.html"><b>Mattina</b><small>Apri ›</small></a></li></ol><div class="mfoot"><button type="button" class="back" data-som>← Torna al sommario</button><a class="back tutte" href="../archivio.html">Tutte le edizioni →</a></div></section></div></div></div><div class="guide" id="guide" hidden><div class="box" role="dialog" aria-label="Aggiungi alla schermata Home">
+<button class="x" id="gx" type="button" aria-label="Chiudi">×</button>
+<div class="gh"><img src="../icona.png" alt="" width="60" height="60"><div><b>Il Corriere sulla schermata Home</b><small>Lo apri con un tocco e si vede a tutto schermo, come un'app.</small></div></div>
+<div class="seg" id="segOs"><button type="button" data-v="ios">iPhone e iPad</button><button type="button" data-v="and">Android</button></div>
+<ol class="steps" data-os="ios">
+<li><div>Apri il giornale con <b>Safari</b>.</div></li>
+<li><div>Tocca <span class="k"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M12 3v12M8 7l4-4 4 4"/><path d="M6 11H5v10h14V11h-1"/></svg> Condividi</span> nella barra di Safari. Se non lo vedi, tocca prima <span class="k">···</span> in basso a destra.</div></li>
+<li><div>Scorri l'elenco e tocca <span class="k"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" aria-hidden="true"><rect x="3.5" y="3.5" width="17" height="17" rx="4"/><path d="M12 8v8M8 12h8"/></svg> Aggiungi alla schermata Home</span>.</div></li>
+<li><div>Tocca <b>Aggiungi</b> in alto a destra. L'icona del Corriere compare tra le tue app.</div></li></ol>
+<ol class="steps" data-os="and" hidden>
+<li><div>Apri il giornale con <b>Chrome</b>.</div></li>
+<li><div>Tocca <span class="k"><svg viewBox="0 0 24 24" fill="currentColor" aria-hidden="true"><circle cx="12" cy="5" r="2"/><circle cx="12" cy="12" r="2"/><circle cx="12" cy="19" r="2"/></svg></span> in alto a destra.</div></li>
+<li><div>Tocca <span class="k"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" aria-hidden="true"><rect x="3.5" y="3.5" width="17" height="17" rx="4"/><path d="M12 8v8M8 12h8"/></svg> Aggiungi a schermata Home</span>. Su alcuni telefoni la voce si chiama <b>Installa app</b>.</div></li>
+<li><div>Conferma con <b>Aggiungi</b> (o <b>Installa</b>). L'icona del Corriere compare nella schermata Home.</div></li></ol>
+<button type="button" class="inst" id="inst" hidden>Aggiungi ora alla schermata Home</button>
+<p class="gok" id="gok" hidden>✓ Stai già leggendo il giornale dall'icona sulla schermata Home.</p>
+</div></div>
+<div class="toast" id="toast" hidden><span id="toastt"></span><button type="button" id="toastb" hidden></button></div>
+<div class="pop" id="pop" hidden><div class="box" role="dialog" aria-live="polite"><button class="x" id="px" type="button" aria-label="Chiudi">×</button><p class="k" id="pk" hidden>Chi è</p><p class="w" id="pw"></p><p class="d" id="pd"></p><button type="button" class="more" id="pmore" hidden>Approfondisci ▾</button><p class="d long" id="pl" hidden></p></div></div>
+<script>(function(){
+  var root=document.documentElement, book=document.getElementById('book');
+  var pages=[].slice.call(book.querySelectorAll('.page')), N=pages.length, cur=0;
+  var prev=document.getElementById('prev'), next=document.getElementById('next'), where=document.getElementById('where'), pname=document.getElementById('pname'), pnum=document.getElementById('pnum');
+  var idx=[].slice.call(document.querySelectorAll('.idx button'));
+  var flapw=document.getElementById('flapw'), flap=document.getElementById('flap'), ush=document.getElementById('ush');
+  var calm=window.matchMedia('(prefers-reduced-motion: reduce)').matches;
+  function get(k){try{return localStorage.getItem(k)}catch(e){return null}}
+  function put(k,v){try{if(v===null)localStorage.removeItem(k);else localStorage.setItem(k,v)}catch(e){}}
+
+  // Aggiorna barra, indice e pallini dopo un cambio di pagina
+  function segna(){
+    var p=pages[cur];
+    where.className='where '+p.className.replace(/\b(page|top|under)\b/g,'').trim();
+    pname.textContent=p.dataset.name; pnum.textContent='Pagina '+(cur+1)+' di '+N;
+    prev.disabled=cur===0; next.disabled=cur===N-1;
+    idx.forEach(function(b,k){b.setAttribute('aria-current',k===cur?'page':'false')});
+    dots(); salva();
+  }
+  function show(i,y){
+    if(i<0||i>=N)return;
+    pages.forEach(function(p,k){p.hidden=k!==i});
+    cur=i; pages[i].scrollTop=y||0; segna();
+  }
+
+  /* Pagina che si gira, come un foglio vero.
+     Il dito tiene il bordo del foglio: la piega sta a metà strada tra il bordo di partenza e il dito.
+     Il foglio sopra viene tagliato lungo la piega; il pezzo tagliato si ribalta e diventa il lembo,
+     che mostra il retro della carta con la luce della curva; sotto si vede la pagina nuova con l'ombra. */
+  var R=null;
+  function el(cls,parent){var d=document.createElement('div');d.className=cls;if(parent)parent.appendChild(d);return d}
+  function begin(to,oy){
+    if(R||to===cur||to<0||to>=N)return false;
+    closePop();
+    var dir=to>cur?1:-1, a=pages[cur], b=pages[to];
+    b.scrollTop=0; b.hidden=false;
+    var top=dir>0?a:b, under=dir>0?b:a;
+    top.classList.add('top'); under.classList.add('under'); book.classList.add('turning');
+    var W=book.clientWidth, H=book.clientHeight, sc=top.scrollTop, BIG=Math.ceil(Math.hypot(W,H))*2;
+    R={dir:dir,to:to,top:top,under:under,W:W,H:H,oy:oy,low:oy>H*.5,fx:dir>0?W:-W,fy:oy,BIG:BIG};
+    // Il foglio che si gira è fatto di copie ferme della pagina: a ogni passo cambiano solo le posizioni,
+    // così il telefono non deve ridisegnare niente e la girata resta fluida.
+    flapw.textContent='';
+    var src=top.querySelector('.in'), br=book.getBoundingClientRect(), sr=src.getBoundingClientRect();
+    // la copia deve avere la stessa larghezza e la stessa posizione del testo vero, così va a capo uguale
+    var cw=sr.width.toFixed(2), cx=(sr.left-br.left).toFixed(2), cy=(sr.top-br.top).toFixed(2);
+    function copia(){var w=document.createElement('div');w.className='t-copia';w.style.width=cw+'px';w.style.transform='translate('+cx+'px,'+cy+'px)';var n=src.cloneNode(true);[].forEach.call(n.querySelectorAll('img'),function(i){i.removeAttribute('loading');i.decoding='sync'});w.appendChild(n);return w}
+    R.sh=el('t-ush',flapw);
+    R.clip=el('t-clip',flapw); R.clip.style.width=BIG+'px'; R.clip.style.height=2*BIG+'px';
+    R.wrl=el('t-wrl',R.clip); R.wrl.style.width=W+'px'; R.wrl.style.height=H+'px';
+    var kp=el('t-keep '+top.className.replace(/\b(page|top|under)\b/g,''),R.wrl), kin=copia(); kp.appendChild(kin); kp.style.backgroundPosition='0 0,0 '+(-sc)+'px,0 0';
+    R.fl=el('t-flap',R.wrl);
+    if(root.getAttribute('data-retro')!=='liscio'){
+      var gp=el('gpaper',R.fl); gp.style.backgroundPosition='0 0,0 '+(-sc)+'px';
+      var gi=el('gink',R.fl), gin=copia(); gi.appendChild(gin);
+    }
+    R.cv=el('t-curva',R.fl); R.cv.style.height=2*BIG+'px'; R.sh.style.height=2*BIG+'px';
+    // la pagina vera resta visibile finché le foto della copia non sono pronte: niente lampo di foto vuote
+    R.kp=kp; if(dir<0){top.style.visibility='hidden'}else kp.style.opacity='0';
+    var pronti=[].map.call(kp.querySelectorAll('img'),function(i){return i.decode?i.decode().catch(function(){}):0});
+    var via=function(){if(R&&R.kp===kp&&kp.style.opacity==='0'){kp.style.opacity='';top.style.visibility='hidden'}};
+    Promise.all(pronti).then(function(){requestAnimationFrame(via)}); setTimeout(via,250);
+    flapw.hidden=false; draw(R.fx,R.fy);
+    return true;
+  }
+  function draw(fx,fy){
+    var W=R.W,H=R.H, ox=W, oy=R.oy, BIG=R.BIG;
+    var lim=.3*Math.abs(W-fx); fy=oy+Math.max(-lim,Math.min(lim,fy-oy));
+    // un foglio vero non si piega dritto: il bordo si alza un po' in diagonale, più a metà giro
+    var tilt=.13*(W-fx)*(fx+W)/W*(R.low?-1:1);
+    fy=fy+tilt; R.fx=fx; R.fy=fy-tilt;
+    var dx=ox-fx, dy=oy-fy, L=Math.hypot(dx,dy);
+    if(L<1){dx=1;dy=0;L=1;fx=ox-1}
+    var nx=dx/L, ny=dy/L, mx=(ox+fx)/2, my=(oy+fy)/2, th=Math.atan2(ny,nx)*180/Math.PI;
+    var w=Math.max(8,Math.min(L/2,W)), k=Math.sin(Math.PI*Math.min(1,Math.max(0,(W-fx)/(2*W))));
+    var at='translate('+mx.toFixed(1)+'px,'+my.toFixed(1)+'px) rotate('+th.toFixed(3)+'deg)';
+    // ritaglio: tiene solo la parte del foglio che resta giù (prima della piega)
+    R.clip.style.transform=at+' translate('+(-BIG)+'px,'+(-BIG)+'px)';
+    R.wrl.style.transform='translate('+BIG+'px,'+BIG+'px) rotate('+(-th).toFixed(3)+'deg) translate('+(-mx).toFixed(1)+'px,'+(-my).toFixed(1)+'px)';
+    // lembo: il foglio ribaltato lungo la piega
+    var c=2*(mx*nx+my*ny);
+    R.fl.style.transform='matrix('+[1-2*nx*nx,-2*nx*ny,-2*nx*ny,1-2*ny*ny,c*nx,c*ny].map(function(v){return v.toFixed(4)}).join(',')+')';
+    R.cv.style.transform=at+' translate(0,'+(-BIG)+'px) scaleX('+(w/50).toFixed(3)+')';
+    // ombra sulla pagina nuova, appena oltre la piega
+    var sw=Math.min(70,w*.5);
+    R.sh.style.transform=at+' translate(0,'+(-BIG)+'px) scaleX('+(sw/100).toFixed(3)+')';
+    R.sh.style.opacity=((.45*k+.1)/.55).toFixed(2);
+  }
+  function finish(ok){
+    var r=R; R=null;
+    flapw.hidden=true; flapw.textContent='';
+    r.top.style.visibility=''; r.top.classList.remove('top'); r.under.classList.remove('under'); book.classList.remove('turning');
+    if(ok){pages[cur].hidden=true; pages[r.to].hidden=false; cur=r.to; segna()}
+    else pages[r.to].hidden=true;
+  }
+  function animateTo(tx,ty,ms,done){
+    if(calm){done();return}
+    var sx=R.fx, sy=R.fy, t0=performance.now(), r=R, fatto=false;
+    R.anim=true;
+    function fine(){if(fatto)return;fatto=true;if(R===r){draw(tx,ty);done()}}
+    (function step(now){
+      if(fatto||R!==r)return;
+      var t=Math.max(0,Math.min(1,(now-t0)/ms)), e=1-Math.pow(1-t,3);
+      draw(sx+(tx-sx)*e, sy+(ty-sy)*e);
+      if(t<1)requestAnimationFrame(step);else fine();
+    })(t0);
+    // se Safari smette di disegnare (app in secondo piano, risparmio energetico) la girata si chiude lo stesso
+    setTimeout(fine,ms+400);
+  }
+  // fine del gesto: il foglio va avanti se è oltre metà o se il dito ha dato uno strappo
+  function lascia(v){
+    var ok=R.dir>0?(R.fx<R.W*.25||v<-.45):(R.fx>-R.W*.25||v>.45);
+    var avanti=R.dir>0?ok:!ok;   // "avanti" = il foglio sopra finisce girato a sinistra
+    animateTo(avanti?-R.W-4:R.W,R.oy,ok?380:300,function(){finish(ok)});
+  }
+  // girata con i tasti o dall'indice: parte dall'angolo in basso
+  function go(i){
+    if(i===cur||i<0||i>=N||R)return;
+    if(calm){show(i);return}
+    begin(i,book.clientHeight*.86);
+    if(R.dir>0)animateTo(-R.W-4,R.oy,620,function(){finish(true)});
+    else{R.fx=-R.W;animateTo(R.W,R.oy,620,function(){finish(true)})}
+  }
+  document.addEventListener('click',function(e){var g=e.target.closest('[data-go]');if(g){apri(false);go(+g.dataset.go)}});
+  prev.addEventListener('click',function(){go(cur-1)}); next.addEventListener('click',function(){go(cur+1)});
+
+  // Col dito: si decide dopo i primi millimetri. In verticale scorre la pagina, in orizzontale si gira il foglio.
+  // I caroselli e le parole spiegate restano per conto loro.
+  var P=null, noClick=false;
+  function giu(id,x,y,t){
+    // un gesto rimasto a metà (dito perso da Safari) non deve bloccare i successivi
+    if(P&&performance.now()-P.lt>1500)P=null;
+    if(R&&!R.anim&&!P)finish(false);
+    if(R||P)return;
+    // si può girare partendo anche da una parola spiegata o da un link: il tocco semplice li apre comunque
+    if(t.closest('.track,input'))return;
+    var b=book.getBoundingClientRect();
+    P={id:id,sx:x,sy:y,oy:y-b.top,lock:null,lx:x,lt:performance.now(),v:0};
+  }
+  function muovi(id,x,y){
+    if(!P||id!==P.id)return false;
+    var dx=x-P.sx, dy=y-P.sy;
+    if(P.lock===null){
+      if(Math.abs(dx)<10&&Math.abs(dy)<10)return false;
+      if(Math.abs(dx)>Math.abs(dy)*1.5){
+        var to=cur+(dx<0?1:-1);
+        if(begin(to,P.oy))P.lock='x';
+        // oltre la prima o l'ultima pagina il foglio non si gira: lo diciamo, e il gesto non passa al browser
+        else if(to<0||to>=N){P.lock='fine';
+          if(to>=N)avvisa("Fine dell'edizione.",'Archivio',function(){apri(true);faccia(2)});else avvisa('Sei alla prima pagina.');}
+        else{P=null;return false}
+      }else{P=null;return false}
+    }
+    if(P.lock==='fine'||!R||R.anim)return true;
+    var now=performance.now(); P.v=P.v*.6+.4*(x-P.lx)/Math.max(1,now-P.lt); P.lx=x; P.lt=now;
+    var base=R.dir>0?R.W:-R.W;
+    voglio(Math.max(-R.W,Math.min(R.W,base+dx*1.7)), P.oy+Math.max(-80,Math.min(80,dy*.5)));
+    return true;
+  }
+  var raf=0, vx=0, vy=0;
+  function voglio(x,y){vx=x;vy=y;if(!raf)raf=requestAnimationFrame(function(){raf=0;if(R&&!R.anim)draw(vx,vy)})}
+  function su(id,annulla){
+    if(!P||id!==P.id)return;
+    var p=P; P=null;
+    if(p.lock==='x'&&R&&!R.anim){if(raf){cancelAnimationFrame(raf);raf=0;draw(vx,vy)}noClick=true;setTimeout(function(){noClick=false},350);lascia(annulla?0:p.v)}
+  }
+  book.addEventListener('touchstart',function(e){if(e.touches.length===1){var t=e.touches[0];giu(t.identifier,t.clientX,t.clientY,e.target)}else P=null},{passive:true});
+  book.addEventListener('touchmove',function(e){var t=e.changedTouches[0];if(P&&muovi(t.identifier,t.clientX,t.clientY)&&P&&P.lock)e.preventDefault()},{passive:false});
+  book.addEventListener('touchend',function(e){su(e.changedTouches[0].identifier,false);if(P&&!e.touches.length)su(P.id,false)});
+  book.addEventListener('touchcancel',function(e){su(e.changedTouches[0].identifier,true);if(P&&!e.touches.length)su(P.id,true)});
+  book.addEventListener('pointerdown',function(e){if(e.pointerType==='mouse'&&e.button===0)giu('m',e.clientX,e.clientY,e.target)});
+  window.addEventListener('pointermove',function(e){if(e.pointerType==='mouse')muovi('m',e.clientX,e.clientY)});
+  window.addEventListener('pointerup',function(e){if(e.pointerType==='mouse')su('m',false)});
+  book.addEventListener('click',function(e){if(noClick){e.stopPropagation();e.preventDefault()}},true);
+  window.addEventListener('resize',function(){if(R&&!R.anim){finish(false)}});
+
+  // Caroselli con i pallini
+  function dots(){[].forEach.call(pages[cur].querySelectorAll('.car'),function(c){
+    var tr=c.querySelector('.track'), d=c.querySelector('.dots'), n=tr.children.length;
+    if(!d.children.length){for(var i=0;i<n;i++){var b=document.createElement('span');d.appendChild(b)}
+      tr.addEventListener('scroll',function(){pallino(c)},{passive:true})}
+    pallino(c)})}
+  function pallino(c){var tr=c.querySelector('.track'), k=Math.round(tr.scrollLeft/Math.max(1,tr.clientWidth));
+    [].forEach.call(c.querySelectorAll('.dots span'),function(s,i){s.classList.toggle('on',i===k)})}
+  window.addEventListener('resize',dots);
+
+  // Parole spiegate: la nota si appoggia vicino alla parola (sotto, o sopra se la parola è in basso) e segue la pagina
+  var pop=document.getElementById('pop'),pbox=pop.querySelector('.box'),pw=document.getElementById('pw'),pd=document.getElementById('pd'),pm=document.getElementById('pmore'),pl=document.getElementById('pl'),open=null;
+  document.querySelectorAll('.term').forEach(function(t){t.setAttribute('aria-expanded','false')});
+  function closePop(){pop.hidden=true;if(open)open.setAttribute('aria-expanded','false');open=null}
+  // la nota sta ferma in basso: si chiude solo se la parola esce dal foglio
+  function piazza(){
+    if(!open)return;
+    var r=open.getBoundingClientRect(), b=book.getBoundingClientRect();
+    if(r.bottom<b.top||r.top>b.bottom)closePop();
+  }
+  document.addEventListener('click',function(e){
+    var t=e.target.closest('.term');
+    if(t){if(open===t){closePop();return}if(open)open.setAttribute('aria-expanded','false');open=t;t.setAttribute('aria-expanded','true');
+      var w=t.textContent.trim();pw.textContent=w.charAt(0).toUpperCase()+w.slice(1);pd.textContent=t.dataset.d;
+      var pk=document.getElementById('pk');pk.hidden=!t.classList.contains('nome');pk.textContent=t.classList.contains('org')?'Cos\'è':'Chi è';pl.hidden=true;pm.textContent='Approfondisci ▾';if(t.dataset.x){pm.hidden=false;pl.textContent=t.dataset.x}else pm.hidden=true;pop.hidden=false;piazza();return}
+    if(e.target.closest('#pmore')){pl.hidden=!pl.hidden;pm.textContent=pl.hidden?'Approfondisci ▾':'Chiudi ▴';piazza();return}
+    if(e.target.closest('#px')||!e.target.closest('.pop .box'))closePop();
+  });
+  book.addEventListener('scroll',piazza,true); window.addEventListener('resize',piazza);
+  document.addEventListener('keydown',function(e){var t=e.target.closest&&e.target.closest('.term');if(t&&(e.key==='Enter'||e.key===' ')){e.preventDefault();t.click()}});
+
+  // Indice in basso: tutte le pagine, tema e grandezza del testo
+  var menu=document.getElementById('menu');
+  // Sommario, Impostazioni e Archivio: tre facce della stessa scheda, che scorre di lato
+  var views=document.getElementById('views'), facce=[].slice.call(views.children);
+  function faccia(k){views.style.transform='translateX('+(-100*k/facce.length)+'%)';facce.forEach(function(f,i){f.inert=i!==k})}
+  document.getElementById('toSet').addEventListener('click',function(){faccia(1)});
+  document.getElementById('toArc').addEventListener('click',function(){faccia(2)});
+  [].forEach.call(views.querySelectorAll('[data-som]'),function(b){b.addEventListener('click',function(){faccia(0)})});
+  function apri(o){menu.hidden=!o;where.setAttribute('aria-expanded',String(o));if(o){closePop();faccia(0);menu.querySelector('.box').scrollTop=0}}
+  where.addEventListener('click',function(){apri(menu.hidden)});
+  document.getElementById('mx').addEventListener('click',function(){apri(false)});
+  menu.addEventListener('click',function(e){if(!e.target.closest('.box'))apri(false)});
+  function tema(v){if(v==='auto')root.removeAttribute('data-theme');else root.setAttribute('data-theme',v);put('corriere-tema',v==='auto'?null:v);segni()}
+  function testo(v){root.setAttribute('data-testo',v);put('corriere-testo',v==='0'?null:v);segni()}
+  function segni(){var t=root.getAttribute('data-theme')||'auto', s=root.getAttribute('data-testo')||'0';
+    [].forEach.call(document.querySelectorAll('#segTema button'),function(b){b.setAttribute('aria-pressed',String(b.dataset.v===t))});
+    [].forEach.call(document.querySelectorAll('#segTesto button'),function(b){b.setAttribute('aria-pressed',String(b.dataset.v===s))})}
+  document.getElementById('segTema').addEventListener('click',function(e){var b=e.target.closest('button');if(b)tema(b.dataset.v)});
+  document.getElementById('segTesto').addEventListener('click',function(e){var b=e.target.closest('button');if(b)testo(b.dataset.v)});
+  testo(get('corriere-testo')||'0'); segni();
+  // effetto carta: 0 liscia, 50 come di base, 100 il doppio
+  var cr=document.getElementById('cartaR');
+  function carta(v){v=+v;root.style.setProperty('--ca',(1-v/100).toFixed(2));cr.value=v;put('corriere-carta',v===50?null:String(v))}
+  cr.addEventListener('input',function(){carta(cr.value)});
+  carta(get('corriere-carta')||50);
+  // foto: un involucro per la trama della carta; un tocco la ingrandisce, un altro la chiude
+  [].forEach.call(document.querySelectorAll('img.ph'),function(i){var w=document.createElement('span');w.className='phw';i.parentNode.insertBefore(w,i);w.appendChild(i)});
+  book.addEventListener('click',function(e){var i=e.target.closest('.phw');if(!i||noClick||R)return;var im=i.querySelector('img');
+    var z=document.createElement('div');z.className='zoom';z.setAttribute('role','dialog');z.setAttribute('aria-label','Foto ingrandita');
+    var c=im.cloneNode();c.removeAttribute('class');c.removeAttribute('onerror');z.appendChild(c);var t=document.createElement('small');t.textContent='Tocca per chiudere';z.appendChild(t);
+    z.addEventListener('click',function(){z.remove()});document.body.appendChild(z)});
+  // notizie stampate sul foglio (di base) o in schede, più separate tra loro
+  function schede(v){if(v==='schede')root.removeAttribute('data-schede');else root.setAttribute('data-schede','stampa');put('corriere-schede',v==='schede'?'schede':null);
+    [].forEach.call(document.querySelectorAll('#segSchede button'),function(b){b.setAttribute('aria-pressed',String(b.dataset.v===v))})}
+  document.getElementById('segSchede').addEventListener('click',function(e){var b=e.target.closest('button');if(b)schede(b.dataset.v)});
+  schede(get('corriere-schede')||'stampa');
+
+  // Istruzioni per la schermata Home: si apre già sul telefono giusto
+  var guide=document.getElementById('guide'), ua=navigator.userAgent, inst=document.getElementById('inst'), richiesta=null;
+  var giaHome=window.navigator.standalone===true||window.matchMedia('(display-mode: standalone)').matches;
+  function os(v){[].forEach.call(document.querySelectorAll('#segOs button'),function(b){b.setAttribute('aria-pressed',String(b.dataset.v===v))});
+    [].forEach.call(guide.querySelectorAll('.steps'),function(o){o.hidden=o.dataset.os!==v});
+    inst.hidden=!(v==='and'&&richiesta)}
+  document.getElementById('segOs').addEventListener('click',function(e){var b=e.target.closest('button');if(b)os(b.dataset.v)});
+  document.getElementById('homebtn').addEventListener('click',function(){apri(false);guide.hidden=false;document.getElementById('gok').hidden=!giaHome;os(/Android/i.test(ua)?'and':'ios')});
+  document.getElementById('gx').addEventListener('click',function(){guide.hidden=true});
+  guide.addEventListener('click',function(e){if(!e.target.closest('.box'))guide.hidden=true});
+  window.addEventListener('beforeinstallprompt',function(e){e.preventDefault();richiesta=e});
+  inst.addEventListener('click',function(){if(richiesta){richiesta.prompt();richiesta=null;inst.hidden=true}});
+
+  // Avviso breve in basso
+  var toast=document.getElementById('toast'), tt=document.getElementById('toastt'), tb=document.getElementById('toastb'), tTimer;
+  function avvisa(msg,btn,fn){tt.textContent=msg;tb.hidden=!btn;if(btn){tb.textContent=btn;tb.onclick=function(){toast.hidden=true;fn()}}
+    toast.hidden=false;clearTimeout(tTimer);tTimer=setTimeout(function(){toast.hidden=true},5000)}
+
+  // Dove eri arrivato: vale solo per la stessa edizione; con un'edizione nuova si riparte dalla prima pagina
+  var ED=book.dataset.ed, sTimer;
+  function salva(){clearTimeout(sTimer);sTimer=setTimeout(function(){put('corriere-punto',JSON.stringify({ed:ED,p:cur,y:Math.round(pages[cur].scrollTop)}))},300)}
+  book.addEventListener('scroll',function(e){if(e.target===pages[cur])salva()},true);
+
+  var h=(location.hash.match(/^#p(\d+)$/)||[])[1], punto=null;
+  try{punto=JSON.parse(get('corriere-punto')||'null')}catch(e){}
+  if(book.dataset.arch){show(h?Math.min(N,Math.max(1,+h))-1:0);avvisa("Stai leggendo un'edizione passata.","Vai all'ultima",function(){location.href='../index.html'});salva=function(){};return}
+  if(h){show(Math.min(N,Math.max(1,+h))-1)}
+  else if(punto&&punto.ed===ED&&(punto.p>0||punto.y>300)){
+    show(Math.min(N-1,punto.p),punto.y);
+    avvisa('Sei tornato dove eri arrivato.','Vai alla prima',function(){go(0)});
+  }else{
+    show(0);
+    if(punto&&punto.ed!==ED)avvisa('Nuova edizione: '+book.dataset.edl+'.');
+  }
+})();
+;if(/schede=liscia/.test(location.search))document.documentElement.setAttribute("data-schede","liscia");
+;(function(){
+  // Meteo: le previsioni arrivano dal vivo da Open-Meteo, per i capoluoghi di regione e per Lumezzane e Brescia
+  var box=document.querySelector('.wxmap'), t=box&&box.querySelector('.wxtab'); if(!box)return;
+  var D=JSON.parse(document.getElementById('wxdati').textContent), V=null, g='oggi';
+  function tipo(c){return c===0?'sole':c<=2?'parz':c===3?'nuvole':c<=48?'nebbia':c<=67||(c>=80&&c<=82)?'pioggia':c<=77||c===85||c===86?'neve':'temporale'}
+  var DESC={0:'Sereno',1:'Poco nuvoloso',2:'Nuvole e schiarite',3:'Coperto',45:'Nebbia',48:'Nebbia con brina',51:'Pioviggine debole',53:'Pioviggine',55:'Pioviggine fitta',56:'Pioviggine gelata',57:'Pioviggine gelata',61:'Pioggia debole',63:'Pioggia',65:'Pioggia forte',66:'Pioggia gelata',67:'Pioggia gelata forte',71:'Neve debole',73:'Neve',75:'Neve forte',77:'Nevischio',80:'Rovesci deboli',81:'Rovesci',82:'Rovesci forti',85:'Rovesci di neve',86:'Forti rovesci di neve',95:'Temporale',96:'Temporale con grandine',99:'Temporale con grandine'};
+  function ico(k){return D.ico[k]||D.ico.nuvole}
+  function gr(v){return Math.round(v)+'°'}
+  // Lumezzane oggi e domani, sempre visibili sopra la mappa
+  function lum2(){var i=-1;D.cap.forEach(function(c,k){if(c.n==='Lumezzane')i=k});if(i<0)return;var gg=['Dom','Lun','Mar','Mer','Gio','Ven','Sab'];
+    box.querySelector('.c2row').innerHTML=[0,1].map(function(d){var w=V[i].weather_code[d],p=V[i].time[d].split('-'),dt=new Date(+p[0],p[1]-1,+p[2]);
+      return '<button type="button" class="c2" data-g="'+(d?'domani':'oggi')+'" aria-pressed="'+(g===(d?'domani':'oggi'))+'"><i>'+(d?'Domani':'Oggi')+' · '+gg[dt.getDay()]+' '+dt.getDate()+'</i><span class="ic">'+ico(tipo(w))+'</span><b>'+gr(V[i].temperature_2m_min[d])+'–'+gr(V[i].temperature_2m_max[d])+'</b><small>'+(DESC[w]||'')+'</small></button>'}).join('')}
+  function disegna(){
+    if(!V)return; var d=g==='oggi'?0:1;
+    [].forEach.call(box.querySelectorAll('.cap'),function(el){var c=V[+el.dataset.i];var k=tipo(c.weather_code[d]);
+      el.innerHTML='<circle class="bg" r="12"/><svg x="-10.5" y="-10.5" width="21" height="21" viewBox="0 0 32 32">'+ico(k).replace(/^<svg[^>]*>|<\/svg>$/g,'')+'</svg>'});
+    ['n','c','s'].forEach(function(z){var mi=0,ma=0,n=0,cnt={};
+      D.cap.forEach(function(c,i){if(c.z!==z)return;n++;mi+=V[i].temperature_2m_min[d];ma+=V[i].temperature_2m_max[d];var k=tipo(V[i].weather_code[d]);cnt[k]=(cnt[k]||0)+1});
+      var best=Object.keys(cnt).sort(function(a,b){return cnt[b]-cnt[a]})[0], ch=box.querySelector('.zch[data-z="'+z+'"]');
+      ch.querySelector('.zi').innerHTML=ico(best); ch.querySelector('b').textContent=gr(mi/n)+'–'+gr(ma/n)});
+    var casa='';D.cap.forEach(function(c,i){if(c.n!=='Lumezzane')return;var w=V[i].weather_code[d];
+      casa+='<li><span class="ic">'+ico(tipo(w))+'</span><span class="lu">'+c.n+'<small>'+(DESC[w]||'')+'</small></span><b>'+gr(V[i].temperature_2m_min[d])+'–'+gr(V[i].temperature_2m_max[d])+'</b></li>'});
+    [].forEach.call(box.querySelectorAll('.casa-l'),function(u){u.innerHTML=casa});
+  }
+  // i tasti prendono il giorno vero delle previsioni: se apri il giornale il giorno dopo, "Oggi" è davvero oggi
+  function etichette(tt){var gg=['domenica','lunedì','martedì','mercoledì','giovedì','venerdì','sabato'];
+    [].forEach.call(t.querySelectorAll('button'),function(b,i){var p=tt[i].split('-'),d=new Date(+p[0],p[1]-1,+p[2]);b.textContent=(i?'Domani':'Oggi')+' · '+gg[d.getDay()]+' '+d.getDate()})}
+  var u='https://api.open-meteo.com/v1/forecast?latitude='+D.cap.map(function(c){return c.lat}).join(',')+'&longitude='+D.cap.map(function(c){return c.lon}).join(',')+'&daily=weather_code,temperature_2m_max,temperature_2m_min&timezone=Europe%2FRome&forecast_days=2';
+  fetch(u).then(function(r){if(!r.ok)throw 0;return r.json()}).then(function(j){V=(Array.isArray(j)?j:[j]).map(function(x){return x.daily});box.removeAttribute('data-attesa');box.setAttribute('data-vivo','1');etichette(V[0].time);disegna();lum2()})
+    .catch(function(){box.removeAttribute('data-attesa');box.setAttribute('data-vivo','0')});
+  box.querySelector('.c2row').addEventListener('click',function(e){var c=e.target.closest('.c2');if(!c)return;t.querySelector('button[data-g="'+c.dataset.g+'"]').click();
+    [].forEach.call(box.querySelectorAll('.c2'),function(x){x.setAttribute('aria-pressed',String(x===c))})});
+  t.addEventListener('click',function(e){var b=e.target.closest('button');if(!b)return;g=b.dataset.g;
+    [].forEach.call(t.querySelectorAll('button'),function(x){x.setAttribute('aria-pressed',String(x===b))});
+    [].forEach.call(box.querySelectorAll('.gday'),function(x){x.hidden=x.dataset.g!==g});tip.hidden=true;disegna()});
+  // tocco su un'icona: nome della città con minima e massima
+  var tip=box.querySelector('.ctip'), mb=box.querySelector('.mapbox');
+  box.querySelector('.itmap').addEventListener('click',function(e){
+    // il dito è grosso: si prende l'icona più vicina al punto toccato
+    var el=null,best=34*34;[].forEach.call(box.querySelectorAll('.cap'),function(c){var r=c.getBoundingClientRect(),dx=r.left+r.width/2-e.clientX,dy=r.top+r.height/2-e.clientY,q=dx*dx+dy*dy;if(q<best){best=q;el=c}});
+    if(!el||!V){tip.hidden=true;return}
+    var i=+el.dataset.i,c=D.cap[i],d=g==='oggi'?0:1,w=V[i].weather_code[d];
+    tip.innerHTML='<b>'+c.n+'</b> '+gr(V[i].temperature_2m_min[d])+'–'+gr(V[i].temperature_2m_max[d])+'<small>'+(DESC[w]||'')+'</small>';
+    var r=el.getBoundingClientRect(),b=mb.getBoundingClientRect();tip.hidden=false;
+    var x=Math.max(0,Math.min(b.width-tip.offsetWidth,r.left-b.left+r.width/2-tip.offsetWidth/2));tip.style.left=x+'px';tip.style.top=(r.top-b.top-tip.offsetHeight-6)+'px'});
+})();
+
+// Copertine di album e singoli: prima quella scritta nel giornale, poi la memoria del telefono, poi Deezer e iTunes dal vivo
+(function(){var n=0;
+  function get(k){try{return localStorage.getItem(k)}catch(e){return null}}
+  function put(k,v){try{localStorage.setItem(k,v)}catch(e){}}
+  function metti(el,u,ko){var im=new Image();im.onload=function(){el.style.backgroundImage='url("'+u+'")';el.classList.add('on')};if(ko)im.onerror=ko;im.src=u}
+  function jsonp(url,pick,ok,ko){var cb='cop'+(n++),fatto=false,s=document.createElement('script');
+    var t=setTimeout(function(){if(!fatto){fatto=true;ko()}},5000);
+    window[cb]=function(r){if(fatto)return;fatto=true;clearTimeout(t);var u=pick(r);u?ok(u):ko()};
+    s.src=url+(url.indexOf('?')<0?'?':'&')+'callback='+cb;s.onerror=function(){if(!fatto){fatto=true;clearTimeout(t);ko()}};document.body.appendChild(s)}
+  function deezer(q,e,ok,ko){jsonp('https://api.deezer.com/search/'+(e==='album'?'album':'track')+'?output=jsonp&limit=1&q='+encodeURIComponent(q),
+    function(r){var x=r&&r.data&&r.data[0];return x&&(e==='album'?x.cover_medium:x.album&&x.album.cover_medium)},ok,ko)}
+  function itunes(q,e,ok,ko){jsonp('https://itunes.apple.com/search?country=it&limit=1&media=music&entity='+e+'&term='+encodeURIComponent(q),
+    function(r){var x=r&&r.results&&r.results[0];return x&&x.artworkUrl100&&x.artworkUrl100.replace('100x100','300x300')},ok,ko)}
+  [].forEach.call(document.querySelectorAll('.cov'),function(el){
+    var alt=function(){if(el.dataset.alt)metti(el,el.dataset.alt)};
+    if(el.dataset.img)return metti(el,el.dataset.img,alt);
+    if(!el.dataset.q)return alt();
+    var k='cop2:'+el.dataset.e+':'+el.dataset.q.toLowerCase(),c=get(k);if(c)return metti(el,c);
+    var ok=function(u){put(k,u);metti(el,u)};
+    deezer(el.dataset.q,el.dataset.e,ok,function(){itunes(el.dataset.q,el.dataset.e,ok,alt)})})})();
+</script>
+</body>
+</html>
